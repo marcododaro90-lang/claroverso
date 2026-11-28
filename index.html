@@ -47,6 +47,20 @@ details.cv-faq p{margin:0;padding:0 64px 28px 0;font-size:17px;line-height:1.6;c
 .cv-hero-actions>div{justify-content:center}
 .cv-hero-actions .cv-btn:last-child{background:rgba(14,14,12,.66)!important;box-shadow:inset 0 0 0 1.5px #b4b4ac!important}
 @media(max-width:760px){.cv-hero{min-height:650px;padding:64px 20px}.cv-hero-copy{gap:28px}.cv-hero-actions{gap:24px}.cv-mosaic{opacity:.42}}
+
+.cv-cookie-banner[hidden],.cv-cookie-settings[hidden]{display:none}
+.cv-cookie-banner{position:fixed;z-index:1000;left:24px;right:24px;bottom:24px;max-width:1120px;margin:0 auto;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 28px;background:#181816;color:#f4f2ee;border:1px solid #4a4a44;border-radius:22px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.cv-cookie-banner h2{font:500 16px/1.4 "Unbounded",sans-serif;margin:0 0 8px}
+.cv-cookie-banner p{font-size:14px;line-height:1.6;color:#d6d6ce;margin:0;max-width:680px}
+.cv-cookie-banner a,.cv-cookie-policy a{color:#e6ff3f;text-decoration:underline;text-underline-offset:3px}
+.cv-cookie-banner .cv-btn{background:#e6ff3f;color:#0e0e0c;flex-shrink:0;white-space:nowrap}
+.cv-cookie-settings{padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.cv-cookie-policy{max-width:1296px;margin:0 auto;padding:20px 32px 40px;box-sizing:border-box;border-top:1px solid #2c2c28;color:#d6d6ce;font-size:14px;line-height:1.7;scroll-margin-top:20px}
+.cv-cookie-policy summary{cursor:pointer;font-weight:600;color:#f4f2ee}
+.cv-cookie-policy h3{color:#f4f2ee;font-size:15px;margin:22px 0 6px}
+.cv-cookie-policy p{max-width:820px;margin:0 0 12px}
+.cv-cookie-policy[open]{padding-bottom:140px}
+@media(max-width:640px){.cv-cookie-banner{left:12px;right:12px;bottom:12px;padding:20px;align-items:stretch;flex-direction:column;gap:16px;border-radius:18px}.cv-cookie-banner .cv-btn{justify-content:center;min-height:44px}.cv-cookie-policy{padding:20px 20px 32px}.cv-cookie-policy[open]{padding-bottom:250px}}
 </style>
 
 </head>
@@ -118,7 +132,7 @@ details.cv-faq p{margin:0;padding:0 64px 28px 0;font-size:17px;line-height:1.6;c
 <h2 class="cv-disp" style="margin: 0; font-size: clamp(36px, 4.6vw, 68px); line-height: 1.04">Parliamone.</h2>
 <p style="margin: 0; font-size: 19px; line-height: 1.55; max-width: 520px">Raccontaci cosa vuoi ottenere con i creator. Ti rispondiamo con una prima idea e con i costi.</p>
 </div>
-<div style="flex: 1 1 420px; min-width: 0; display: flex; align-items: center"><a class="cv-btn" href="mailto:contatto@claroverso.it" style="background: #0e0e0c; color: #f4f2ee; min-height: 64px; padding: 0 36px; font-size: 17px">Scrivici <span aria-hidden="true">→</span></a></div>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; align-items: center"><a class="cv-btn" href="mailto:info@claroverso.com" style="background: #0e0e0c; color: #f4f2ee; min-height: 64px; padding: 0 36px; font-size: 17px">Scrivici <span aria-hidden="true">→</span></a></div>
 </div>
 </section>
 
@@ -128,11 +142,56 @@ details.cv-faq p{margin:0;padding:0 64px 28px 0;font-size:17px;line-height:1.6;c
 <div style="display: flex; flex-wrap: wrap; gap: 0 24px">
 <a href="#cosa-facciamo" style="padding: 8px 0; font-size: 15px">Cosa facciamo</a><a href="#come-funziona" style="padding: 8px 0; font-size: 15px">Come funziona</a><a href="#contatti" style="padding: 8px 0; font-size: 15px">Sei un creator?</a>
 </div>
-<div style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 1.5; color: #b4b4ac"><span>[Email]</span><span>[Instagram] · [TikTok] · [LinkedIn]</span><span>[Ragione sociale]</span><span>P. IVA [P. IVA]</span><span>[Privacy e cookie]</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 1.5; color: #b4b4ac"><a href="mailto:info@claroverso.com">info@claroverso.com</a><span>[Instagram] · [TikTok] · [LinkedIn]</span><span>[Ragione sociale]</span><span>P. IVA [P. IVA]</span><a href="#cookie-policy" data-cookie-policy>Cookie policy</a><button type="button" class="cv-cookie-settings" id="cookie-settings" hidden>Preferenze cookie</button></div>
 </div>
+<details class="cv-cookie-policy" id="cookie-policy">
+<summary>Informativa sui cookie</summary>
+<h3>Strumenti tecnici</h3>
+<p>Il sito Claroverso è una pagina informativa. Attualmente non utilizza cookie di profilazione, pubblicità o analisi del traffico. La preferenza relativa all'avviso cookie viene salvata nel browser tramite localStorage (chiave <code>claroverso-cookie-notice-v1</code>) per 180 giorni, per evitare che l'avviso ricompaia a ogni visita.</p>
+<h3>Servizi esterni</h3>
+<p>Il sito è ospitato su GitHub Pages. GitHub registra gli indirizzi IP dei visitatori per finalità di sicurezza. I caratteri tipografici vengono caricati tramite Google Fonts, che riceve le richieste necessarie alla loro visualizzazione. Per informazioni sul trattamento dei dati consulta le informative di <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> e <a href="https://policies.google.com/privacy?hl=it">Google</a>.</p>
+<h3>Gestione delle preferenze</h3>
+<p>Puoi cancellare la preferenza tramite le impostazioni del browser oppure riaprire l'avviso usando il collegamento Preferenze cookie nel footer. La navigazione rimane disponibile anche se non confermi l'avviso.</p>
+<h3>Contatti</h3>
+<p>Per informazioni relative a questa informativa scrivi a <a href="mailto:info@claroverso.com">info@claroverso.com</a>.</p>
+<p>Ultimo aggiornamento 28 novembre 2026.</p>
+</details>
 </footer>
 
 </div>
 
+<aside class="cv-cookie-banner" id="cookie-banner" aria-labelledby="cookie-banner-title" hidden>
+<div>
+<h2 id="cookie-banner-title">Cookie e privacy</h2>
+<p>Utilizziamo uno strumento tecnico per ricordare la presa visione di questo avviso. Non sono attivi cookie di profilazione o di analisi. Per maggiori informazioni, consulta la <a href="#cookie-policy" data-cookie-policy>Cookie policy</a>.</p>
+</div>
+<button type="button" class="cv-btn" id="cookie-acknowledge">Ho capito</button>
+</aside>
+<script>
+(function () {
+  const banner = document.getElementById('cookie-banner');
+  const settings = document.getElementById('cookie-settings');
+  const policy = document.getElementById('cookie-policy');
+  const acknowledge = document.getElementById('cookie-acknowledge');
+  const storageKey = 'claroverso-cookie-notice-v1';
+  const duration = 180 * 24 * 60 * 60 * 1000;
+  let expires = 0;
+  try { expires = Number(localStorage.getItem(storageKey)) || 0; } catch {}
+  banner.hidden = expires > Date.now();
+  settings.hidden = false;
+  acknowledge.addEventListener('click', () => {
+    try { localStorage.setItem(storageKey, String(Date.now() + duration)); } catch {}
+    banner.hidden = true;
+  });
+  settings.addEventListener('click', () => {
+    banner.hidden = false;
+    acknowledge.focus();
+  });
+  document.querySelectorAll('[data-cookie-policy]').forEach((link) => {
+    link.addEventListener('click', () => { policy.open = true; });
+  });
+  if (location.hash === '#cookie-policy') policy.open = true;
+}());
+</script>
 </body>
 </html>
