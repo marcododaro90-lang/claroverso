@@ -36,12 +36,17 @@ details.cv-faq p{margin:0;padding:0 64px 28px 0;font-size:17px;line-height:1.6;c
 .cv-in{width:100%;box-sizing:border-box;min-height:52px;padding:14px 18px;border:1.5px solid #0e0e0c;border-radius:14px;background:#f4f2ee;color:#0e0e0c;font-family:"Inter",sans-serif;font-size:16px}
 .cv-in:focus{outline:3px solid #0e0e0c;outline-offset:2px}
 
-.cv-hero{max-width:1360px;margin:0 auto;padding:56px 32px 88px;box-sizing:border-box}
-.cv-hero-copy{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px 56px;align-items:end;margin-bottom:40px}
-.cv-hero-actions{display:flex;flex-direction:column;gap:24px}
-.cv-mosaic{display:block;position:relative;border-radius:32px;overflow:hidden;background:#1d1d1a;box-shadow:10px 10px 0 #e6ff3f}
-.cv-mosaic img{display:block;width:100%;height:auto}
-@media(max-width:760px){.cv-hero{padding:40px 20px 64px}.cv-hero-copy{grid-template-columns:1fr;gap:24px;margin-bottom:28px}.cv-mosaic{border-radius:20px;box-shadow:6px 6px 0 #e6ff3f}}
+.cv-hero{position:relative;isolation:isolate;min-height:clamp(560px,48vw,720px);display:grid;place-items:center;padding:80px 32px;box-sizing:border-box;overflow:hidden;background:#0e0e0c}
+.cv-mosaic{position:absolute;inset:0;z-index:-2;display:block;opacity:.48;pointer-events:none}
+.cv-mosaic img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.cv-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at center,rgba(14,14,12,.70) 0%,rgba(14,14,12,.26) 70%);pointer-events:none}
+.cv-hero-copy{width:min(100%,980px);display:flex;flex-direction:column;align-items:center;gap:34px;text-align:center}
+.cv-hero-copy h1{text-shadow:0 2px 20px rgba(0,0,0,.35)}
+.cv-hero-actions{display:flex;flex-direction:column;align-items:center;gap:28px}
+.cv-hero-actions p{color:#f4f2ee!important;text-shadow:0 1px 8px #0e0e0c}
+.cv-hero-actions>div{justify-content:center}
+.cv-hero-actions .cv-btn:last-child{background:rgba(14,14,12,.66)!important;box-shadow:inset 0 0 0 1.5px #b4b4ac!important}
+@media(max-width:760px){.cv-hero{min-height:650px;padding:64px 20px}.cv-hero-copy{gap:28px}.cv-hero-actions{gap:24px}.cv-mosaic{opacity:.42}}
 </style>
 
 </head>
@@ -71,9 +76,9 @@ details.cv-faq p{margin:0;padding:0 64px 28px 0;font-size:17px;line-height:1.6;c
 </div>
 </div>
 </div>
-<picture class="cv-mosaic">
+<picture class="cv-mosaic" aria-hidden="true">
 <source media="(max-width: 600px)" srcset="./assets/hero-mosaic-mobile.webp">
-<img src="./assets/hero-mosaic.webp" width="1636" height="666" alt="Mosaico fotografico di ritratti, produzione video, lifestyle, sport, beauty e tecnologia" fetchpriority="high" decoding="async">
+<img src="./assets/hero-mosaic.webp" width="1636" height="666" alt="" fetchpriority="high" decoding="async">
 </picture>
 </section>
 
