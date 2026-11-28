@@ -11,8 +11,9 @@ SITE = "https://www.claroverso.com"
 posts = json.loads((ROOT / "blog/editorial.json").read_text())
 posts.sort(key=lambda post: post["date"], reverse=True)
 homepage = HOME.read_text()
-if '<link rel="stylesheet" href="/assets/blog.css">' not in homepage:
-    homepage = homepage.replace("</head>", '<link rel="stylesheet" href="/assets/blog.css">\n</head>')
+homepage = re.sub(r'href="/assets/blog\.css(?:\?[^"]*)?"', 'href="/assets/blog.css?v=3"', homepage)
+if '<link rel="stylesheet" href="/assets/blog.css?v=3">' not in homepage:
+    homepage = homepage.replace("</head>", '<link rel="stylesheet" href="/assets/blog.css?v=3">\n</head>')
 if '<a class="cv-link" href="/blog/">Blog</a>' not in homepage:
     homepage = homepage.replace('<a class="cv-link" href="#contatti">Sei un creator?</a>', '<a class="cv-link" href="#contatti">Sei un creator?</a>\n<a class="cv-link" href="/blog/">Blog</a>')
 if '<a href="/blog/" style="padding: 8px 0; font-size: 15px">Blog</a>' not in homepage:
@@ -33,7 +34,7 @@ def card(post, feature=False):
     extra = " cv-blog-feature" if feature else ""
     return f'<a class="cv-blog-card{extra}" href="{url(post)}"><img src="{e(post["image"])}" alt="" width="640" height="400" loading="lazy"><div class="cv-blog-card-copy"><span class="cv-blog-category">{e(post["category"])}</span><h3>{e(post["title"])}</h3><p>{e(post["description"])}</p><span class="cv-blog-more">Leggi l’articolo →</span></div></a>'
 
-preview = '<!-- BLOG PREVIEW START -->\n<section class="cv-blog-section" id="blog"><div class="cv-blog-heading"><div><h2 class="cv-disp">Dal blog.</h2><p>Approfondimenti e strategie per brand e creator.</p></div><a class="cv-btn" href="/blog/" style="background:#e6ff3f;color:#0e0e0c">Tutti gli articoli →</a></div><div class="cv-blog-carousel-controls" aria-label="Navigazione articoli"><button type="button" data-blog-scroll="-1" aria-label="Articolo precedente" aria-controls="home-blog-track" disabled>←</button><button type="button" data-blog-scroll="1" aria-label="Articolo successivo" aria-controls="home-blog-track">→</button></div><div class="cv-blog-grid cv-blog-carousel" id="home-blog-track">' + "\n".join(card(p) for p in posts[:3]) + '</div><script src="/assets/blog-carousel.js" defer></script></section>\n<!-- BLOG PREVIEW END -->'
+preview = '<!-- BLOG PREVIEW START -->\n<section class="cv-blog-section" id="blog"><div class="cv-blog-heading"><div><h2 class="cv-disp">Dal blog.</h2><p>Approfondimenti e strategie per brand e creator.</p></div><a class="cv-btn" href="/blog/" style="background:#e6ff3f;color:#0e0e0c">Tutti gli articoli →</a></div><div class="cv-blog-carousel-controls" aria-label="Navigazione articoli"><button type="button" data-blog-scroll="-1" aria-label="Articolo precedente" aria-controls="home-blog-track" disabled>←</button><button type="button" data-blog-scroll="1" aria-label="Articolo successivo" aria-controls="home-blog-track">→</button></div><div class="cv-blog-grid cv-blog-carousel" id="home-blog-track">' + "\n".join(card(p) for p in posts[:3]) + '</div><script src="/assets/blog-carousel.js?v=3" defer></script></section>\n<!-- BLOG PREVIEW END -->'
 if "<!-- BLOG PREVIEW START -->" in homepage:
     homepage = re.sub(r"<!-- BLOG PREVIEW START -->.*?<!-- BLOG PREVIEW END -->", lambda m: preview, homepage, flags=re.S)
 else:
