@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Creator indipendenti | Claroverso</title><meta name="description" content="L’acceleratore di Claroverso per creator indipendenti e senza esclusiva.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0e0e0c;color:#f4f2ee;font-family:"Inter","Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.cv-disp{font-family:"Unbounded","Arial Black",sans-serif;font-weight:500;letter-spacing:-0.035em}
+.cv-eyebrow{font-family:"Inter",sans-serif;font-weight:600;font-size:12px;letter-spacing:0.08em;text-transform:uppercase}
+.cv-nav a.cv-link{font-size:14px;font-weight:500;padding:14px 4px;opacity:.85}
+.cv-nav a.cv-link:hover{opacity:1;color:var(--acc,#e6ff3f)}
+.cv-btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 28px;border:0;border-radius:999px;font-family:"Inter",sans-serif;font-weight:600;font-size:15px;cursor:pointer;transition:transform .15s ease}
+.cv-btn:hover{transform:translateY(-2px)}
+.cv-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 32px;padding:28px 0;border-top:1px solid #2c2c28;transition:padding .2s ease}
+.cv-row:hover{padding-left:16px}
+.cv-row:hover .cv-arrow{background:#e6ff3f;color:#0e0e0c;border-color:#e6ff3f}
+.cv-arrow{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border:1px solid #4a4a44;border-radius:999px;flex:none;transition:all .2s ease}
+@keyframes cv-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.cv-track{display:flex;width:max-content;animation:cv-marquee 28s linear infinite}
+@media (prefers-reduced-motion: reduce){.cv-track{animation:none}}
+details.cv-faq{border-top:1px solid #2c2c28;padding:0}
+details.cv-faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:26px 0;font-family:"Unbounded",sans-serif;font-weight:500;font-size:20px;letter-spacing:-0.02em;line-height:1.3}
+details.cv-faq summary::-webkit-details-marker{display:none}
+details.cv-faq summary .cv-plus{flex:none;width:40px;height:40px;border:1px solid #4a4a44;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;font-size:22px;line-height:1;transition:transform .2s ease}
+details.cv-faq[open] summary .cv-plus{transform:rotate(45deg);background:#e6ff3f;color:#0e0e0c;border-color:#e6ff3f}
+details.cv-faq p{margin:0;padding:0 64px 28px 0;font-size:17px;line-height:1.6;color:#b4b4ac;max-width:760px}
+.cv-in{width:100%;box-sizing:border-box;min-height:52px;padding:14px 18px;border:1.5px solid #0e0e0c;border-radius:14px;background:#f4f2ee;color:#0e0e0c;font-family:"Inter",sans-serif;font-size:16px}
+.cv-in:focus{outline:3px solid #0e0e0c;outline-offset:2px}
+.cv-cookie-banner[hidden],.cv-cookie-settings[hidden]{display:none}
+.cv-cookie-banner{position:fixed;z-index:1000;left:24px;right:24px;bottom:24px;max-width:1120px;margin:0 auto;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 28px;background:#181816;color:#f4f2ee;border:1px solid #4a4a44;border-radius:22px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.cv-cookie-banner h2{font:500 16px/1.4 "Unbounded",sans-serif;margin:0 0 8px}
+.cv-cookie-banner p{font-size:14px;line-height:1.6;color:#d6d6ce;margin:0;max-width:680px}
+.cv-cookie-banner a,.cv-cookie-policy a{color:#e6ff3f;text-decoration:underline;text-underline-offset:3px}
+.cv-cookie-banner .cv-btn{background:#e6ff3f;color:#0e0e0c;flex-shrink:0;white-space:nowrap}
+.cv-cookie-settings{padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.cv-cookie-policy{max-width:1296px;margin:0 auto;padding:20px 32px 40px;box-sizing:border-box;border-top:1px solid #2c2c28;color:#d6d6ce;font-size:14px;line-height:1.7;scroll-margin-top:20px}
+.cv-cookie-policy summary{cursor:pointer;font-weight:600;color:#f4f2ee}
+.cv-cookie-policy h3{color:#f4f2ee;font-size:15px;margin:22px 0 6px}
+.cv-cookie-policy p{max-width:820px;margin:0 0 12px}
+.cv-cookie-policy[open]{padding-bottom:140px}
+@media(max-width:640px){.cv-cookie-banner{left:12px;right:12px;bottom:12px;padding:20px;align-items:stretch;flex-direction:column;gap:16px;border-radius:18px}.cv-cookie-banner .cv-btn{justify-content:center;min-height:44px}.cv-cookie-policy{padding:20px 20px 32px}.cv-cookie-policy[open]{padding-bottom:250px}}
+
+
+body{overflow-wrap:break-word}
+@media(max-width:760px){header{flex-wrap:nowrap!important;gap:12px!important;padding:16px 20px!important}header img{height:23px!important;max-width:100%}.cv-nav{flex-wrap:nowrap!important;gap:0!important}.cv-nav .cv-link{display:none}.cv-nav .cv-btn{white-space:nowrap;padding:0 18px!important}section#top{padding:40px 20px 56px!important;gap:32px!important}section[style*="112px 32px"],section>div[style*="112px 32px"]{padding:64px 20px!important}section#top h1{font-size:clamp(34px,9vw,70px)!important}details.cv-faq summary{font-size:17px}details.cv-faq p{padding-right:12px}.cv-row:hover{padding-left:0}}
+</style>
+</head><body>
+
+<div style="width: 100%; overflow: hidden; background: #0e0e0c; color: #f4f2ee; --acc: #e6ff3f">
+
+<!-- HEADER -->
+<header style="max-width: 1360px; margin: 0 auto; padding: 20px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px">
+<a href="/" aria-label="Claroverso, home" style="display: inline-flex; align-items: center; min-height: 44px"><img src="/assets/3b6ce3ea6d04a5eda2a8bcfb08ca63aa.svg" alt="claroverso" style="height: 34px; width: auto; display: block"></a>
+<nav class="cv-nav" aria-label="Principale" style="display: flex; flex-wrap: wrap; align-items: center; gap: 0 28px">
+<a class="cv-link" href="#cosa-facciamo">Cosa facciamo</a>
+
+<a class="cv-link" href="#domande">Domande</a>
+<a class="cv-btn" href="mailto:info@claroverso.com" style="background: #e6ff3f; color: #0e0e0c; min-height: 44px; padding: 0 22px; font-size: 14px">Parliamone</a>
+</nav>
+</header>
+
+<!-- HERO -->
+<section id="top" style="max-width: 1360px; margin: 0 auto; padding: 56px 32px 96px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 56px 48px">
+<div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 32px">
+<p class="cv-eyebrow" style="margin: 0; color: #b4b4ac">(L'acceleratore dei creator)</p>
+<h1 class="cv-disp" style="margin: 0; font-size: clamp(44px, 7.2vw, 104px); line-height: 1.02; font-weight: 500">Cresci <span style="position: relative; display: inline-block; color: #e6ff3f">in chiaro<svg viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; left: -2%; bottom: -14px; width: 104%; height: 18px"><path d="M4 16 C70 4 140 20 210 10 S340 6 396 12" fill="none" stroke="#e6ff3f" stroke-width="5" stroke-linecap="round"></path></svg></span>.</h1>
+<p style="margin: 0; font-size: clamp(18px, 1.6vw, 22px); line-height: 1.5; color: #d6d6ce; max-width: 560px">Per chi crea contenuti e vuole farli rendere. Cerchiamo opportunità e costruiamo con te i modelli di monetizzazione. Incassi tu, vedi ogni mail e ogni contratto, nessuna esclusiva.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a class="cv-btn" href="mailto:info@claroverso.com" style="background: #e6ff3f; color: #0e0e0c">Parliamone <span aria-hidden="true">→</span></a>
+<a class="cv-btn" href="#network" style="background: transparent; color: #f4f2ee; box-shadow: inset 0 0 0 1.5px #4a4a44">Candidati</a>
+
+</div>
+</div>
+
+<div style="flex: 1 1 420px; min-width: 0; position: relative; padding: 24px 0 56px">
+<div aria-hidden="true" style="position: absolute; inset: 0 8% 24px 0; background: #e6ff3f; border-radius: 120px 28px 120px 28px; transform: rotate(-4deg)"></div>
+<div role="img" aria-label="Creator durante la registrazione di un video" style="position: relative; margin: 20px 0 0 12%; aspect-ratio: 4 / 5; background: #1d1d1a; border-radius: 96px 24px 96px 24px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; box-sizing: border-box; overflow: hidden"><img src="/assets/blog/cover-01.webp" alt="Creator davanti alla videocamera" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:43% center"></div>
+<div style="position: absolute; left: 0; bottom: 120px; background: #f4f2ee; color: #0e0e0c; border-radius: 18px; padding: 16px 20px; box-shadow: 0 12px 32px rgba(0,0,0,.35); display: flex; flex-direction: column; gap: 4px; max-width: 220px"><span class="cv-eyebrow" style="font-size: 11px; color: #55554f">Pagamenti</span><span class="cv-disp" style="font-size: 18px; line-height: 1.2">Il brand paga te</span></div>
+<div style="position: absolute; right: 0; bottom: 8px; background: #0e0e0c; color: #f4f2ee; border: 1.5px solid #3a3a35; border-radius: 18px; padding: 16px 20px; box-shadow: 0 12px 32px rgba(0,0,0,.35); display: flex; flex-direction: column; gap: 4px; max-width: 240px"><span class="cv-eyebrow" style="font-size: 11px; color: #b4b4ac">Contratti</span><span class="cv-disp" style="font-size: 18px; line-height: 1.2">Scritti in parole normali</span></div>
+<svg aria-hidden="true" width="72" height="72" viewBox="0 0 24 24" style="position: absolute; right: -6px; top: 0"><path d="M12 1 C12.8 8 16 11.2 23 12 C16 12.8 12.8 16 12 23 C11.2 16 8 12.8 1 12 C8 11.2 11.2 8 12 1Z" fill="#f4f2ee"></path></svg>
+</div>
+</section>
+
+<!-- MARQUEE -->
+<section aria-label="Cosa promettiamo" style="background: #e6ff3f; color: #0e0e0c; overflow: hidden; border-top: 1px solid #0e0e0c; border-bottom: 1px solid #0e0e0c">
+<div class="cv-track">
+<div style="display: flex; align-items: center; flex: none" aria-hidden="false">
+<span class="cv-disp" style="font-size: 28px; padding: 22px 28px; white-space: nowrap">Nessuna esclusiva</span><span aria-hidden="true" style="font-size: 26px">✦</span>
+<span class="cv-disp" style="font-size: 28px; padding: 22px 28px; white-space: nowrap">Incassi tu</span><span aria-hidden="true" style="font-size: 26px">✦</span>
+<span class="cv-disp" style="font-size: 28px; padding: 22px 28px; white-space: nowrap">Vedi tutto</span><span aria-hidden="true" style="font-size: 26px">✦</span>
+<span class="cv-disp" style="font-size: 28px; padding: 22px 28px; white-space: nowrap">Esci quando vuoi</span><span aria-hidden="true" style="font-size: 26px">✦</span>
+<span class="cv-disp" style="font-size: 28px; padding: 22px 28px; white-space: nowrap">Commissione dichiarata prima</span><span aria-hidden="true" style="font-size: 26px">✦</span>
+</div>
+<div style="display: flex; align-items: center; flex: none" aria-hidden="true">
+<span class="cv-disp" style="font-size: 28px; padding: 22px 28px; white-space: nowrap">Nessuna esclusiva</span><span style="font-size: 26px">✦</span>
+<span class="cv-disp" style="font-size: 28px; padding: 22px 28px; white-space: nowrap">Incassi tu</span><span style="font-size: 26px">✦</span>
+<span class="cv-disp" style="font-size: 28px; padding: 22px 28px; white-space: nowrap">Vedi tutto</span><span style="font-size: 26px">✦</span>
+<span class="cv-disp" style="font-size: 28px; padding: 22px 28px; white-space: nowrap">Esci quando vuoi</span><span style="font-size: 26px">✦</span>
+<span class="cv-disp" style="font-size: 28px; padding: 22px 28px; white-space: nowrap">Commissione dichiarata prima</span><span style="font-size: 26px">✦</span>
+</div>
+</div>
+</section>
+
+<!-- PROBLEMA -->
+<section id="problema" style="max-width: 1360px; margin: 0 auto; padding: 112px 32px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 48px; padding-bottom: 56px">
+<h2 class="cv-disp" style="margin: 0; font-size: clamp(36px, 5.4vw, 76px); line-height: 1.04; max-width: 900px">Ti suona <span style="position: relative; display: inline-block">familiare<svg viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; left: 0; bottom: -10px; width: 100%; height: 14px"><path d="M4 14 C80 4 150 18 220 9 S350 8 396 11" fill="none" stroke="#e6ff3f" stroke-width="5" stroke-linecap="round"></path></svg></span>?</h2>
+<p class="cv-eyebrow" style="margin: 0; color: #b4b4ac">(Noi facciamo il contrario)</p>
+</div>
+<div>
+<div class="cv-row"><span class="cv-eyebrow" style="color: #e6ff3f; width: 48px">01</span><p class="cv-disp" style="margin: 0; flex: 1 1 420px; font-size: clamp(20px, 2.2vw, 30px); line-height: 1.25">Hai firmato un'esclusiva e solo dopo hai capito cosa ti restava in mano.</p></div>
+<div class="cv-row"><span class="cv-eyebrow" style="color: #e6ff3f; width: 48px">02</span><p class="cv-disp" style="margin: 0; flex: 1 1 420px; font-size: clamp(20px, 2.2vw, 30px); line-height: 1.25">Il brand ha pagato e tu l'hai saputo settimane dopo.</p></div>
+<div class="cv-row"><span class="cv-eyebrow" style="color: #e6ff3f; width: 48px">03</span><p class="cv-disp" style="margin: 0; flex: 1 1 420px; font-size: clamp(20px, 2.2vw, 30px); line-height: 1.25">C'è una percentuale che nessuno ti ha spiegato fino in fondo.</p></div>
+<div class="cv-row"><span class="cv-eyebrow" style="color: #e6ff3f; width: 48px">04</span><p class="cv-disp" style="margin: 0; flex: 1 1 420px; font-size: clamp(20px, 2.2vw, 30px); line-height: 1.25">Fai tutto da solo e non hai nessuno con cui parlarne.</p></div>
+<div style="border-top: 1px solid #2c2c28"></div>
+</div>
+</section>
+
+<!-- CONFRONTO (chiaro) -->
+<section id="confronto" style="background: #f4f2ee; color: #0e0e0c">
+<div style="max-width: 1360px; margin: 0 auto; padding: 112px 32px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 48px; padding-bottom: 56px">
+<h2 class="cv-disp" style="margin: 0; font-size: clamp(36px, 5.4vw, 76px); line-height: 1.04; max-width: 940px">Un'agenzia che <span style="position: relative; display: inline-block"><span style="position: relative; z-index: 1">non</span><svg viewBox="0 0 160 90" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; left: -16%; top: -12%; width: 132%; height: 124%"><path d="M80 6 C34 4 6 24 8 46 C10 70 52 86 94 82 C138 78 156 56 148 34 C140 14 108 4 70 8" fill="none" stroke="#2f6bff" stroke-width="3.5" stroke-linecap="round"></path></svg></span> ti possiede.</h2>
+<p class="cv-eyebrow" style="margin: 0; color: #55554f">(Talent agency vs Claroverso)</p>
+</div>
+<div style="overflow-x: auto">
+<table style="width: 100%; min-width: 720px; border-collapse: collapse; text-align: left">
+<thead><tr>
+<th scope="col" style="padding: 0 0 20px; width: 20%"><span class="cv-eyebrow" style="color: #55554f">Su cosa</span></th>
+<th scope="col" style="padding: 0 24px 20px 0; width: 38%"><span class="cv-eyebrow" style="color: #55554f">Talent agency tradizionale</span></th>
+<th scope="col" style="padding: 0 0 20px; width: 42%"><span class="cv-eyebrow">Claroverso</span></th>
+</tr></thead>
+<tbody>
+<tr style="border-top: 1.5px solid #0e0e0c"><th scope="row" class="cv-disp" style="padding: 26px 24px 26px 0; font-size: 18px; vertical-align: top">Pagamenti</th><td style="padding: 26px 24px 26px 0; font-size: 18px; line-height: 1.45; color: #55554f; vertical-align: top">Incassa l'agenzia, poi gira al talent.</td><td style="padding: 26px 0; font-size: 18px; line-height: 1.45; font-weight: 600; vertical-align: top">Incassa direttamente il creator.</td></tr>
+<tr style="border-top: 1px solid #c9c7c0"><th scope="row" class="cv-disp" style="padding: 26px 24px 26px 0; font-size: 18px; vertical-align: top">Contratti e mail</th><td style="padding: 26px 24px 26px 0; font-size: 18px; line-height: 1.45; color: #55554f; vertical-align: top">Gestiti dall'agenzia.</td><td style="padding: 26px 0; font-size: 18px; line-height: 1.45; font-weight: 600; vertical-align: top">Il creator vi accede sempre.</td></tr>
+<tr style="border-top: 1px solid #c9c7c0"><th scope="row" class="cv-disp" style="padding: 26px 24px 26px 0; font-size: 18px; vertical-align: top">Esclusiva</th><td style="padding: 26px 24px 26px 0; font-size: 18px; line-height: 1.45; color: #55554f; vertical-align: top">Quasi sempre.</td><td style="padding: 26px 0; font-size: 18px; line-height: 1.45; font-weight: 600; vertical-align: top">Mai.</td></tr>
+<tr style="border-top: 1px solid #c9c7c0"><th scope="row" class="cv-disp" style="padding: 26px 24px 26px 0; font-size: 18px; vertical-align: top">Obiettivo</th><td style="padding: 26px 24px 26px 0; font-size: 18px; line-height: 1.45; color: #55554f; vertical-align: top">Piazzare il talent.</td><td style="padding: 26px 0; font-size: 18px; line-height: 1.45; font-weight: 600; vertical-align: top">Costruire il tuo modello di business.</td></tr>
+<tr style="border-top: 1px solid #c9c7c0; border-bottom: 1.5px solid #0e0e0c"><th scope="row" class="cv-disp" style="padding: 26px 24px 26px 0; font-size: 18px; vertical-align: top">Rete</th><td style="padding: 26px 24px 26px 0; font-size: 18px; line-height: 1.45; color: #55554f; vertical-align: top">Roster chiuso.</td><td style="padding: 26px 0; font-size: 18px; line-height: 1.45; font-weight: 600; vertical-align: top">Community tra creator.</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<!-- COSA FACCIAMO -->
+<section id="cosa-facciamo" style="max-width: 1360px; margin: 0 auto; padding: 112px 32px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 48px; padding-bottom: 56px">
+<h2 class="cv-disp" style="margin: 0; font-size: clamp(36px, 5.4vw, 76px); line-height: 1.04">Cosa facciamo.</h2>
+<p class="cv-eyebrow" style="margin: 0; color: #b4b4ac">(Opportunità, modelli e contratti)</p>
+</div>
+<div>
+<div class="cv-row"><span class="cv-eyebrow" style="color: #e6ff3f; width: 48px">01</span><h3 class="cv-disp" style="margin: 0; flex: 1 1 260px; font-size: clamp(22px, 2.4vw, 34px); line-height: 1.15">Opportunità</h3><p style="margin: 0; flex: 1 1 320px; font-size: 17px; line-height: 1.55; color: #b4b4ac">Cerchiamo per te collaborazioni e nuove fonti di ricavo: brand, prodotti, affiliazioni.</p><span class="cv-arrow" aria-hidden="true">→</span></div>
+<div class="cv-row"><span class="cv-eyebrow" style="color: #e6ff3f; width: 48px">02</span><h3 class="cv-disp" style="margin: 0; flex: 1 1 260px; font-size: clamp(22px, 2.4vw, 34px); line-height: 1.15">I tuoi deal</h3><p style="margin: 0; flex: 1 1 320px; font-size: 17px; line-height: 1.55; color: #b4b4ac">Seguiamo le collaborazioni che ci passi tu: trattativa, scadenze, consegne e fatturazione.</p><span class="cv-arrow" aria-hidden="true">→</span></div>
+<div class="cv-row"><span class="cv-eyebrow" style="color: #e6ff3f; width: 48px">03</span><h3 class="cv-disp" style="margin: 0; flex: 1 1 260px; font-size: clamp(22px, 2.4vw, 34px); line-height: 1.15">Contratti</h3><p style="margin: 0; flex: 1 1 320px; font-size: 17px; line-height: 1.55; color: #b4b4ac">Li gestiamo e te li spieghiamo in parole normali. Li leggi sempre tu.</p><span class="cv-arrow" aria-hidden="true">→</span></div>
+<div class="cv-row"><span class="cv-eyebrow" style="color: #e6ff3f; width: 48px">04</span><h3 class="cv-disp" style="margin: 0; flex: 1 1 260px; font-size: clamp(22px, 2.4vw, 34px); line-height: 1.15">Modelli di monetizzazione</h3><p style="margin: 0; flex: 1 1 320px; font-size: 17px; line-height: 1.55; color: #b4b4ac">Costruiamo con te i modelli che fanno rendere il tuo progetto, non solo il prossimo brand.</p><span class="cv-arrow" aria-hidden="true">→</span></div>
+<div class="cv-row"><span class="cv-eyebrow" style="color: #e6ff3f; width: 48px">05</span><h3 class="cv-disp" style="margin: 0; flex: 1 1 260px; font-size: clamp(22px, 2.4vw, 34px); line-height: 1.15">Call one to one</h3><p style="margin: 0; flex: 1 1 320px; font-size: 17px; line-height: 1.55; color: #b4b4ac">Facoltative e a pagamento, se vuoi essere seguito sulla crescita o sulla parte creativa.</p><span class="cv-arrow" aria-hidden="true">→</span></div>
+<div class="cv-row"><span class="cv-eyebrow" style="color: #e6ff3f; width: 48px">06</span><h3 class="cv-disp" style="margin: 0; flex: 1 1 260px; font-size: clamp(22px, 2.4vw, 34px); line-height: 1.15">Community</h3><p style="margin: 0; flex: 1 1 320px; font-size: 17px; line-height: 1.55; color: #b4b4ac">Creator indipendenti con cui confrontarti, senza roster chiuso.</p><span class="cv-arrow" aria-hidden="true">→</span></div>
+<div style="border-top: 1px solid #2c2c28"></div>
+</div>
+</section>
+
+<!-- COME FUNZIONA (chiaro) -->
+<section id="come-funziona" style="background: #f4f2ee; color: #0e0e0c">
+<div style="max-width: 1360px; margin: 0 auto; padding: 112px 32px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 48px; padding-bottom: 64px">
+<h2 class="cv-disp" style="margin: 0; font-size: clamp(36px, 5.4vw, 76px); line-height: 1.04">Come funziona.</h2>
+<p class="cv-eyebrow" style="margin: 0; color: #55554f">(Tre passi)</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 300px; min-width: 0; background: #0e0e0c; color: #f4f2ee; border-radius: 32px; padding: 36px; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px; min-height: 340px"><span class="cv-disp" style="font-size: 64px; line-height: 1; color: #e6ff3f">01</span><h3 class="cv-disp" style="margin: 0; font-size: 24px; line-height: 1.2">Ci racconti come lavori</h3><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #c9c9c1">Una chiacchierata: cosa guadagni oggi, con chi lavori, dove vorresti arrivare.</p></div>
+<div style="flex: 1 1 300px; min-width: 0; background: #e6ff3f; color: #0e0e0c; border-radius: 32px; padding: 36px; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px; min-height: 340px"><span class="cv-disp" style="font-size: 64px; line-height: 1">02</span><h3 class="cv-disp" style="margin: 0; font-size: 24px; line-height: 1.2">Cerchiamo opportunità e costruiamo il modello</h3><p style="margin: 0; font-size: 17px; line-height: 1.55">Cerchiamo nuove opportunità, seguiamo quelle che porti tu e costruiamo insieme come monetizzare. Tu vedi tutto, sempre.</p></div>
+<div style="flex: 1 1 300px; min-width: 0; background: #0e0e0c; color: #f4f2ee; border-radius: 32px; padding: 36px; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px; min-height: 340px"><span class="cv-disp" style="font-size: 64px; line-height: 1; color: #e6ff3f">03</span><h3 class="cv-disp" style="margin: 0; font-size: 24px; line-height: 1.2">Il brand paga te</h3><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #c9c9c1">Poi ci giri la nostra quota, quella che ti avevamo detto prima di iniziare.</p></div>
+</div>
+<div style="margin-top: 48px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px" aria-label="Il flusso dei pagamenti">
+<span class="cv-eyebrow" style="padding: 14px 22px; border: 1.5px solid #0e0e0c; border-radius: 999px">Il brand</span><span aria-hidden="true" style="font-size: 22px">→</span>
+<span class="cv-eyebrow" style="padding: 14px 22px; border-radius: 999px; background: #e6ff3f; border: 1.5px solid #0e0e0c">Paga il creator</span><span aria-hidden="true" style="font-size: 22px">→</span>
+<span class="cv-eyebrow" style="padding: 14px 22px; border: 1.5px solid #0e0e0c; border-radius: 999px">Il creator gira la quota a Claroverso</span>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="domande" style="max-width: 1360px; margin: 0 auto; padding: 112px 32px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 48px; padding-bottom: 48px">
+<h2 class="cv-disp" style="margin: 0; font-size: clamp(36px, 5.4vw, 76px); line-height: 1.04">Domande.</h2>
+<p class="cv-eyebrow" style="margin: 0; color: #b4b4ac">(Le risposte brevi)</p>
+</div>
+<div>
+<details class="cv-faq"><summary>Per quali creator è?<span class="cv-plus" aria-hidden="true">+</span></summary><p>Per creator italiani che già guadagnano con i loro contenuti e vogliono crescere senza esclusive.</p></details>
+<details class="cv-faq"><summary>Come guadagna Claroverso?<span class="cv-plus" aria-hidden="true">+</span></summary><p>Con una commissione, dichiarata prima di iniziare. Il brand paga te e poi tu ci giri la nostra quota. Non ci sono abbonamenti obbligatori.</p></details>
+<details class="cv-faq"><summary>Devo firmare un'esclusiva?<span class="cv-plus" aria-hidden="true">+</span></summary><p>No, mai. Puoi lavorare con altri e andartene quando vuoi.</p></details>
+<details class="cv-faq"><summary>Cosa sono le call one to one?<span class="cv-plus" aria-hidden="true">+</span></summary><p>Sessioni a pagamento, facoltative, per chi vuole essere seguito sulla crescita o sulla parte creativa. Non sono necessarie per lavorare con noi.</p></details>
+<details class="cv-faq"><summary>Chi gestisce i contratti?<span class="cv-plus" aria-hidden="true">+</span></summary><p>Li gestiamo noi insieme a te, e tu puoi leggerli sempre. Te li spieghiamo in parole normali.</p></details>
+<details class="cv-faq"><summary>Dove lavorate?<span class="cv-plus" aria-hidden="true">+</span></summary><p>Per ora in Italia.</p></details>
+<div style="border-top: 1px solid #2c2c28"></div>
+</div>
+</section>
+
+<!-- CTA / NETWORK -->
+<section id="network" style="background: #e6ff3f; color: #0e0e0c">
+<div style="max-width: 1360px; margin: 0 auto; padding: 112px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 56px 72px">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<p class="cv-eyebrow" style="margin: 0">(Candidati)</p>
+<h2 class="cv-disp" style="margin: 0; font-size: clamp(36px, 4.6vw, 68px); line-height: 1.04">Entra nell'acceleratore.</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.55; max-width: 520px">Se crei contenuti, già guadagni e non vuoi firmare un'esclusiva per crescere, vogliamo conoscerti. Raccontaci cosa fai e come monetizzi oggi, come lo scriveresti a un amico che ne sa.</p>
+</div>
+<form id="creator-application" aria-label="Candidatura al network" style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="nome" class="cv-eyebrow">Nome</label><input id="nome" name="nome" required class="cv-in" type="text" autocomplete="name"></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="profilo" class="cv-eyebrow">Il tuo profilo principale</label><input id="profilo" name="profilo" required class="cv-in" type="text"></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="tema" class="cv-eyebrow">Di cosa parli</label><input id="tema" name="tema" required class="cv-in" type="text"></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="email" class="cv-eyebrow">Email</label><input id="email" name="email" required class="cv-in" type="email" autocomplete="email"></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="modello" class="cv-eyebrow">Come monetizzi oggi</label><textarea id="modello" name="modello" class="cv-in" rows="4" style="resize: vertical"></textarea></div>
+<p style="margin:0;font-size:13px;line-height:1.55">I dati inseriti verranno riportati in una bozza email indirizzata a Claroverso. Potrai verificarla e inviarla dalla tua app di posta.</p><div><button type="submit" class="cv-btn" style="background: #0e0e0c; color: #f4f2ee">Invia candidatura <span aria-hidden="true">→</span></button></div>
+</form>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background: #0e0e0c">
+<div style="max-width: 1360px; margin: 0 auto; padding: 72px 32px 48px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 16px; flex: 1 1 260px"><img src="/assets/3b6ce3ea6d04a5eda2a8bcfb08ca63aa.svg" alt="claroverso" style="height: 34px; width: auto; align-self: flex-start"><p style="margin: 0; font-size: 15px; color: #b4b4ac">L'acceleratore dei creator.</p></div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<a href="#cosa-facciamo" style="padding: 8px 0; font-size: 15px">Cosa facciamo</a><a href="#domande" style="padding: 8px 0; font-size: 15px">Domande</a><a href="#network" style="padding: 8px 0; font-size: 15px">Contatti</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 1.5; color: #b4b4ac"><a href="mailto:info@claroverso.com">info@claroverso.com</a><a href="#cookie-policy" data-cookie-policy>Cookie policy</a><button type="button" class="cv-cookie-settings" id="cookie-settings" hidden>Preferenze cookie</button></div>
+</div>
+<details class="cv-cookie-policy" id="cookie-policy">
+<summary>Informativa sui cookie</summary>
+<h3>Strumenti tecnici</h3>
+<p>Il sito Claroverso è una pagina informativa. Attualmente non utilizza cookie di profilazione, pubblicità o analisi del traffico. La preferenza relativa all'avviso cookie viene salvata nel browser tramite localStorage (chiave <code>claroverso-cookie-notice-v1</code>) per 180 giorni, per evitare che l'avviso ricompaia a ogni visita.</p>
+<h3>Servizi esterni</h3>
+<p>Il sito è ospitato su GitHub Pages. GitHub registra gli indirizzi IP dei visitatori per finalità di sicurezza. I caratteri tipografici vengono caricati tramite Google Fonts, che riceve le richieste necessarie alla loro visualizzazione. Per informazioni sul trattamento dei dati consulta le informative di <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> e <a href="https://policies.google.com/privacy?hl=it">Google</a>.</p>
+<h3>Gestione delle preferenze</h3>
+<p>Puoi cancellare la preferenza tramite le impostazioni del browser oppure riaprire l'avviso usando il collegamento Preferenze cookie nel footer. La navigazione rimane disponibile anche se non confermi l'avviso.</p>
+<h3>Contatti</h3>
+<p>Per informazioni relative a questa informativa scrivi a <a href="mailto:info@claroverso.com">info@claroverso.com</a>.</p>
+<p>Ultimo aggiornamento 28 novembre 2026.</p>
+</details>
+</footer>
+
+</div>
+<aside class="cv-cookie-banner" id="cookie-banner" aria-labelledby="cookie-banner-title" hidden>
+<div>
+<h2 id="cookie-banner-title">Cookie e privacy</h2>
+<p>Utilizziamo uno strumento tecnico per ricordare la presa visione di questo avviso. Non sono attivi cookie di profilazione o di analisi. Per maggiori informazioni, consulta la <a href="#cookie-policy" data-cookie-policy>Cookie policy</a>.</p>
+</div>
+<button type="button" class="cv-btn" id="cookie-acknowledge">Ho capito</button>
+</aside>
+<script>
+(function () {
+  const banner = document.getElementById('cookie-banner');
+  const settings = document.getElementById('cookie-settings');
+  const policy = document.getElementById('cookie-policy');
+  const acknowledge = document.getElementById('cookie-acknowledge');
+  const storageKey = 'claroverso-cookie-notice-v1';
+  const duration = 180 * 24 * 60 * 60 * 1000;
+  let expires = 0;
+  try { expires = Number(localStorage.getItem(storageKey)) || 0; } catch {}
+  banner.hidden = expires > Date.now();
+  settings.hidden = false;
+  acknowledge.addEventListener('click', () => {
+    try { localStorage.setItem(storageKey, String(Date.now() + duration)); } catch {}
+    banner.hidden = true;
+  });
+  settings.addEventListener('click', () => {
+    banner.hidden = false;
+    acknowledge.focus();
+  });
+  document.querySelectorAll('[data-cookie-policy]').forEach((link) => {
+    link.addEventListener('click', () => { policy.open = true; });
+  });
+  if (location.hash === '#cookie-policy') policy.open = true;
+}());
+</script>
+<script>
+(function(){
+ const form=document.getElementById('creator-application');
+ form.addEventListener('submit',function(event){
+  event.preventDefault();
+  const data=new FormData(form);
+  const message=['Nome: '+data.get('nome'),'Profilo: '+data.get('profilo'),'Di cosa parlo: '+data.get('tema'),'Email: '+data.get('email'),'Come monetizzo oggi: '+data.get('modello')].join('\n');
+  window.location.href='mailto:info@claroverso.com?subject='+encodeURIComponent('Candidatura creator non in esclusiva')+'&body='+encodeURIComponent(message);
+ });
+}());
+</script></body></html>
