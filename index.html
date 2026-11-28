@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claroverso</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0e0e0c;color:#f4f2ee;font-family:"Inter","Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.cv-disp{font-family:"Unbounded","Arial Black",sans-serif;font-weight:500;letter-spacing:-0.035em}
+.cv-eyebrow{font-family:"Inter",sans-serif;font-weight:600;font-size:12px;letter-spacing:0.08em;text-transform:uppercase}
+.cv-nav a.cv-link{font-size:14px;font-weight:500;padding:14px 4px;opacity:.85}
+.cv-nav a.cv-link:hover{opacity:1;color:var(--acc,#e6ff3f)}
+.cv-btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 28px;border:0;border-radius:999px;font-family:"Inter",sans-serif;font-weight:600;font-size:15px;cursor:pointer;transition:transform .15s ease}
+.cv-btn:hover{transform:translateY(-2px)}
+.cv-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 32px;padding:28px 0;border-top:1px solid #2c2c28;transition:padding .2s ease}
+.cv-row:hover{padding-left:16px}
+.cv-row:hover .cv-arrow{background:#e6ff3f;color:#0e0e0c;border-color:#e6ff3f}
+.cv-arrow{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border:1px solid #4a4a44;border-radius:999px;flex:none;transition:all .2s ease}
+@keyframes cv-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.cv-track{display:flex;width:max-content;animation:cv-marquee 28s linear infinite}
+@media (prefers-reduced-motion: reduce){.cv-track{animation:none}}
+details.cv-faq{border-top:1px solid #2c2c28;padding:0}
+details.cv-faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:26px 0;font-family:"Unbounded",sans-serif;font-weight:500;font-size:20px;letter-spacing:-0.02em;line-height:1.3}
+details.cv-faq summary::-webkit-details-marker{display:none}
+details.cv-faq summary .cv-plus{flex:none;width:40px;height:40px;border:1px solid #4a4a44;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;font-size:22px;line-height:1;transition:transform .2s ease}
+details.cv-faq[open] summary .cv-plus{transform:rotate(45deg);background:#e6ff3f;color:#0e0e0c;border-color:#e6ff3f}
+details.cv-faq p{margin:0;padding:0 64px 28px 0;font-size:17px;line-height:1.6;color:#b4b4ac;max-width:760px}
+#cosa-facciamo p,#cosa-facciamo .cv-eyebrow{color:#0e0e0c !important}
+#cosa-facciamo .cv-row{border-top-color:#0e0e0c}
+#cosa-facciamo .cv-arrow{border-color:#0e0e0c}
+#cosa-facciamo .cv-row:hover .cv-arrow{background:#0e0e0c;color:#e6ff3f;border-color:#0e0e0c}
+.cv-in{width:100%;box-sizing:border-box;min-height:52px;padding:14px 18px;border:1.5px solid #0e0e0c;border-radius:14px;background:#f4f2ee;color:#0e0e0c;font-family:"Inter",sans-serif;font-size:16px}
+.cv-in:focus{outline:3px solid #0e0e0c;outline-offset:2px}
+</style>
+
+</head>
+<body>
+
+
+<div style="width: 100%; overflow: hidden; background: #0e0e0c; color: #f4f2ee; --acc: #e6ff3f">
+
+<header style="max-width: 1360px; margin: 0 auto; padding: 20px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px">
+<a href="#top" aria-label="Claroverso, home" style="display: inline-flex; align-items: center; min-height: 44px"><img src="./assets/3b6ce3ea6d04a5eda2a8bcfb08ca63aa.svg" alt="claroverso" style="height: 34px; width: auto; display: block"></a>
+<nav class="cv-nav" aria-label="Principale" style="display: flex; flex-wrap: wrap; align-items: center; gap: 0 28px">
+<a class="cv-link" href="#cosa-facciamo">Cosa facciamo</a>
+<a class="cv-link" href="#come-funziona">Come funziona</a>
+<a class="cv-link" href="#contatti">Sei un creator?</a>
+<a class="cv-btn" href="#contatti" style="background: #e6ff3f; color: #0e0e0c; min-height: 44px; padding: 0 22px; font-size: 14px">Parliamone</a>
+</nav>
+</header>
+
+<section id="top" style="max-width: 1360px; margin: 0 auto; padding: 56px 32px 96px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 56px 48px">
+<div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 32px">
+<h1 class="cv-disp" style="margin: 0; font-size: clamp(34px, 5.4vw, 78px); line-height: 1.06; overflow-wrap: break-word; hyphens: auto">Collaborazioni <span style="position: relative; display: inline-block; color: #e6ff3f">in chiaro<svg viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; left: -2%; bottom: -14px; width: 104%; height: 18px"><path d="M4 16 C70 4 140 20 210 10 S340 6 396 12" fill="none" stroke="#e6ff3f" stroke-width="5" stroke-linecap="round"></path></svg></span>.</h1>
+<p style="margin: 0; font-size: clamp(18px, 1.6vw, 22px); line-height: 1.5; color: #d6d6ce; max-width: 560px">Strategia e creatività guidate dai dati, con i creator al centro.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a class="cv-btn" href="#contatti" style="background: #e6ff3f; color: #0e0e0c">Parliamone <span aria-hidden="true">→</span></a>
+<a class="cv-btn" href="#come-funziona" style="background: transparent; color: #f4f2ee; box-shadow: inset 0 0 0 1.5px #4a4a44">Come funziona</a>
+</div>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; position: relative; padding: 24px 0 56px">
+<div aria-hidden="true" style="position: absolute; inset: 0 8% 24px 0; background: #e6ff3f; border-radius: 120px 28px 120px 28px; transform: rotate(-4deg)"></div>
+<div role="img" aria-label="Illustrazione: influencer, creator, strategia, creatività, contratti e dati collegati da una linea continua a un brand al centro" style="position: relative; margin: 20px 0 0 12%; aspect-ratio: 4 / 5; background: #1d1d1a; border-radius: 96px 24px 96px 24px; overflow: hidden"><svg viewBox="0 0 400 500" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M70 110 C130 70 170 150 200 250 C230 150 270 70 330 110" stroke="#4a4a44" stroke-width="2"></path><path d="M60 250 C110 230 150 270 200 250 C250 230 290 270 340 250" stroke="#4a4a44" stroke-width="2"></path><path d="M70 390 C130 430 170 350 200 250 C230 350 270 430 330 390" stroke="#4a4a44" stroke-width="2"></path><path d="M70 110 C20 200 20 300 60 250 C100 200 120 330 70 390 C130 470 270 470 330 390 C380 330 360 200 340 250 C320 300 380 200 330 110 C270 30 130 30 70 110" stroke="#e6ff3f" stroke-width="5"></path><ellipse cx="200" cy="250" rx="78" ry="62" stroke="#2f6bff" stroke-width="3.5" transform="rotate(-8 200 250)"></ellipse></g><g fill="#f4f2ee"><rect x="15" y="92" width="110" height="36" rx="18"></rect><rect x="275" y="92" width="110" height="36" rx="18"></rect><rect x="5" y="232" width="110" height="36" rx="18"></rect><rect x="285" y="232" width="110" height="36" rx="18"></rect><rect x="15" y="372" width="110" height="36" rx="18"></rect><rect x="275" y="372" width="110" height="36" rx="18"></rect></g><g fill="#0e0e0c" font-family="Inter, sans-serif" font-weight="600" font-size="15" text-anchor="middle"><text x="70" y="115">influencer</text><text x="330" y="115">creator</text><text x="60" y="255">strategia</text><text x="340" y="255">creatività</text><text x="70" y="395">contratti</text><text x="330" y="395">dati</text></g><rect x="138" y="203" width="124" height="94" rx="22" fill="#0e0e0c" stroke="#e6ff3f" stroke-width="3"></rect><g transform="translate(159 229.4) scale(0.0677)"><path d="M410 590 C250 610 20 490 15 300 C10 120 160 20 310 20 C410 20 470 60 520 130 L785 555 L1190 25" fill="none" stroke="#e6ff3f" stroke-width="185" stroke-linecap="butt" stroke-linejoin="miter"></path><rect x="1095" y="-70" width="190" height="190" fill="#e6ff3f"></rect></g></svg></div>
+<svg aria-hidden="true" width="72" height="72" viewBox="0 0 24 24" style="position: absolute; right: -6px; top: 0"><path d="M12 1 C12.8 8 16 11.2 23 12 C16 12.8 12.8 16 12 23 C11.2 16 8 12.8 1 12 C8 11.2 11.2 8 12 1Z" fill="#f4f2ee"></path></svg>
+</div>
+</section>
+
+<section id="cosa-facciamo" style="background: #e6ff3f; color: #0e0e0c">
+<div style="max-width: 1360px; margin: 0 auto; padding: 112px 32px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 48px; padding-bottom: 56px">
+<h2 class="cv-disp" style="margin: 0; font-size: clamp(36px, 5.4vw, 76px); line-height: 1.04">Cosa facciamo.</h2>
+<p class="cv-eyebrow" style="margin: 0; color: #b4b4ac">(Tre formule)</p>
+</div>
+<div>
+<div class="cv-row"><span class="cv-eyebrow" style="color: #e6ff3f; width: 48px">01</span><h3 class="cv-disp" style="margin: 0; flex: 1 1 260px; font-size: clamp(22px, 2.4vw, 34px); line-height: 1.15">Influencer e creator activation</h3><p style="margin: 0; flex: 1 1 320px; font-size: 17px; line-height: 1.55; color: #b4b4ac">Scegliamo i creator giusti per il tuo brand e attiviamo la collaborazione, dalla trattativa alla pubblicazione.</p><span class="cv-arrow" aria-hidden="true">→</span></div>
+<div class="cv-row"><span class="cv-eyebrow" style="color: #e6ff3f; width: 48px">02</span><h3 class="cv-disp" style="margin: 0; flex: 1 1 260px; font-size: clamp(22px, 2.4vw, 34px); line-height: 1.15">UGC campaign</h3><p style="margin: 0; flex: 1 1 320px; font-size: 17px; line-height: 1.55; color: #b4b4ac">Contenuti realizzati dai creator, pronti per i tuoi canali e per le tue campagne a pagamento.</p><span class="cv-arrow" aria-hidden="true">→</span></div>
+<div class="cv-row"><span class="cv-eyebrow" style="color: #e6ff3f; width: 48px">03</span><h3 class="cv-disp" style="margin: 0; flex: 1 1 260px; font-size: clamp(22px, 2.4vw, 34px); line-height: 1.15">TikTok Shop affiliate management</h3><p style="margin: 0; flex: 1 1 320px; font-size: 17px; line-height: 1.55; color: #b4b4ac">Reclutiamo e coordiniamo i creator affiliati del tuo negozio su TikTok Shop, per vendere in modo continuativo.</p><span class="cv-arrow" aria-hidden="true">→</span></div>
+<div style="border-top: 1px solid #0e0e0c"></div>
+</div>
+</div>
+</section>
+
+<section id="come-funziona" style="background: #f4f2ee; color: #0e0e0c">
+<div style="max-width: 1360px; margin: 0 auto; padding: 112px 32px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 48px; padding-bottom: 64px">
+<h2 class="cv-disp" style="margin: 0; font-size: clamp(36px, 5.4vw, 76px); line-height: 1.04">Come funziona.</h2>
+<p class="cv-eyebrow" style="margin: 0; color: #55554f">(Tre passi)</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 300px; min-width: 0; background: #0e0e0c; color: #f4f2ee; border-radius: 32px; padding: 36px; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px; min-height: 320px"><span class="cv-disp" style="font-size: 64px; line-height: 1; color: #e6ff3f">01</span><h3 class="cv-disp" style="margin: 0; font-size: 24px; line-height: 1.2">Strategia e selezione</h3><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #c9c9c1">Partiamo dai tuoi obiettivi e scegliamo a mano i creator giusti per prodotto, pubblico e budget.</p></div>
+<div style="flex: 1 1 300px; min-width: 0; background: #e6ff3f; color: #0e0e0c; border-radius: 32px; padding: 36px; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px; min-height: 320px"><span class="cv-disp" style="font-size: 64px; line-height: 1">02</span><h3 class="cv-disp" style="margin: 0; font-size: 24px; line-height: 1.2">Attivazione</h3><p style="margin: 0; font-size: 17px; line-height: 1.55">Contratti, brief, approvazioni, tempistiche e pagamenti li gestiamo noi, con controlli di brand safety.</p></div>
+<div style="flex: 1 1 300px; min-width: 0; background: #0e0e0c; color: #f4f2ee; border-radius: 32px; padding: 36px; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px; min-height: 320px"><span class="cv-disp" style="font-size: 64px; line-height: 1; color: #e6ff3f">03</span><h3 class="cv-disp" style="margin: 0; font-size: 24px; line-height: 1.2">Misurazione</h3><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #c9c9c1">Misuriamo i risultati sui tuoi KPI e ti consegniamo un report chiaro a fine campagna.</p></div>
+</div>
+</div>
+</section>
+
+<section id="contatti" style="background: #e6ff3f; color: #0e0e0c">
+<div style="max-width: 1360px; margin: 0 auto; padding: 112px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 56px 72px">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<p class="cv-eyebrow" style="margin: 0">(Contatti)</p>
+<h2 class="cv-disp" style="margin: 0; font-size: clamp(36px, 4.6vw, 68px); line-height: 1.04">Parliamone.</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.55; max-width: 520px">Raccontaci cosa vuoi ottenere con i creator. Ti rispondiamo con una prima idea e con i costi.</p>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; align-items: center"><a class="cv-btn" href="mailto:contatto@claroverso.it" style="background: #0e0e0c; color: #f4f2ee; min-height: 64px; padding: 0 36px; font-size: 17px">Scrivici <span aria-hidden="true">→</span></a></div>
+</div>
+</section>
+
+<footer style="background: #0e0e0c">
+<div style="max-width: 1360px; margin: 0 auto; padding: 36px 32px 28px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 20px 40px">
+<div style="display: flex; flex-direction: column; gap: 16px; flex: 1 1 260px"><img src="./assets/3b6ce3ea6d04a5eda2a8bcfb08ca63aa.svg" alt="claroverso" style="height: 34px; width: auto; align-self: flex-start"><p style="margin: 0; font-size: 15px; color: #b4b4ac">Creator e brand, in chiaro.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 0 24px">
+<a href="#cosa-facciamo" style="padding: 8px 0; font-size: 15px">Cosa facciamo</a><a href="#come-funziona" style="padding: 8px 0; font-size: 15px">Come funziona</a><a href="#contatti" style="padding: 8px 0; font-size: 15px">Sei un creator?</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 1.5; color: #b4b4ac"><span>[Email]</span><span>[Instagram] · [TikTok] · [LinkedIn]</span><span>[Ragione sociale]</span><span>P. IVA [P. IVA]</span><span>[Privacy e cookie]</span></div>
+</div>
+</footer>
+
+</div>
+
+</body>
+</html>
