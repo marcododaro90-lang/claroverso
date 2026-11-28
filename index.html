@@ -35,6 +35,13 @@ details.cv-faq p{margin:0;padding:0 64px 28px 0;font-size:17px;line-height:1.6;c
 #cosa-facciamo .cv-row:hover .cv-arrow{background:#0e0e0c;color:#e6ff3f;border-color:#0e0e0c}
 .cv-in{width:100%;box-sizing:border-box;min-height:52px;padding:14px 18px;border:1.5px solid #0e0e0c;border-radius:14px;background:#f4f2ee;color:#0e0e0c;font-family:"Inter",sans-serif;font-size:16px}
 .cv-in:focus{outline:3px solid #0e0e0c;outline-offset:2px}
+
+.cv-hero{max-width:1360px;margin:0 auto;padding:56px 32px 88px;box-sizing:border-box}
+.cv-hero-copy{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px 56px;align-items:end;margin-bottom:40px}
+.cv-hero-actions{display:flex;flex-direction:column;gap:24px}
+.cv-mosaic{display:block;position:relative;border-radius:32px;overflow:hidden;background:#1d1d1a;box-shadow:10px 10px 0 #e6ff3f}
+.cv-mosaic img{display:block;width:100%;height:auto}
+@media(max-width:760px){.cv-hero{padding:40px 20px 64px}.cv-hero-copy{grid-template-columns:1fr;gap:24px;margin-bottom:28px}.cv-mosaic{border-radius:20px;box-shadow:6px 6px 0 #e6ff3f}}
 </style>
 
 </head>
@@ -53,20 +60,21 @@ details.cv-faq p{margin:0;padding:0 64px 28px 0;font-size:17px;line-height:1.6;c
 </nav>
 </header>
 
-<section id="top" style="max-width: 1360px; margin: 0 auto; padding: 56px 32px 96px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 56px 48px">
-<div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 32px">
+<section id="top" class="cv-hero">
+<div class="cv-hero-copy">
 <h1 class="cv-disp" style="margin: 0; font-size: clamp(34px, 5.4vw, 78px); line-height: 1.06; overflow-wrap: break-word; hyphens: auto">Collaborazioni <span style="position: relative; display: inline-block; color: #e6ff3f">in chiaro<svg viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; left: -2%; bottom: -14px; width: 104%; height: 18px"><path d="M4 16 C70 4 140 20 210 10 S340 6 396 12" fill="none" stroke="#e6ff3f" stroke-width="5" stroke-linecap="round"></path></svg></span>.</h1>
+<div class="cv-hero-actions">
 <p style="margin: 0; font-size: clamp(18px, 1.6vw, 22px); line-height: 1.5; color: #d6d6ce; max-width: 560px">Strategia e creatività guidate dai dati, con i creator al centro.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <a class="cv-btn" href="#contatti" style="background: #e6ff3f; color: #0e0e0c">Parliamone <span aria-hidden="true">→</span></a>
 <a class="cv-btn" href="#come-funziona" style="background: transparent; color: #f4f2ee; box-shadow: inset 0 0 0 1.5px #4a4a44">Come funziona</a>
 </div>
 </div>
-<div style="flex: 1 1 420px; min-width: 0; position: relative; padding: 24px 0 56px">
-<div aria-hidden="true" style="position: absolute; inset: 0 8% 24px 0; background: #e6ff3f; border-radius: 120px 28px 120px 28px; transform: rotate(-4deg)"></div>
-<div role="img" aria-label="Illustrazione: influencer, creator, strategia, creatività, contratti e dati collegati da una linea continua a un brand al centro" style="position: relative; margin: 20px 0 0 12%; aspect-ratio: 4 / 5; background: #1d1d1a; border-radius: 96px 24px 96px 24px; overflow: hidden"><svg viewBox="0 0 400 500" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M70 110 C130 70 170 150 200 250 C230 150 270 70 330 110" stroke="#4a4a44" stroke-width="2"></path><path d="M60 250 C110 230 150 270 200 250 C250 230 290 270 340 250" stroke="#4a4a44" stroke-width="2"></path><path d="M70 390 C130 430 170 350 200 250 C230 350 270 430 330 390" stroke="#4a4a44" stroke-width="2"></path><path d="M70 110 C20 200 20 300 60 250 C100 200 120 330 70 390 C130 470 270 470 330 390 C380 330 360 200 340 250 C320 300 380 200 330 110 C270 30 130 30 70 110" stroke="#e6ff3f" stroke-width="5"></path><ellipse cx="200" cy="250" rx="78" ry="62" stroke="#2f6bff" stroke-width="3.5" transform="rotate(-8 200 250)"></ellipse></g><g fill="#f4f2ee"><rect x="15" y="92" width="110" height="36" rx="18"></rect><rect x="275" y="92" width="110" height="36" rx="18"></rect><rect x="5" y="232" width="110" height="36" rx="18"></rect><rect x="285" y="232" width="110" height="36" rx="18"></rect><rect x="15" y="372" width="110" height="36" rx="18"></rect><rect x="275" y="372" width="110" height="36" rx="18"></rect></g><g fill="#0e0e0c" font-family="Inter, sans-serif" font-weight="600" font-size="15" text-anchor="middle"><text x="70" y="115">influencer</text><text x="330" y="115">creator</text><text x="60" y="255">strategia</text><text x="340" y="255">creatività</text><text x="70" y="395">contratti</text><text x="330" y="395">dati</text></g><rect x="138" y="203" width="124" height="94" rx="22" fill="#0e0e0c" stroke="#e6ff3f" stroke-width="3"></rect><g transform="translate(159 229.4) scale(0.0677)"><path d="M410 590 C250 610 20 490 15 300 C10 120 160 20 310 20 C410 20 470 60 520 130 L785 555 L1190 25" fill="none" stroke="#e6ff3f" stroke-width="185" stroke-linecap="butt" stroke-linejoin="miter"></path><rect x="1095" y="-70" width="190" height="190" fill="#e6ff3f"></rect></g></svg></div>
-<svg aria-hidden="true" width="72" height="72" viewBox="0 0 24 24" style="position: absolute; right: -6px; top: 0"><path d="M12 1 C12.8 8 16 11.2 23 12 C16 12.8 12.8 16 12 23 C11.2 16 8 12.8 1 12 C8 11.2 11.2 8 12 1Z" fill="#f4f2ee"></path></svg>
 </div>
+<picture class="cv-mosaic">
+<source media="(max-width: 600px)" srcset="./assets/hero-mosaic-mobile.webp">
+<img src="./assets/hero-mosaic.webp" width="1636" height="666" alt="Mosaico fotografico di ritratti, produzione video, lifestyle, sport, beauty e tecnologia" fetchpriority="high" decoding="async">
+</picture>
 </section>
 
 <section id="cosa-facciamo" style="background: #e6ff3f; color: #0e0e0c">
