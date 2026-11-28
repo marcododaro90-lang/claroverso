@@ -36,13 +36,15 @@
 
 .cv-blog-carousel-controls{display:none}
 @media(max-width:760px){
-  #blog .cv-blog-carousel-controls{display:flex;justify-content:flex-end;gap:10px;margin-bottom:18px}
+  #blog .cv-blog-carousel-controls{display:flex;justify-content:space-between;gap:10px;margin-bottom:14px}
   #blog .cv-blog-carousel-controls button{display:grid;place-items:center;width:44px;height:44px;border:1px solid #77776d;border-radius:50%;background:#181816;color:#e6ff3f;font-size:24px;cursor:pointer}
   #blog .cv-blog-carousel-controls button:disabled{opacity:.35;cursor:default}
   #blog .cv-blog-carousel-controls button:focus-visible{outline:2px solid #e6ff3f;outline-offset:3px}
-  #blog .cv-blog-carousel{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,86%);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:0;scrollbar-width:none;padding-bottom:6px;align-items:stretch}
+  #blog .cv-blog-carousel{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,100%);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:0;scrollbar-width:none;padding-bottom:6px;align-items:stretch}
   #blog .cv-blog-carousel::-webkit-scrollbar{display:none}
   #blog .cv-blog-carousel .cv-blog-card{scroll-snap-align:start}
   #blog .cv-blog-carousel .cv-blog-card:hover{transform:none}
   #blog .cv-blog-carousel .cv-blog-card-copy{padding:20px}
 }
+
+@media(max-width:760px){#blog .cv-blog-carousel-controls .cv-blog-pause{width:auto;min-width:44px;padding:0 14px;font-size:13px}}
