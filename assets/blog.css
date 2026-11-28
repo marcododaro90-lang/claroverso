@@ -33,3 +33,16 @@
 .cv-blog-card:focus-visible,.cv-blog-more:focus-visible{outline:3px solid #e6ff3f;outline-offset:4px}
 @media(max-width:900px){.cv-blog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cv-blog-feature .cv-blog-card-copy{padding:24px}}
 @media(max-width:600px){.cv-blog-section{padding:64px 20px}.cv-blog-grid{grid-template-columns:1fr}.cv-blog-feature{display:flex}.cv-blog-feature img{min-height:0;height:auto}.cv-blog-card-copy{padding:22px}.cv-article{padding:32px 20px 64px}.cv-article-hero{margin-top:24px}.cv-article-body{font-size:16px}.cv-article-cta{padding:20px}}
+
+.cv-blog-carousel-controls{display:none}
+@media(max-width:760px){
+  #blog .cv-blog-carousel-controls{display:flex;justify-content:flex-end;gap:10px;margin-bottom:18px}
+  #blog .cv-blog-carousel-controls button{display:grid;place-items:center;width:44px;height:44px;border:1px solid #77776d;border-radius:50%;background:#181816;color:#e6ff3f;font-size:24px;cursor:pointer}
+  #blog .cv-blog-carousel-controls button:disabled{opacity:.35;cursor:default}
+  #blog .cv-blog-carousel-controls button:focus-visible{outline:2px solid #e6ff3f;outline-offset:3px}
+  #blog .cv-blog-carousel{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,86%);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:0;scrollbar-width:none;padding-bottom:6px;align-items:stretch}
+  #blog .cv-blog-carousel::-webkit-scrollbar{display:none}
+  #blog .cv-blog-carousel .cv-blog-card{scroll-snap-align:start}
+  #blog .cv-blog-carousel .cv-blog-card:hover{transform:none}
+  #blog .cv-blog-carousel .cv-blog-card-copy{padding:20px}
+}
