@@ -1,5 +1,48 @@
 [
   {
+    "slug": "youtube-creator-partnerships-brand-creator-2026",
+    "title": "YouTube Creator Partnerships: come costruire collaborazioni che durano nel tempo",
+    "category": "Strategia",
+    "description": "Le novità di YouTube e un metodo per progettare partnership tra brand e creator, dalla proposta commerciale alla misurazione.",
+    "intro": "Un video sponsorizzato può continuare a raggiungere persone anche mesi dopo la pubblicazione. Per un brand che vende prodotti da spiegare, comparare o dimostrare, questa caratteristica di YouTube offre un modo per costruire collaborazioni con una prospettiva più lunga. Le novità annunciate da YouTube il 23 settembre 2026 durante Made On YouTube rendono particolarmente interessante ripensare il rapporto tra creator, contenuti e investimento pubblicitario.",
+    "sections": [
+      [
+        "Cosa cambia per le collaborazioni su YouTube",
+        "YouTube ha annunciato strumenti per semplificare la gestione delle partnership in Studio, incluse funzionalità future di Ask Studio dedicate alle proposte commerciali e ai media kit. Ha inoltre descritto ulteriori test sui segmenti sponsorizzati dinamici. È importante distinguere le funzionalità annunciate da quelle effettivamente disponibili nel proprio account: verifica requisiti e disponibilità geografica prima di inserirle nel piano commerciale."
+      ],
+      [
+        "Progettare una collaborazione attorno alla ricerca",
+        "Un brief può partire dalle domande che i potenziali clienti pongono prima di comprare. Per un prodotto tecnologico, ad esempio, individua i dubbi relativi alla compatibilità, alla configurazione e all'utilizzo quotidiano. Scegli un creator che sappia rispondere in modo credibile e lascia che costruisca una dimostrazione utile. Concorda un video principale e, se opportuno, uno Short che presenti un aspetto specifico e rimandi all'approfondimento."
+      ],
+      [
+        "Concordare l'accesso del brand e il budget media",
+        "La funzione Brand Partner Access permette di condividere con il brand le statistiche organiche e pubblicitarie del video e abilita la promozione tramite Creator Partnerships Boost. Prima di autorizzare la promozione, definisci separatamente il compenso per produzione e pubblicazione, la durata dell'utilizzo pubblicitario e le condizioni di rinnovo. YouTube raccomanda di concordare i diritti di utilizzo direttamente con l'inserzionista."
+      ],
+      [
+        "Misurare il valore dopo la pubblicazione",
+        "Prevedi rilevazioni a 7, 30 e 90 giorni. Per la notorietà considera copertura e tempo di visione, per l'interesse analizza le domande nei commenti e i clic sui link dedicati. Per le vendite verifica gli ordini attribuibili, tenendo conto della finestra di attribuzione e delle altre attività di marketing in corso. Distingui le visualizzazioni organiche da quelle ottenute grazie al budget pubblicitario per capire il contributo di ciascuna attività."
+      ],
+      [
+        "Costruire una partnership continuativa",
+        "Se la prima collaborazione genera interesse qualificato, progetta un secondo contenuto a partire dalle obiezioni emerse. Può essere una guida avanzata, una prova dopo un periodo di utilizzo o un approfondimento destinato a una nicchia specifica. Un accordo continuativo può prevedere momenti di verifica, compensi concordati per ogni fase e criteri trasparenti per decidere il rinnovo."
+      ]
+    ],
+    "takeaway": "Su YouTube la durata del contenuto diventa una variabile strategica. Progetta le collaborazioni pensando alle domande dei clienti, ai diritti negoziati e ai risultati che maturano nel tempo.",
+    "date": "2026-11-30",
+    "image": "/assets/blog/youtube-creator-partnerships.webp",
+    "photo_source": "https://unsplash.com/photos/person-holding-camera-lens-in-workspace-pja45txgr1g",
+    "sources": [
+      [
+        "YouTube Blog – Bringing brands and creators together to help you earn more, 23 settembre 2026",
+        "https://blog.youtube/news-and-events/made-on-youtube-creator-monetization-shopping/"
+      ],
+      [
+        "YouTube Help – Sharing brand partner access to your video",
+        "https://support.google.com/youtube/answer/15672082"
+      ]
+    ]
+  },
+  {
     "slug": "live-shopping-tiktok-shop-report-2026",
     "title": "Live shopping su TikTok Shop: come trasformare le dirette in un canale di vendita",
     "category": "Social commerce",
