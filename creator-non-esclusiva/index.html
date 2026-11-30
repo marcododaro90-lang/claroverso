@@ -43,6 +43,24 @@ details.cv-faq p{margin:0;padding:0 64px 28px 0;font-size:17px;line-height:1.6;c
 
 body{overflow-wrap:break-word}
 @media(max-width:760px){header{flex-wrap:nowrap!important;gap:12px!important;padding:16px 20px!important}header img{height:23px!important;max-width:100%}.cv-nav{flex-wrap:nowrap!important;gap:0!important}.cv-nav .cv-link{display:none}.cv-nav .cv-btn{white-space:nowrap;padding:0 18px!important}section#top{padding:40px 20px 56px!important;gap:32px!important}section[style*="112px 32px"],section>div[style*="112px 32px"]{padding:64px 20px!important}section#top h1{font-size:clamp(34px,9vw,70px)!important}details.cv-faq summary{font-size:17px}details.cv-faq p{padding-right:12px}.cv-row:hover{padding-left:0}}
+
+.cv-tax-wrap{max-width:1360px;margin:auto;padding:96px 32px;box-sizing:border-box}
+.cv-tax-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:36px}
+.cv-tax-panel{border:1px solid #3a3a35;border-radius:24px;padding:26px;background:#181816;min-width:0}
+.cv-tax-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.cv-tax-fields label{display:flex;flex-direction:column;gap:8px;font-size:14px;font-weight:600}
+.cv-tax-fields input,.cv-tax-fields select{width:100%;box-sizing:border-box;min-height:48px;background:#0e0e0c;color:#f4f2ee;border:1px solid #66665c;border-radius:12px;padding:12px;font:inherit}
+.cv-tax-fields [hidden],#cv-tax-calculator [hidden]{display:none!important}
+.cv-tax-note{font-size:13px;line-height:1.65;color:#b4b4ac}
+.cv-tax-results{margin:0;display:grid;gap:14px}
+.cv-tax-results>div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #3a3a35;padding:0 0 12px}
+.cv-tax-results dt{font-size:15px;color:#d6d6ce}
+.cv-tax-results dd{font-weight:600;margin:0;text-align:right;white-space:nowrap}
+.cv-tax-split{display:grid;grid-template-columns:7fr 3fr;gap:4px;height:12px;border-radius:999px;overflow:hidden;margin:22px 0}
+.cv-tax-split span:first-child{background:#e6ff3f}.cv-tax-split span:last-child{background:#8d8d81}
+.cv-tax-total{font-size:clamp(24px,3vw,42px);color:#e6ff3f;font-weight:600;margin:6px 0 20px}
+.cv-tax-panel a{color:#e6ff3f;text-decoration:underline}
+@media(max-width:760px){.cv-tax-wrap{padding:64px 20px}.cv-tax-layout{grid-template-columns:1fr;gap:18px}.cv-tax-panel{padding:20px}.cv-tax-fields{grid-template-columns:1fr}.cv-tax-results dt{font-size:14px}}
 </style>
 </head><body>
 
@@ -180,6 +198,41 @@ body{overflow-wrap:break-word}
 </section>
 
 <!-- FAQ -->
+<section id="cv-tax-calculator" style="background:#0e0e0c;color:#f4f2ee">
+<div class="cv-tax-wrap">
+<h2 class="cv-disp" style="font-size:clamp(30px,4.5vw,62px);line-height:1.1;margin:0">Quanto ti resta?</h2>
+<p style="font-size:18px;line-height:1.6;max-width:780px;color:#d6d6ce">Simula una collaborazione. Stimiamo prima le imposte e i contributi sul tuo compenso, poi ripartiamo il residuo al 70% per te e al 30% per Claroverso.</p>
+<div class="cv-tax-layout">
+<form class="cv-tax-panel" id="cv-tax-form" aria-label="Calcolatore compenso creator">
+<div class="cv-tax-fields">
+<label>Importo della collaborazione (€)<input id="cv-fee" type="number" min="0" max="1000000" step="0.01" value="1000" required></label>
+<label>Regime fiscale<select id="cv-regime"><option value="f15">Forfettario 15%</option><option value="f5">Forfettario 5% (se spettante)</option><option value="ordinary">Ordinario – persona fisica</option></select></label>
+<label>Cliente (B2B)<select id="cv-country"><option value="it">Italia</option><option value="eu">Estero – UE</option><option value="extra">Estero – extra UE</option></select></label>
+<label id="cv-vat-mode-label" hidden>Importo indicato<select id="cv-vat-mode"><option value="net">IVA esclusa</option><option value="gross">IVA inclusa al 22%</option></select></label>
+<label id="cv-coeff-label">Coefficiente di redditività (%)<input id="cv-coeff" type="number" min="0" max="100" step="1" value="78"></label>
+<label>Aliquota contributiva stimata (%)<input id="cv-contrib" type="number" min="0" max="100" step="0.01" value="26.07"></label>
+<label id="cv-income-label" hidden>Reddito imponibile IRPEF annuo già previsto (€)<input id="cv-income" type="number" min="0" max="10000000" step="1" value="0"></label>
+<label id="cv-add-label" hidden>Addizionali stimate (%)<input id="cv-add" type="number" min="0" max="100" step="0.1" value="0"></label>
+</div>
+<p class="cv-tax-note" id="cv-tax-context"></p>
+<p class="cv-tax-note">Impostazione indicativa per professionista italiano in Gestione Separata senza altra previdenza obbligatoria. Modifica coefficiente e aliquota in base al tuo inquadramento. Per gestioni con contributi minimi o altri meccanismi serve una stima personalizzata.</p>
+</form>
+<div class="cv-tax-panel" aria-live="polite" aria-atomic="true"><p class="cv-eyebrow" style="color:#b4b4ac;margin:0">Il tuo compenso stimato</p><p class="cv-tax-total" id="cv-creator">—</p>
+<dl class="cv-tax-results">
+<div><dt>Totale fattura</dt><dd id="cv-invoice">—</dd></div>
+<div><dt>IVA sul compenso</dt><dd id="cv-vat">—</dd></div>
+<div><dt>Compenso al netto IVA</dt><dd id="cv-base">—</dd></div>
+<div><dt>Contributi stimati</dt><dd id="cv-contrib-out">—</dd></div>
+<div><dt>Imposte stimate</dt><dd id="cv-tax-out">—</dd></div>
+<div><dt>Residuo da ripartire</dt><dd id="cv-residual">—</dd></div>
+<div><dt>Claroverso · 30% del residuo</dt><dd id="cv-agency">—</dd></div>
+<div><dt>Creator · 70% del residuo</dt><dd id="cv-creator-out">—</dd></div>
+<div><dt>Percentuale creator sul compenso</dt><dd id="cv-creator-pct">—</dd></div>
+<div><dt>Percentuale agenzia sul compenso</dt><dd id="cv-agency-pct">—</dd></div>
+</dl><div class="cv-tax-split" aria-hidden="true"><span></span><span></span></div>
+<p class="cv-tax-note">Simulazione indicativa 2026. Stima prudenziale prima della commissione, senza deduzioni di costi, detrazioni, massimali contributivi, ritenute estere, bollo, rivalsa o eventuale IVA sulla commissione. La ritenuta d'acconto italiana è un anticipo delle imposte, non un costo aggiuntivo. L'ordinario può beneficiare della deducibilità dei costi effettivi ove spettante.</p>
+<p class="cv-tax-note">Fonti: <a href="https://www.normattiva.it/eli/id/2014/12/29/14G00203/CONSOLIDATED" target="_blank" rel="noopener">regime forfettario</a> · <a href="https://www.normattiva.it/eli/id/2025/12/30/25G00212/CONSOLIDATED" target="_blank" rel="noopener">IRPEF 2026</a> · <a href="https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.gestione-separata-le-aliquote-contributive-per-il-2026.html" target="_blank" rel="noopener">contributi INPS</a>.</p>
+</div></div></div></section>
 <section id="domande" style="max-width: 1360px; margin: 0 auto; padding: 112px 32px; box-sizing: border-box">
 <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 48px; padding-bottom: 48px">
 <h2 class="cv-disp" style="margin: 0; font-size: clamp(36px, 5.4vw, 76px); line-height: 1.04">Domande.</h2>
@@ -282,4 +335,28 @@ body{overflow-wrap:break-word}
   window.location.href='mailto:info@claroverso.com?subject='+encodeURIComponent('Candidatura creator non in esclusiva')+'&body='+encodeURIComponent(message);
  });
 }());
-</script></body></html>
+</script><script>
+(function(){
+ const form=document.getElementById('cv-tax-form');
+ const get=id=>document.getElementById(id);
+ const money=n=>new Intl.NumberFormat('it-IT',{style:'currency',currency:'EUR'}).format(n);
+ const pct=n=>new Intl.NumberFormat('it-IT',{maximumFractionDigits:2}).format(n)+'%';
+ const num=id=>Math.max(0,Number(get(id).value)||0);
+ const rate=id=>Math.min(100,num(id))/100;
+ function irpef(x){return Math.min(x,28000)*.23+Math.min(Math.max(x-28000,0),22000)*.33+Math.max(x-50000,0)*.43}
+ function render(){
+  const ordinary=get('cv-regime').value==='ordinary', domestic=get('cv-country').value==='it', vatRate=ordinary&&domestic?.22:0;
+  get('cv-vat-mode-label').hidden=!vatRate;get('cv-coeff-label').hidden=ordinary;get('cv-income-label').hidden=!ordinary;get('cv-add-label').hidden=!ordinary;
+  const amount=num('cv-fee'), base=vatRate&&get('cv-vat-mode').value==='gross'?amount/(1+vatRate):amount;
+  const vat=base*vatRate, income=base*(ordinary?1:rate('cv-coeff')), contrib=income*rate('cv-contrib'), taxable=Math.max(0,income-contrib), previous=num('cv-income');
+  const tax=ordinary?irpef(previous+taxable)-irpef(previous)+taxable*rate('cv-add'):taxable*(get('cv-regime').value==='f5'?.05:.15);
+  const rest=Math.max(0,base-contrib-tax), creator=rest*.7, agency=rest*.3;
+  const values={'cv-invoice':base+vat,'cv-vat':vat,'cv-base':base,'cv-contrib-out':contrib,'cv-tax-out':tax,'cv-residual':rest,'cv-agency':agency,'cv-creator':creator,'cv-creator-out':creator};
+  Object.entries(values).forEach(([id,v])=>get(id).textContent=money(v));
+  get('cv-creator-pct').textContent=pct(base?creator/base*100:0);get('cv-agency-pct').textContent=pct(base?agency/base*100:0);
+  get('cv-tax-context').textContent=domestic?(ordinary?'Italia: IVA ordinaria 22%, ove applicabile. L’IVA viene esclusa dal riparto.':'Italia: fattura in regime forfettario senza addebito IVA.'):'Estero B2B: per prestazioni generiche si assume l’assenza di IVA italiana. Imposte sul reddito e contributi rimangono stimati in Italia; eventuali eccezioni o prelievi esteri sono esclusi.';
+ }
+ form.addEventListener('input',render);form.addEventListener('change',render);form.addEventListener('submit',e=>e.preventDefault());render();
+}());
+</script>
+</body></html>
