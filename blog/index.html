@@ -101,24 +101,12 @@ details.cv-faq p{margin:0;padding:0 64px 28px 0;font-size:17px;line-height:1.6;c
 <div style="display: flex; flex-wrap: wrap; gap: 0 24px">
 <a href="/#cosa-facciamo" style="padding: 8px 0; font-size: 15px">Cosa facciamo</a><a href="/#contatti" style="padding: 8px 0; font-size: 15px">Sei un creator?</a><a href="/blog/" style="padding: 8px 0; font-size: 15px">Blog</a>
 </div>
-<div style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 1.5; color: #b4b4ac"><a href="mailto:info@claroverso.com">info@claroverso.com</a><a href="#cookie-policy" data-cookie-policy>Cookie policy</a><button type="button" class="cv-cookie-settings" id="cookie-settings" hidden>Preferenze cookie</button></div>
+<div style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 1.5; color: #b4b4ac"><a href="mailto:info@claroverso.com">info@claroverso.com</a><a href="/privacy-policy/">Privacy Policy</a><a href="/cookie-policy/">Cookie Policy</a><button type="button" class="cv-cookie-settings" id="cookie-settings" hidden>Preferenze cookie</button></div>
 </div>
-<details class="cv-cookie-policy" id="cookie-policy">
-<summary>Informativa sui cookie</summary>
-<h3>Strumenti tecnici</h3>
-<p>Il sito Claroverso è una pagina informativa. Attualmente non utilizza cookie di profilazione, pubblicità o analisi del traffico. La preferenza relativa all'avviso cookie viene salvata nel browser tramite localStorage (chiave <code>claroverso-cookie-notice-v1</code>) per 180 giorni, per evitare che l'avviso ricompaia a ogni visita.</p>
-<h3>Servizi esterni</h3>
-<p>Il sito è ospitato su GitHub Pages. GitHub registra gli indirizzi IP dei visitatori per finalità di sicurezza. I caratteri tipografici vengono caricati tramite Google Fonts, che riceve le richieste necessarie alla loro visualizzazione. Per informazioni sul trattamento dei dati consulta le informative di <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> e <a href="https://policies.google.com/privacy?hl=it">Google</a>.</p>
-<h3>Gestione delle preferenze</h3>
-<p>Puoi cancellare la preferenza tramite le impostazioni del browser oppure riaprire l'avviso usando il collegamento Preferenze cookie nel footer. La navigazione rimane disponibile anche se non confermi l'avviso.</p>
-<h3>Contatti</h3>
-<p>Per informazioni relative a questa informativa scrivi a <a href="mailto:info@claroverso.com">info@claroverso.com</a>.</p>
-<p>Ultimo aggiornamento 28 novembre 2026.</p>
-</details>
 </footer></div><aside class="cv-cookie-banner" id="cookie-banner" aria-labelledby="cookie-banner-title" hidden>
 <div>
 <h2 id="cookie-banner-title">Cookie e privacy</h2>
-<p>Utilizziamo uno strumento tecnico per ricordare la presa visione di questo avviso. Non sono attivi cookie di profilazione o di analisi. Per maggiori informazioni, consulta la <a href="#cookie-policy" data-cookie-policy>Cookie policy</a>.</p>
+<p>Utilizziamo uno strumento tecnico per ricordare la presa visione di questo avviso. Non sono attivi cookie di profilazione o di analisi. Per maggiori informazioni, consulta la <a href="/cookie-policy/">Cookie Policy</a>.</p>
 </div>
 <button type="button" class="cv-btn" id="cookie-acknowledge">Ho capito</button>
 </aside>
@@ -126,7 +114,6 @@ details.cv-faq p{margin:0;padding:0 64px 28px 0;font-size:17px;line-height:1.6;c
 (function () {
   const banner = document.getElementById('cookie-banner');
   const settings = document.getElementById('cookie-settings');
-  const policy = document.getElementById('cookie-policy');
   const acknowledge = document.getElementById('cookie-acknowledge');
   const storageKey = 'claroverso-cookie-notice-v1';
   const duration = 180 * 24 * 60 * 60 * 1000;
@@ -142,10 +129,6 @@ details.cv-faq p{margin:0;padding:0 64px 28px 0;font-size:17px;line-height:1.6;c
     banner.hidden = false;
     acknowledge.focus();
   });
-  document.querySelectorAll('[data-cookie-policy]').forEach((link) => {
-    link.addEventListener('click', () => { policy.open = true; });
-  });
-  if (location.hash === '#cookie-policy') policy.open = true;
 }());
 </script>
 </body></html>
