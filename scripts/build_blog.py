@@ -91,7 +91,14 @@ for slug, title, description, body in policies:
     content = f'<main class="cv-article"><div class="cv-blog-breadcrumb"><a href="/">Home</a> / {e(title)}</div><h1 class="cv-disp">{e(title)}</h1><div class="cv-article-body">{body}</div></main>'
     (folder / "index.html").write_text(page(title, description, f"/{slug}/", content), encoding="utf-8")
 
-urls = [("/", None), ("/privacy-policy/", None), ("/cookie-policy/", None), ("/blog/", max((p.get("updated", p["date"]) for p in posts), default=None))] + [(url(p), p.get("updated", p["date"])) for p in posts]
+services = ROOT / "servizi"
+(services / "index.html").write_text(page(
+    "Servizi di influencer marketing e UGC",
+    "Scopri i servizi di Claroverso per brand e creator: strategia, campagne influencer, produzione UGC, paid media, TikTok Shop e talent management.",
+    "/servizi/", (ROOT / "scripts/services.html.inc").read_text(encoding="utf-8"), "/assets/blog/ugc-creative-testing.webp"
+), encoding="utf-8")
+
+urls = [("/", None), ("/servizi/", None), ("/privacy-policy/", None), ("/cookie-policy/", None), ("/blog/", max((p.get("updated", p["date"]) for p in posts), default=None))] + [(url(p), p.get("updated", p["date"])) for p in posts]
 (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"\n".join(f"<url><loc>{SITE}{path}</loc>" + (f"<lastmod>{updated}</lastmod>" if updated else "") + "</url>" for path, updated in urls)+"\n</urlset>\n")
 (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
 print(f"Generated {len(posts)} articles, archive and homepage preview.")
