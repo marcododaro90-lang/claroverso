@@ -42,6 +42,7 @@ else:
 HOME.write_text(homepage)
 
 head = homepage.split("<head>", 1)[1].split("</head>", 1)[0]
+head = re.sub(r"<!-- HOME SEO START -->.*?<!-- HOME SEO END -->", "", head, flags=re.S)
 head = re.sub(r"<title>.*?</title>", "", head)
 header = re.search(r"<header\b.*?</header>", homepage, re.S).group()
 footer = re.search(r"<footer\b.*?</footer>", homepage, re.S).group()
@@ -52,15 +53,25 @@ def global_links(markup):
 
 def page(title, desc, path, content, image=None, article=None):
     metadata = f'<title>{e(title)} | Claroverso</title>\n<meta name="description" content="{e(desc)}">\n<link rel="canonical" href="{SITE}{path}">\n<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{SITE}{path}"><meta property="og:type" content="{"article" if article else "website"}">'
+    metadata += '<meta property="og:locale" content="it_IT"><meta property="og:site_name" content="Claroverso"><meta name="twitter:card" content="summary_large_image">'
     if image:
         metadata += f'<meta property="og:image" content="{SITE}{image}">'
+    crumbs = [{"@type":"ListItem","position":1,"name":"Home","item":SITE+"/"},{"@type":"ListItem","position":2,"name":"Blog","item":SITE+"/blog/"}]
+    if article:
+        crumbs.append({"@type":"ListItem","position":3,"name":title,"item":SITE+path})
+    schemas = [{"@type":"BreadcrumbList","itemListElement":crumbs}]
     if article:
         schema = {"@context":"https://schema.org","@type":"BlogPosting","headline":title,"description":desc,"datePublished":article["date"],"dateModified":article.get("updated",article["date"]),"image":SITE+image,"author":{"@type":"Organization","name":"Claroverso"},"publisher":{"@type":"Organization","name":"Claroverso"},"mainEntityOfPage":SITE+path}
-        metadata += '<script type="application/ld+json">' + json.dumps(schema, ensure_ascii=False).replace("</", "<\\/") + '</script>'
+        schema.pop("@context")
+        schema.update({"url": SITE+path, "inLanguage": "it-IT", "articleSection": article["category"]})
+        for role in ("author", "publisher"):
+            schema[role].update({"@id": SITE+"/#organization", "url": SITE+"/"})
+        schemas.append(schema)
+    metadata += '<script type="application/ld+json">' + json.dumps({"@context":"https://schema.org","@graph":schemas}, ensure_ascii=False).replace("</", "<\\/") + '</script>'
     return '<!doctype html>\n<html lang="it"><head>'+head+metadata+'</head><body><div style="width:100%;overflow:hidden;background:#0e0e0c;color:#f4f2ee;--acc:#e6ff3f">'+global_links(header)+content+global_links(footer)+'</div>'+banner+'</body></html>\n'
 
 archive = '<main class="cv-blog-section"><div class="cv-blog-breadcrumb"><a href="/">Home</a> / Blog</div><div class="cv-blog-heading"><div><h1 class="cv-disp">Blog.</h1><p>Strategie, guide operative e approfondimenti sul mondo dell’influencer marketing.</p></div></div><div class="cv-blog-grid">'+"\n".join(card(p, i==0) for i,p in enumerate(posts))+'</div></main>'
-(ROOT / "blog/index.html").write_text(page("Blog di influencer marketing","Guide e approfondimenti su influencer marketing, UGC, creator economy e social commerce.","/blog/",archive))
+(ROOT / "blog/index.html").write_text(page("Blog di influencer marketing","Guide e approfondimenti su influencer marketing, UGC, creator economy e social commerce.","/blog/",archive,posts[0]["image"] if posts else None))
 for post in posts:
     sections = "".join(f"<h2>{e(title)}</h2><p>{e(body)}</p>" for title,body in post["sections"])
     sources = ""
@@ -70,7 +81,7 @@ for post in posts:
     folder = ROOT / "blog" / post["slug"]
     folder.mkdir(exist_ok=True)
     (folder / "index.html").write_text(page(post["title"],post["description"],url(post),content,post["image"],post))
-urls = ["/","/blog/"]+[url(p) for p in posts]
-(ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"\n".join(f"<url><loc>{SITE}{path}</loc></url>" for path in urls)+"\n</urlset>\n")
+urls = [("/", None), ("/blog/", max((p.get("updated", p["date"]) for p in posts), default=None))] + [(url(p), p.get("updated", p["date"])) for p in posts]
+(ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"\n".join(f"<url><loc>{SITE}{path}</loc>" + (f"<lastmod>{updated}</lastmod>" if updated else "") + "</url>" for path, updated in urls)+"\n</urlset>\n")
 (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
 print(f"Generated {len(posts)} articles, archive and homepage preview.")
