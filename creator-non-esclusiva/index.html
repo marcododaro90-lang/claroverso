@@ -64,13 +64,13 @@ body{overflow-wrap:break-word}
 
 .cv-mobile-menu{display:none}
 @media(max-width:760px){
- header{position:relative;z-index:5}
+ header{position:relative;z-index:5;gap:8px!important}
  header>a{min-width:0}
  .cv-nav .cv-btn{padding:0 12px!important}
- .cv-mobile-menu{display:block;margin-left:8px}
- .cv-mobile-menu summary{display:grid;place-items:center;list-style:none;min-width:44px;min-height:44px;border:1px solid #67675d;border-radius:50%;cursor:pointer;color:#f4f2ee}
+ .cv-mobile-menu{display:block;flex:none}
+ .cv-mobile-menu summary{display:grid;place-items:center;list-style:none;min-width:44px;min-height:44px;cursor:pointer;color:#f4f2ee}
  .cv-mobile-menu summary::-webkit-details-marker{display:none}
- .cv-mobile-menu summary::after{content:"☰";font-size:21px}
+ .cv-mobile-menu summary::after{content:"☰";font-size:23px}
  .cv-mobile-menu[open] summary::after{content:"×"}
  .cv-mobile-menu summary:focus-visible,.cv-mobile-links a:focus-visible{outline:2px solid #e6ff3f;outline-offset:3px}
  .cv-mobile-links{position:absolute;top:100%;right:20px;left:20px;display:grid;padding:8px 16px;background:#181816;border:1px solid #67675d;border-radius:16px;box-shadow:0 12px 30px #0008}
@@ -84,13 +84,14 @@ body{overflow-wrap:break-word}
 
 <!-- HEADER -->
 <header style="max-width: 1360px; margin: 0 auto; padding: 20px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px">
+<details class="cv-mobile-menu"><summary aria-label="Menu di navigazione"></summary><div class="cv-mobile-links"><a href="#cosa-facciamo">Cosa facciamo</a><a href="#domande">Domande</a></div></details>
 <a href="/" aria-label="Claroverso, home" style="display: inline-flex; align-items: center; min-height: 44px"><img src="/assets/3b6ce3ea6d04a5eda2a8bcfb08ca63aa.svg" alt="claroverso" style="height: 34px; width: auto; display: block"></a>
 <nav class="cv-nav" aria-label="Principale" style="display: flex; flex-wrap: wrap; align-items: center; gap: 0 28px">
 <a class="cv-link" href="#cosa-facciamo">Cosa facciamo</a>
 
 <a class="cv-link" href="#domande">Domande</a>
 <a class="cv-btn" href="mailto:info@claroverso.com" style="background: #e6ff3f; color: #0e0e0c; min-height: 44px; padding: 0 22px; font-size: 14px">Parliamone</a>
-<details class="cv-mobile-menu"><summary aria-label="Menu di navigazione"></summary><div class="cv-mobile-links"><a href="#cosa-facciamo">Cosa facciamo</a><a href="#domande">Domande</a></div></details></nav>
+</nav>
 </header>
 
 <!-- HERO -->

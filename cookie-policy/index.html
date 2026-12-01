@@ -71,13 +71,13 @@ details.cv-faq p{margin:0;padding:0 64px 28px 0;font-size:17px;line-height:1.6;c
 
 .cv-mobile-menu{display:none}
 @media(max-width:760px){
- header{position:relative;z-index:5}
+ header{position:relative;z-index:5;gap:8px!important}
  header>a{min-width:0}
  .cv-nav .cv-btn{padding:0 12px!important}
- .cv-mobile-menu{display:block;margin-left:8px}
- .cv-mobile-menu summary{display:grid;place-items:center;list-style:none;min-width:44px;min-height:44px;border:1px solid #67675d;border-radius:50%;cursor:pointer;color:#f4f2ee}
+ .cv-mobile-menu{display:block;flex:none}
+ .cv-mobile-menu summary{display:grid;place-items:center;list-style:none;min-width:44px;min-height:44px;cursor:pointer;color:#f4f2ee}
  .cv-mobile-menu summary::-webkit-details-marker{display:none}
- .cv-mobile-menu summary::after{content:"☰";font-size:21px}
+ .cv-mobile-menu summary::after{content:"☰";font-size:23px}
  .cv-mobile-menu[open] summary::after{content:"×"}
  .cv-mobile-menu summary:focus-visible,.cv-mobile-links a:focus-visible{outline:2px solid #e6ff3f;outline-offset:3px}
  .cv-mobile-links{position:absolute;top:100%;right:20px;left:20px;display:grid;padding:8px 16px;background:#181816;border:1px solid #67675d;border-radius:16px;box-shadow:0 12px 30px #0008}
@@ -91,6 +91,7 @@ details.cv-faq p{margin:0;padding:0 64px 28px 0;font-size:17px;line-height:1.6;c
 <meta name="description" content="Informativa sugli strumenti di memorizzazione utilizzati da Claroverso.">
 <link rel="canonical" href="https://www.claroverso.com/cookie-policy/">
 <meta property="og:title" content="Cookie Policy"><meta property="og:description" content="Informativa sugli strumenti di memorizzazione utilizzati da Claroverso."><meta property="og:url" content="https://www.claroverso.com/cookie-policy/"><meta property="og:type" content="website"><meta property="og:locale" content="it_IT"><meta property="og:site_name" content="Claroverso"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.claroverso.com/"}, {"@type": "ListItem", "position": 2, "name": "Cookie Policy", "item": "https://www.claroverso.com/cookie-policy/"}]}]}</script></head><body><div style="width:100%;overflow:hidden;background:#0e0e0c;color:#f4f2ee;--acc:#e6ff3f"><header style="max-width: 1360px; margin: 0 auto; padding: 20px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px">
+<details class="cv-mobile-menu"><summary aria-label="Menu di navigazione"></summary><div class="cv-mobile-links"><a href="/servizi/">Servizi</a><a href="/data/">Data</a><a href="/blog/">Blog</a><a href="/#contatti">Sei un creator?</a></div></details>
 <a href="/" aria-label="Claroverso, home" style="display: inline-flex; align-items: center; min-height: 44px"><img src="/assets/3b6ce3ea6d04a5eda2a8bcfb08ca63aa.svg" alt="claroverso" style="height: 34px; width: auto; display: block"></a>
 <nav class="cv-nav" aria-label="Principale" style="display: flex; flex-wrap: wrap; align-items: center; gap: 0 28px">
 <a class="cv-link" href="/servizi/">Servizi</a>
@@ -100,7 +101,7 @@ details.cv-faq p{margin:0;padding:0 64px 28px 0;font-size:17px;line-height:1.6;c
 <a class="cv-link" href="/blog/">Blog</a>
 <a class="cv-link" href="/#contatti">Sei un creator?</a>
 <a class="cv-btn" href="mailto:info@claroverso.com" style="background: #e6ff3f; color: #0e0e0c; min-height: 44px; padding: 0 22px; font-size: 14px">Parliamone</a>
-<details class="cv-mobile-menu"><summary aria-label="Menu di navigazione"></summary><div class="cv-mobile-links"><a href="/servizi/">Servizi</a><a href="/data/">Data</a><a href="/blog/">Blog</a><a href="/#contatti">Sei un creator?</a></div></details></nav>
+</nav>
 </header><main class="cv-article"><div class="cv-blog-breadcrumb"><a href="/">Home</a> / Cookie Policy</div><h1 class="cv-disp">Cookie Policy</h1><div class="cv-article-body"><h2>Strumenti tecnici</h2>
 <p>Il sito Claroverso è una pagina informativa. Attualmente non utilizza cookie di profilazione, pubblicità o analisi del traffico. La preferenza relativa all'avviso cookie viene salvata nel browser tramite localStorage (chiave <code>claroverso-cookie-notice-v1</code>) per 180 giorni, per evitare che l'avviso ricompaia a ogni visita.</p>
 <h2>Servizi esterni</h2>
