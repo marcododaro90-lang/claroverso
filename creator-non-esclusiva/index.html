@@ -61,6 +61,22 @@ body{overflow-wrap:break-word}
 .cv-tax-total{font-size:clamp(24px,3vw,42px);color:#e6ff3f;font-weight:600;margin:6px 0 20px}
 .cv-tax-panel a{color:#e6ff3f;text-decoration:underline}
 @media(max-width:760px){.cv-tax-wrap{padding:64px 20px}.cv-tax-layout{grid-template-columns:1fr;gap:18px}.cv-tax-panel{padding:20px}.cv-tax-fields{grid-template-columns:1fr}.cv-tax-results dt{font-size:14px}}
+
+.cv-mobile-menu{display:none}
+@media(max-width:760px){
+ header{position:relative;z-index:5}
+ header>a{min-width:0}
+ .cv-nav .cv-btn{padding:0 12px!important}
+ .cv-mobile-menu{display:block;margin-left:8px}
+ .cv-mobile-menu summary{display:grid;place-items:center;list-style:none;min-width:44px;min-height:44px;border:1px solid #67675d;border-radius:50%;cursor:pointer;color:#f4f2ee}
+ .cv-mobile-menu summary::-webkit-details-marker{display:none}
+ .cv-mobile-menu summary::after{content:"☰";font-size:21px}
+ .cv-mobile-menu[open] summary::after{content:"×"}
+ .cv-mobile-menu summary:focus-visible,.cv-mobile-links a:focus-visible{outline:2px solid #e6ff3f;outline-offset:3px}
+ .cv-mobile-links{position:absolute;top:100%;right:20px;left:20px;display:grid;padding:8px 16px;background:#181816;border:1px solid #67675d;border-radius:16px;box-shadow:0 12px 30px #0008}
+ .cv-mobile-links a{padding:13px 4px;line-height:1.4}
+ .cv-mobile-links a+a{border-top:1px solid #3a3a35}
+}
 </style>
 </head><body>
 
@@ -74,7 +90,7 @@ body{overflow-wrap:break-word}
 
 <a class="cv-link" href="#domande">Domande</a>
 <a class="cv-btn" href="mailto:info@claroverso.com" style="background: #e6ff3f; color: #0e0e0c; min-height: 44px; padding: 0 22px; font-size: 14px">Parliamone</a>
-</nav>
+<details class="cv-mobile-menu"><summary aria-label="Menu di navigazione"></summary><div class="cv-mobile-links"><a href="#cosa-facciamo">Cosa facciamo</a><a href="#domande">Domande</a></div></details></nav>
 </header>
 
 <!-- HERO -->

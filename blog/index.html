@@ -68,6 +68,22 @@ details.cv-faq p{margin:0;padding:0 64px 28px 0;font-size:17px;line-height:1.6;c
   header img{max-width:100%;height:23px!important}
   .cv-nav .cv-btn{white-space:nowrap;padding:0 18px!important}
 }
+
+.cv-mobile-menu{display:none}
+@media(max-width:760px){
+ header{position:relative;z-index:5}
+ header>a{min-width:0}
+ .cv-nav .cv-btn{padding:0 12px!important}
+ .cv-mobile-menu{display:block;margin-left:8px}
+ .cv-mobile-menu summary{display:grid;place-items:center;list-style:none;min-width:44px;min-height:44px;border:1px solid #67675d;border-radius:50%;cursor:pointer;color:#f4f2ee}
+ .cv-mobile-menu summary::-webkit-details-marker{display:none}
+ .cv-mobile-menu summary::after{content:"☰";font-size:21px}
+ .cv-mobile-menu[open] summary::after{content:"×"}
+ .cv-mobile-menu summary:focus-visible,.cv-mobile-links a:focus-visible{outline:2px solid #e6ff3f;outline-offset:3px}
+ .cv-mobile-links{position:absolute;top:100%;right:20px;left:20px;display:grid;padding:8px 16px;background:#181816;border:1px solid #67675d;border-radius:16px;box-shadow:0 12px 30px #0008}
+ .cv-mobile-links a{padding:13px 4px;line-height:1.4}
+ .cv-mobile-links a+a{border-top:1px solid #3a3a35}
+}
 </style>
 
 <link rel="stylesheet" href="/assets/blog.css?v=3">
@@ -84,7 +100,7 @@ details.cv-faq p{margin:0;padding:0 64px 28px 0;font-size:17px;line-height:1.6;c
 <a class="cv-link" href="/blog/">Blog</a>
 <a class="cv-link" href="/#contatti">Sei un creator?</a>
 <a class="cv-btn" href="mailto:info@claroverso.com" style="background: #e6ff3f; color: #0e0e0c; min-height: 44px; padding: 0 22px; font-size: 14px">Parliamone</a>
-</nav>
+<details class="cv-mobile-menu"><summary aria-label="Menu di navigazione"></summary><div class="cv-mobile-links"><a href="/servizi/">Servizi</a><a href="/data/">Data</a><a href="/blog/">Blog</a><a href="/#contatti">Sei un creator?</a></div></details></nav>
 </header><main class="cv-blog-section"><div class="cv-blog-breadcrumb"><a href="/">Home</a> / Blog</div><div class="cv-blog-heading"><div><h1 class="cv-disp">Blog.</h1><p>Strategie, guide operative e approfondimenti sul mondo dell’influencer marketing.</p></div></div><div class="cv-blog-grid"><a class="cv-blog-card cv-blog-feature" href="/blog/ugc-creative-testing-tiktok-ads/"><img src="/assets/blog/ugc-creative-testing.webp" alt="" width="640" height="400" loading="lazy"><div class="cv-blog-card-copy"><span class="cv-blog-category">Paid media</span><h3>Creative testing per UGC e TikTok Ads: come organizzare i test dei contenuti</h3><p>Un metodo per testare i video dei creator, leggere i risultati e costruire un processo di produzione creativa continuativo.</p><span class="cv-blog-more">Leggi l’articolo →</span></div></a>
 <a class="cv-blog-card" href="/blog/youtube-creator-partnerships-brand-creator-2026/"><img src="/assets/blog/youtube-creator-partnerships.webp" alt="" width="640" height="400" loading="lazy"><div class="cv-blog-card-copy"><span class="cv-blog-category">Strategia</span><h3>YouTube Creator Partnerships: come costruire collaborazioni che durano nel tempo</h3><p>Le novità di YouTube e un metodo per progettare partnership tra brand e creator, dalla proposta commerciale alla misurazione.</p><span class="cv-blog-more">Leggi l’articolo →</span></div></a>
 <a class="cv-blog-card" href="/blog/live-shopping-tiktok-shop-report-2026/"><img src="/assets/blog/live-shopping-report-2026.webp" alt="" width="640" height="400" loading="lazy"><div class="cv-blog-card-copy"><span class="cv-blog-category">Social commerce</span><h3>Live shopping su TikTok Shop: come trasformare le dirette in un canale di vendita</h3><p>I dati del LIVE Shopping Report britannico e un metodo per progettare, misurare e migliorare le dirette commerciali.</p><span class="cv-blog-more">Leggi l’articolo →</span></div></a>

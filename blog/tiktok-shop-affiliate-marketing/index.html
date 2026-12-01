@@ -68,6 +68,22 @@ details.cv-faq p{margin:0;padding:0 64px 28px 0;font-size:17px;line-height:1.6;c
   header img{max-width:100%;height:23px!important}
   .cv-nav .cv-btn{white-space:nowrap;padding:0 18px!important}
 }
+
+.cv-mobile-menu{display:none}
+@media(max-width:760px){
+ header{position:relative;z-index:5}
+ header>a{min-width:0}
+ .cv-nav .cv-btn{padding:0 12px!important}
+ .cv-mobile-menu{display:block;margin-left:8px}
+ .cv-mobile-menu summary{display:grid;place-items:center;list-style:none;min-width:44px;min-height:44px;border:1px solid #67675d;border-radius:50%;cursor:pointer;color:#f4f2ee}
+ .cv-mobile-menu summary::-webkit-details-marker{display:none}
+ .cv-mobile-menu summary::after{content:"☰";font-size:21px}
+ .cv-mobile-menu[open] summary::after{content:"×"}
+ .cv-mobile-menu summary:focus-visible,.cv-mobile-links a:focus-visible{outline:2px solid #e6ff3f;outline-offset:3px}
+ .cv-mobile-links{position:absolute;top:100%;right:20px;left:20px;display:grid;padding:8px 16px;background:#181816;border:1px solid #67675d;border-radius:16px;box-shadow:0 12px 30px #0008}
+ .cv-mobile-links a{padding:13px 4px;line-height:1.4}
+ .cv-mobile-links a+a{border-top:1px solid #3a3a35}
+}
 </style>
 
 <link rel="stylesheet" href="/assets/blog.css?v=3">
@@ -84,7 +100,7 @@ details.cv-faq p{margin:0;padding:0 64px 28px 0;font-size:17px;line-height:1.6;c
 <a class="cv-link" href="/blog/">Blog</a>
 <a class="cv-link" href="/#contatti">Sei un creator?</a>
 <a class="cv-btn" href="mailto:info@claroverso.com" style="background: #e6ff3f; color: #0e0e0c; min-height: 44px; padding: 0 22px; font-size: 14px">Parliamone</a>
-</nav>
+<details class="cv-mobile-menu"><summary aria-label="Menu di navigazione"></summary><div class="cv-mobile-links"><a href="/servizi/">Servizi</a><a href="/data/">Data</a><a href="/blog/">Blog</a><a href="/#contatti">Sei un creator?</a></div></details></nav>
 </header><main class="cv-article"><div class="cv-blog-breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a></div><span class="cv-blog-category">Social commerce</span> · <time datetime="2026-11-28" style="color:#b4b4ac;font-size:13px">28 novembre 2026</time><h1 class="cv-disp">TikTok Shop e creator affiliati: come impostare una strategia</h1><p class="cv-article-lead">Dal catalogo alla selezione dei creator, come progettare un programma di affiliazione orientato alla vendita.</p><figure class="cv-article-hero"><img src="/assets/blog/cover-05.webp" alt="" width="640" height="400"><figcaption>Foto da <a href="https://unsplash.com/photos/man-sitting-on-couch-recording-video-on-phone--XElUs-xs2A">Unsplash</a></figcaption></figure><article class="cv-article-body"><p>TikTok Shop avvicina contenuto e acquisto. Per un merchant, il lavoro con creator affiliati diventa quindi un&#x27;attività che mette insieme promozione, assortimento, logistica e gestione delle relazioni. Prima del reclutamento è importante capire se il prodotto è adatto al racconto video e se l&#x27;economia della vendita sostiene la commissione.</p><h2>Scegliere i prodotti da attivare</h2><p>Seleziona articoli con benefici comprensibili in pochi secondi, prezzi compatibili con il pubblico e stock sufficiente. Prepara schede prodotto accurate e materiali che permettano ai creator di dimostrare l&#x27;utilizzo reale. Evita di promettere risultati o caratteristiche non verificabili.</p><h2>Definire la commissione sostenibile</h2><p>Calcola il margine di contribuzione unitario sottraendo costi del prodotto, spedizione, eventuali resi, costi piattaforma e promozioni. La commissione va determinata considerando quanto margine rimane dopo questi costi. Una commissione elevata può incentivare i creator, ma deve essere sostenibile anche in caso di aumento degli ordini.</p><h2>Organizzare reclutamento e campioni</h2><p>Crea una shortlist di creator pertinenti e comunica chiaramente disponibilità del prodotto, modalità di campionatura, requisiti creativi e opportunità di affiliazione. Tieni traccia delle richieste, delle spedizioni, dei contenuti pubblicati e delle risposte. Prevedi un punto di contatto per risolvere dubbi su catalogo e prodotto.</p><h2>Analizzare e migliorare</h2><p>Osserva quanti creator attivati pubblicano effettivamente contenuti, quali generano clic sul prodotto e quanti ordini sono completati al netto di resi e cancellazioni. Identifica gli angoli narrativi che funzionano e comunica gli insight agli affiliati. Usa la fase iniziale per capire quali prodotti e creator meritano un investimento più consistente.</p><p class="cv-article-insight">L&#x27;affiliazione funziona quando reclutamento, creatività e marginalità vengono gestiti come un unico processo commerciale.</p></article><div class="cv-article-cta"><p>Vuoi sviluppare una strategia con i creator?</p><a class="cv-btn" href="mailto:info@claroverso.com" style="background:#e6ff3f;color:#0e0e0c">Parliamone →</a></div><p style="margin-top:30px"><a href="/blog/" style="color:#e6ff3f">← Tutti gli articoli</a></p></main><footer style="background: #0e0e0c">
 <div style="max-width: 1360px; margin: 0 auto; padding: 36px 32px 28px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 20px 40px">
 <div style="display: flex; flex-direction: column; gap: 16px; flex: 1 1 260px"><img src="/assets/3b6ce3ea6d04a5eda2a8bcfb08ca63aa.svg" alt="claroverso" style="height: 34px; width: auto; align-self: flex-start"><p style="margin: 0; font-size: 15px; color: #b4b4ac">Creator e brand, in chiaro.</p></div>
