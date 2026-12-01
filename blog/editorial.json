@@ -1,5 +1,52 @@
 [
   {
+    "slug": "ugc-creative-testing-tiktok-ads",
+    "title": "Creative testing per UGC e TikTok Ads: come organizzare i test dei contenuti",
+    "category": "Paid media",
+    "description": "Un metodo per testare i video dei creator, leggere i risultati e costruire un processo di produzione creativa continuativo.",
+    "intro": "Quando un brand coinvolge più creator per produrre video UGC destinati alle campagne pubblicitarie, il lavoro non termina alla consegna. Avere molti contenuti a disposizione è utile se si riesce a capire quali messaggi generano interesse, quali portano traffico e quali contribuiscono alle vendite. Le linee guida di TikTok Ads Manager sullo split testing, aggiornate a novembre 2026, offrono un riferimento per organizzare questa fase.",
+    "sections": [
+      [
+        "Partire da una domanda di marketing",
+        "Prima di commissionare i video, identifica cosa vuoi imparare. Per un prodotto skincare potresti chiederti se il pubblico reagisce meglio a una dimostrazione della routine o alla spiegazione di un problema specifico. Per un dispositivo elettronico puoi indagare se suscita più interesse la prova di una funzione o la presentazione del contesto d'uso. Trasforma la domanda in due ipotesi distinte e condividile con i creator."
+      ],
+      [
+        "Organizzare una produzione modulare",
+        "Suddividi ogni video in apertura, dimostrazione e invito all'azione. Chiedi al creator di realizzare due aperture realmente diverse mantenendo costanti le altre parti, se l'obiettivo è valutare l'effetto dell'hook. Negozia prima delle riprese la consegna delle varianti e i diritti per il montaggio e l'advertising. Conserva gli asset in una libreria che identifichi creator, prodotto, messaggio e scadenza della licenza."
+      ],
+      [
+        "Usare lo split test per confronti attendibili",
+        "TikTok Ads Manager consente di confrontare varianti pubblicitarie attraverso gruppi di pubblico distinti e configura test anche su formati, video e aperture. La documentazione aggiornata a novembre 2026 raccomanda di formulare un'ipotesi chiara, scegliere varianti sufficientemente differenti e assegnare un budget adeguato alla raccolta di risultati. Mantieni stabili pubblico, obiettivo, offerta e pagina di destinazione quando confronti due creatività. Con pochi eventi, considera il risultato inconcludente invece di dichiarare un vincitore."
+      ],
+      [
+        "Leggere il funnel prima di modificare il video",
+        "Se una creatività ottiene poche visualizzazioni prolungate, prova un'apertura diversa. Se trattiene il pubblico ma produce pochi clic, verifica la chiarezza della proposta e dell'invito all'azione. Quando i clic sono numerosi ma gli ordini sono pochi, controlla anche prezzo, assortimento e pagina prodotto. Questi segnali suggeriscono ipotesi da verificare: da soli non dimostrano quale elemento abbia causato il problema."
+      ],
+      [
+        "Pianificare il ricambio creativo",
+        "Una volta individuati i contenuti promettenti, continua a monitorare i risultati. TikTok raccomanda di introdurre nuovi asset quando la distribuzione mostra un calo persistente o raggiunge pochi nuovi utenti. Organizza una revisione periodica con i creator, condividi ciò che emerge dai test e commissiona nuove varianti a partire dalle domande ancora aperte. Se utilizzi strumenti automatizzati di ottimizzazione, mantieni distinti i test controllati dalle campagne gestite per massimizzare la performance."
+      ]
+    ],
+    "takeaway": "Il valore del creative testing sta nelle decisioni che permette di prendere. Un buon processo trasforma ogni produzione UGC in informazioni utili per la campagna successiva.",
+    "date": "2026-12-01",
+    "image": "/assets/blog/ugc-creative-testing.webp",
+    "photo_source": "https://unsplash.com/photos/two-people-setting-up-a-product-shoot-indoors-oUqUefcFVSc",
+    "sources": [
+      [
+        "TikTok Ads Manager – Split Test Best Practices, aggiornato a novembre 2026",
+        "https://ads.tiktok.com/resources/help/article/split-test-best-practices"
+      ],
+      [
+        "TikTok Ads Manager – About Split Testing Variables, gennaio 2026",
+        "https://ads.tiktok.com/resources/help/article/split-testing-variables?lang=en"
+      ],
+      [
+        "TikTok Ads Manager – Creative best practices for performance ads",
+        "https://ads.tiktok.com/resources/help/article/creative-best-practices"
+      ]
+    ]
+  },
+  {
     "slug": "youtube-creator-partnerships-brand-creator-2026",
     "title": "YouTube Creator Partnerships: come costruire collaborazioni che durano nel tempo",
     "category": "Strategia",
