@@ -1,5 +1,52 @@
 [
   {
+    "slug": "spark-ads-codice-creator",
+    "title": "Spark Ads su TikTok: come gestire il codice di autorizzazione del creator",
+    "category": "Paid media",
+    "description": "Cosa concordare prima di attivare un post creator come Spark Ad e come gestire scadenze, rinnovi e report di campagna.",
+    "intro": "Un video del creator è già online e il brand vuole promuoverlo su TikTok. Prima di chiedere il codice per gli Spark Ads, conviene mettere in fila tre date: quando parte la campagna, quando deve fermarsi e fino a quando il post è autorizzato in piattaforma. Se il lancio slitta, queste date aiutano brand, creator e media buyer a capire se serve un rinnovo prima di attivare la spesa.",
+    "sections": [
+      [
+        "Decidere quale post promuovere",
+        "Con gli Spark Ads puoi usare un post organico del creator, previa autorizzazione, come creatività pubblicitaria. Prima di prendere il codice, condividi con chi gestisce la campagna il link al post e verifica insieme al creator che video, audio e testo siano adatti all’uso previsto. Se il video mostra un prezzo promozionale, confronta la sua validità con le date della campagna e con quanto appare sulla pagina prodotto."
+      ],
+      [
+        "Concordare la finestra di utilizzo",
+        "Nel piano media indica il post autorizzato, il brand, chi attiva la campagna, i mercati previsti e le date di inizio e fine. Concorda anche il compenso per l’uso in advertising e il costo di un’eventuale proroga. Il codice abilita il post in piattaforma. Il perimetro commerciale resta quello concordato con il creator, anche se la durata tecnica del codice è più lunga."
+      ],
+      [
+        "Consegnare il codice insieme al link al post",
+        "Se usi l’autorizzazione per singolo video, chiedi al creator di inviare al referente media il codice insieme al link al post e alla durata selezionata. Chi importa il codice in TikTok Ads Manager può verificare subito che il contenuto corrisponda al piano. Registra l’esito e la scadenza in una scheda condivisa. Se il lancio slitta, ricontrolla la finestra prima di programmare gli annunci."
+      ],
+      [
+        "Separare il report pubblicitario da quello organico",
+        "TikTok attribuisce al post originale le interazioni ottenute durante la promozione. Salva quindi una fotografia delle metriche del post prima del lancio e riporta a parte spesa e risultati attribuiti alla campagna da Ads Manager. Se le visualizzazioni complessive del post crescono durante il flight, quel totale include anche l’attività pubblicitaria. Evita di sommarlo alle visualizzazioni dell’annuncio come se fossero due pubblici distinti."
+      ],
+      [
+        "Chiudere la campagna o rinnovare con una data certa",
+        "Prima della fine concordata, verifica quali annunci usano il post e chi deve fermarli. Se il brand vuole proseguire, conferma con il creator la nuova finestra d’uso e verifica che l’autorizzazione tecnica la copra. Se la campagna termina, registra lo stop e condividi il report con il creator. Questo passaggio evita che un post resti attivo in un gruppo di annunci sfuggito al controllo."
+      ]
+    ],
+    "takeaway": "Tieni nella stessa scheda il link al post, il periodo concordato, la scadenza tecnica e il nome di chi controlla lo stop. Le quattro informazioni servono a chi consegna il codice e a chi gestisce la spesa.",
+    "date": "2026-12-02",
+    "image": "/assets/blog/spark-ads-codice-creator.webp",
+    "photo_source": "https://unsplash.com/photos/a-phone-is-filming-a-scene-with-a-tripod-Hmoz8oI53wo",
+    "sources": [
+      [
+        "TikTok Ads Manager – Spark Ads, aggiornato a giugno 2026",
+        "https://ads.tiktok.com/resources/help/article/spark-ads?lang=it"
+      ],
+      [
+        "TikTok Ads Manager – Domande frequenti sugli Spark Ads",
+        "https://ads.tiktok.com/resources/help/article/spark-ads-faq?lang=en"
+      ],
+      [
+        "Claroverso – Diritti di utilizzo dei contenuti dei creator",
+        "/blog/diritti-utilizzo-contenuti-creator/"
+      ]
+    ]
+  },
+  {
     "slug": "ugc-creative-testing-tiktok-ads",
     "title": "Creative testing per UGC e TikTok Ads: come organizzare i test dei contenuti",
     "category": "Paid media",
