@@ -1,5 +1,56 @@
 [
   {
+    "slug": "utm-campagne-creator",
+    "title": "Link UTM per campagne con creator: come impostarli e verificare i dati",
+    "category": "Strategia",
+    "description": "Un metodo per assegnare un link a ogni contenuto, collaudarlo prima del lancio e leggere il traffico della campagna in GA4.",
+    "intro": "Due creator pubblicano lo stesso giorno. Uno manda il pubblico alla landing da una storia Instagram, l’altro da un link in bio su TikTok. Se entrambi ricevono lo stesso URL, a fine campagna sarà più difficile distinguere i due percorsi. I parametri UTM permettono di mantenere la stessa pagina di destinazione e identificare il link usato per raggiungerla.",
+    "sections": [
+      [
+        "Decidi che cosa vuoi distinguere",
+        "Prepara una riga per ogni combinazione di creator, piattaforma e posizionamento che vuoi ritrovare nel report. Tieni in comune il nome della campagna, usa la piattaforma come sorgente e concorda un valore per il mezzo. Con utm_content puoi distinguere, per esempio, la prima storia della creator Marta dal suo secondo contenuto. Usa nomi stabili e in minuscolo. Instagram e instagram generano valori distinti in Google Analytics."
+      ],
+      [
+        "Consegna un URL già pronto",
+        "Per una campagna chiamata lancio_estate, il link della prima storia potrebbe essere https://example.com/novita?utm_source=instagram&utm_medium=social&utm_campaign=lancio_estate&utm_content=marta_story_01. È un esempio di nomenclatura da adattare al piano. Invia al creator l’URL completo con l’indicazione del posizionamento. Se lo stesso video viene promosso come annuncio, assegna alla destinazione pubblicitaria una convenzione distinta per identificare il traffico a pagamento e controlla che eventuali parametri automatici di Ads Manager siano coerenti."
+      ],
+      [
+        "Prova il percorso da smartphone",
+        "Apri il link dalla stessa app e con lo stesso percorso che userà il pubblico. Se passi da un link in bio, un accorciatore o un reindirizzamento, verifica che l’indirizzo finale conservi i parametri. Controlla anche che la pagina carichi il prodotto giusto e che, in una sessione di prova con il consenso applicabile, GA4 riceva la visita. Tieni le visite di collaudo fuori dal periodo che userai per il report."
+      ],
+      [
+        "Leggi il report con la granularità giusta",
+        "In GA4 usa Acquisizione traffico o un’esplorazione con dimensioni a livello di sessione. Parti da sorgente, mezzo e campagna, poi usa il contenuto manuale della sessione per confrontare i singoli link. Concorda con tutti i creator la stessa finestra di rendicontazione. I clic contati dalla piattaforma e le sessioni misurate sul sito possono divergere, per esempio se la pagina viene chiusa prima che si carichi o se manca il consenso all’analisi."
+      ],
+      [
+        "Riconcilia i link con gli eventuali codici sconto",
+        "Un cliente può vedere la storia e comprare più tardi senza usare il link, ma inserendo il codice del creator. Può anche arrivare dal link e usare il codice nello stesso ordine. Tieni distinti il report delle sessioni e quello dei codici. Se hai dati a livello di ordine che consentono di riconciliare i segnali, applica una regola di deduplicazione prima di presentare il totale. Entrambi i segnali descrivono percorsi osservati. Per stimare quante vendite in più ha prodotto la campagna serve un disegno di misurazione dedicato."
+      ]
+    ],
+    "takeaway": "Prima del lancio, condividi un foglio con creator, posizionamento, URL, data di pubblicazione ed esito del collaudo. A fine campagna, usa le stesse righe per ricostruire da dove sono arrivate le visite.",
+    "date": "2026-12-03",
+    "image": "/assets/blog/utm-campagne-creator.webp",
+    "photo_source": "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-white-desk-fYH0bPENzws",
+    "sources": [
+      [
+        "Google Analytics – Raccolta dei dati delle campagne con URL personalizzati",
+        "https://support.google.com/analytics/answer/10917952?hl=it"
+      ],
+      [
+        "Google Analytics – Dimensioni delle sorgenti di traffico e tagging",
+        "https://support.google.com/analytics/answer/11242870?hl=it"
+      ],
+      [
+        "TikTok Ads Manager – Parametri UTM, aggiornato a febbraio 2026",
+        "https://ads.tiktok.com/resources/help/article/track-offsite-web-events-with-utm-parameters"
+      ],
+      [
+        "Claroverso – KPI per le campagne di influencer marketing",
+        "/blog/kpi-influencer-marketing/"
+      ]
+    ]
+  },
+  {
     "slug": "spark-ads-codice-creator",
     "title": "Spark Ads su TikTok: come gestire il codice di autorizzazione del creator",
     "category": "Paid media",
