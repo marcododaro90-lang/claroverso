@@ -1,5 +1,52 @@
 [
   {
+    "slug": "musica-tiktok-video-sponsorizzati",
+    "title": "Musica per video sponsorizzati su TikTok: come scegliere la traccia",
+    "category": "Paid media",
+    "description": "Come selezionare l’audio per una collaborazione TikTok e preparare versioni pronte per la pubblicazione, gli annunci e gli altri canali.",
+    "intro": "Il creator consegna un video che funziona bene sul ritmo di un brano di tendenza. Il brand lo approva e, solo dopo, decide di promuoverlo come annuncio. Se la traccia va sostituita, potrebbero servire un nuovo montaggio e un’altra approvazione. Definire la destinazione del video prima di scegliere la musica evita di rifare il lavoro a campagna avviata.",
+    "sections": [
+      [
+        "Parti dai canali previsti nel brief",
+        "Indica se il video sarà pubblicato sul profilo del creator, promosso su TikTok o adattato anche per canali come Instagram e YouTube. Per ogni versione annota il mercato e il posizionamento previsti. Una traccia scelta per TikTok va verificata separatamente prima di riutilizzare lo stesso montaggio altrove. Se il piano prevede più canali, puoi preparare una versione per ciascuno oppure individuare una traccia con una licenza che copra gli usi concordati."
+      ],
+      [
+        "Cerca nella Libreria musicale commerciale",
+        "TikTok mette a disposizione la Commercial Music Library per attività commerciali sulla piattaforma, compresi contenuti brandizzati e annunci. La guida di TikTok Ads Manager aggiornata a luglio 2026 indica di selezionare il Paese o la regione della campagna e di usare i filtri per i posizionamenti compatibili. Da un account personale il creator può vedere anche tracce della libreria generale. Per la selezione, apri la sezione dei suoni commerciali e controlla la traccia nella destinazione prevista."
+      ],
+      [
+        "Valuta anche l’audio già presente nelle riprese",
+        "Una radio accesa sul set o la musica di un locale possono entrare nella registrazione anche quando la colonna sonora viene aggiunta in montaggio. Ascolta il parlato in cuffia prima di chiudere le riprese. Se si sente un brano di sottofondo, puoi registrare di nuovo la battuta o sostituirla con una voce fuori campo. Per una traccia esterna alla libreria, verifica la licenza per la versione e la diffusione pianificate."
+      ],
+      [
+        "Consegna anche una versione senza musica",
+        "Chiedi al creator un export con voce ed effetti originali, lasciando fuori il brano. È utile quando il brand vuole cambiare colonna sonora per un altro canale o adattare il montaggio a una campagna futura. Se l’audio sostiene il ritmo, prova il video anche senza la traccia prima di approvarlo. Una dimostrazione di prodotto dovrebbe restare comprensibile attraverso il parlato, i sottotitoli e le immagini."
+      ],
+      [
+        "Ricontrolla la traccia quando cambia la distribuzione",
+        "Nel file di consegna annota titolo del brano, fonte, mercato e versione approvata. Se la promozione viene estesa a un nuovo Paese o si decide di usare il video come Spark Ad, riprendi quella scheda prima di attivare la spesa. La verifica della musica e l’autorizzazione del creator a promuovere il post sono due passaggi distinti. Concorda chi li gestisce, così il referente media sa quali versioni può usare."
+      ]
+    ],
+    "takeaway": "Prima di montare, brand e creator dovrebbero condividere una scelta musicale per ciascuna destinazione. Conservare una versione senza musica rende più semplice adattare il video se il piano media cambia.",
+    "date": "2026-12-04",
+    "image": "/assets/blog/musica-tiktok-video-sponsorizzati.webp",
+    "photo_source": "https://unsplash.com/photos/headphones-and-audio-interface-on-a-desk-dS0IURBMpoo",
+    "sources": [
+      [
+        "TikTok Ads Manager – Come usare la Libreria musicale commerciale, aggiornato a luglio 2026",
+        "https://ads.tiktok.com/resources/help/article/how-to-use-the-commercial-music-library"
+      ],
+      [
+        "TikTok Ads Manager – Libreria musicale commerciale",
+        "https://ads.tiktok.com/help/article/commercial-music-library?lang=it"
+      ],
+      [
+        "Claroverso – Come gestire il codice creator per gli Spark Ads",
+        "/blog/spark-ads-codice-creator/"
+      ]
+    ]
+  },
+  {
     "slug": "utm-campagne-creator",
     "title": "Link UTM per campagne con creator: come impostarli e verificare i dati",
     "category": "Strategia",
