@@ -1,5 +1,52 @@
 [
   {
+    "slug": "campioni-tiktok-shop-creator",
+    "title": "Campioni su TikTok Shop: come organizzare il primo invio ai creator",
+    "category": "Social commerce",
+    "description": "Come selezionare le richieste, seguire le spedizioni e capire dove si blocca il percorso dal campione al contenuto acquistabile.",
+    "intro": "Spedire un campione a un creator apre una collaborazione che passa da magazzino, consegna, prova del prodotto e pubblicazione. Se il video non esce, il numero di pacchi spediti dice poco su dove intervenire. Per il primo invio conviene limitare il lotto e seguire ogni prodotto fino al contenuto pubblicato.",
+    "sections": [
+      [
+        "Scegli un prodotto che si può dimostrare",
+        "Parti da un articolo di cui hai disponibilità sia per gli invii sia per gli ordini. Se vendi un organizer da scrivania, una dimostrazione utile potrebbe mostrare quanto spazio occupa e che cosa ci sta dentro. Includi misure e istruzioni nel materiale di supporto. Per un prodotto con taglie o varianti, conferma con il creator quella che userà e controlla che corrisponda alla scheda che il pubblico potrà aprire dal contenuto."
+      ],
+      [
+        "Conferma le condizioni prima della spedizione",
+        "TikTok Shop Academy Italia descrive i campioni gratuiti come prodotti da provare e presentare attraverso video brevi o dirette. Quando valuti una richiesta, guarda se il creator ha già mostrato prodotti simili e chiedi quale uso vorrebbe raccontare. Dalla parte del creator, controlla nell’app le condizioni associate alla richiesta, il formato previsto e il tempo a disposizione. Se è previsto anche un compenso fisso, chiarisci separatamente quali consegne copre."
+      ],
+      [
+        "Assegna un referente al primo lotto",
+        "Registra in una riga il creator, il prodotto, la variante, lo stato della spedizione e la data di consegna. Aggiungi il link alla scheda prodotto e uno spazio per il contenuto pubblicato. Se il pacco arriva incompleto o in ritardo, il creator deve sapere chi contattare. Le guide statunitensi di TikTok Shop mostrano come seguire richieste e contenuti in Affiliate Center. Per scadenze e opzioni applicabili in Italia, fai riferimento alle condizioni mostrate nel tuo account."
+      ],
+      [
+        "Controlla il passaggio dalla prova alla pubblicazione",
+        "Una volta ricevuto il prodotto, il creator dovrebbe poterlo provare prima di scegliere che cosa mostrare. Il brand può condividere le caratteristiche verificabili e rispondere alle domande tecniche. Prima dell’uscita, confronta variante, disponibilità e prodotto collegato al video. Se l’articolo è esaurito, concorda un nuovo momento di pubblicazione oppure valuta un’altra variante da provare e presentare."
+      ],
+      [
+        "Valuta gli invii prima di allargare il programma",
+        "Confronta campioni consegnati, contenuti pubblicati e ordini completati, usando finestre di osservazione coerenti. Se poche consegne diventano contenuti, verifica tempi di spedizione, pertinenza del prodotto e difficoltà della prova. Se i video escono e il pubblico apre la scheda senza acquistare, controlla prezzo, disponibilità e chiarezza della scheda prima di spedire un altro lotto. Per confrontare i lotti, puoi dividere prodotto, imballaggio e spedizione per il numero di contenuti effettivamente pubblicati, a parità di voci incluse."
+      ]
+    ],
+    "takeaway": "Il primo lotto serve a capire dove si perde il passaggio dal pacco al contenuto. Traccia consegna, pubblicazione e ordini separatamente per decidere quali prodotti e collaborazioni ampliare.",
+    "date": "2026-12-05",
+    "image": "/assets/blog/campioni-tiktok-shop-creator.webp",
+    "photo_source": "https://unsplash.com/photos/a-person-holding-a-cardboard-box-in-their-hand-ICaUOZ0PL70",
+    "sources": [
+      [
+        "TikTok Shop Academy Italia – Come richiedere campioni",
+        "https://seller-it.tiktok.com/university/essay?knowledge_id=3619474005018390&lang=it-IT"
+      ],
+      [
+        "TikTok Shop Academy USA – Configurare e gestire i campioni, aggiornato a novembre 2026",
+        "https://seller-us.tiktok.com/university/essay?from=feature_guide&identity=1&knowledge_id=5694209038927617&role=1"
+      ],
+      [
+        "Claroverso – Come impostare il programma di affiliazione TikTok Shop",
+        "/blog/tiktok-shop-affiliate-marketing/"
+      ]
+    ]
+  },
+  {
     "slug": "musica-tiktok-video-sponsorizzati",
     "title": "Musica per video sponsorizzati su TikTok: come scegliere la traccia",
     "category": "Paid media",
