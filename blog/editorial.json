@@ -1,5 +1,52 @@
 [
   {
+    "slug": "retention-integrazioni-youtube",
+    "title": "Sponsorizzazioni su YouTube: come leggere la retention del segmento",
+    "category": "Strategia",
+    "description": "Un metodo per analizzare l’andamento del pubblico prima, durante e dopo un’integrazione sponsorizzata e migliorare il prossimo montaggio.",
+    "intro": "Il video ha raggiunto il pubblico previsto, ma il grafico di YouTube Studio mostra un calo vicino alla menzione dello sponsor. Per il creator può essere un problema di montaggio, per il brand un dubbio sulla visibilità del messaggio. Prima di cambiare il formato, conviene riguardare quel passaggio con il grafico e la timeline davanti.",
+    "sections": [
+      [
+        "Segna i cambi di scena prima di aprire il report",
+        "Annota il punto in cui fai la disclosure, l’inizio della dimostrazione, la call to action e il ritorno alla storia principale. Segna anche l’eventuale capitolo successivo. Questa piccola mappa ti aiuta a capire se il movimento del grafico coincide con il cambio di argomento, con l’ingresso del prodotto o con un passaggio che invita a saltare avanti."
+      ],
+      [
+        "Confronta l’andamento prima e dopo la menzione",
+        "Il rapporto sui momenti chiave in YouTube Studio aiuta a individuare i tratti del video che il pubblico salta o in cui smette di guardare. Guarda come si muove la curva subito prima del segmento, al suo interno e al ritorno al contenuto. Se scende all’inizio e risale appena riparte la storia, è compatibile con uno skip, ma il grafico aggregato non permette di ricostruire il percorso di ogni spettatore. Se il calo era già in corso, riguarda anche il raccordo che precede la sponsorizzazione."
+      ],
+      [
+        "Usa un confronto con video simili",
+        "YouTube propone un riferimento di retention tipica basato sui video recenti di durata simile. Per il debrief, aggiungi un confronto con contenuti dello stesso format e con una collocazione analoga della menzione, quando esistono. Se il video è stato anche promosso con budget, consulta le segmentazioni disponibili per distinguere il traffico organico da quello a pagamento. Confronti tra fonti di traffico e format diversi possono suggerire ipotesi, ma da soli non isolano l’effetto dell’integrazione."
+      ],
+      [
+        "Trasforma il grafico in una modifica al brief",
+        "Immagina che il pubblico cali durante una lunga lista di caratteristiche e torni a guardare quando parte la prova. Nel prossimo video prova ad aprire con la dimostrazione e porta le specifiche nel momento in cui servono a spiegare che cosa si vede. Mantieni chiara la disclosure e concorda una sola modifica principale con il brand. Cambiare insieme durata, posizione e messaggio rende più difficile capire quale scelta ha contribuito al risultato."
+      ],
+      [
+        "Affianca la retention all’obiettivo della campagna",
+        "La curva aiuta a capire dove il pubblico guarda, salta o torna indietro. Per una campagna che punta a portare visite, confronta anche i clic o le sessioni misurate tramite il link dedicato. Per una dimostrazione di prodotto, raccogli le domande ricorrenti nei commenti. Nel debrief indica il timestamp osservato, l’interpretazione e la modifica che vuoi provare. Questo dà a creator e brand una base comune per discuterne."
+      ]
+    ],
+    "takeaway": "Salva insieme il grafico, i timestamp del segmento e l’ipotesi da testare al prossimo montaggio. Il calo diventa così un dato su cui lavorare con il brand.",
+    "date": "2026-12-06",
+    "image": "/assets/blog/retention-integrazioni-youtube.webp",
+    "photo_source": "https://unsplash.com/photos/person-editing-video-on-laptop-fBZj9SMMW-I",
+    "sources": [
+      [
+        "YouTube Help – Momenti chiave per la fidelizzazione del pubblico",
+        "https://support.google.com/youtube/answer/9314415?hl=it"
+      ],
+      [
+        "YouTube – The Brand Deal Desk, luglio 2026",
+        "https://blog.youtube/creator-and-artist-stories/youtube-brand-deal-desk-creator-series/"
+      ],
+      [
+        "Claroverso – YouTube Creator Partnerships",
+        "/blog/youtube-creator-partnerships-brand-creator-2026/"
+      ]
+    ]
+  },
+  {
     "slug": "campioni-tiktok-shop-creator",
     "title": "Campioni su TikTok Shop: come organizzare il primo invio ai creator",
     "category": "Social commerce",
