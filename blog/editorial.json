@@ -1,5 +1,52 @@
 [
   {
+    "slug": "conversion-lift-campagne-creator",
+    "title": "Conversion Lift per campagne creator: quali vendite ha aggiunto la promozione?",
+    "category": "Paid media",
+    "description": "Come impostare un confronto con un gruppo di controllo e usare le conversioni incrementali per decidere se prolungare una campagna creator.",
+    "intro": "Il report attribuisce ordini a una campagna che usa video di creator. Il brand deve decidere se rinnovare il budget, ma alcuni clienti avrebbero comprato comunque. Un test di Conversion Lift aiuta a stimare quante conversioni si aggiungono quando attivi quella promozione. Per interpretarlo serve una domanda precisa prima del lancio.",
+    "sections": [
+      [
+        "Decidi quale investimento vuoi valutare",
+        "Immagina che il creator pubblichi un video e che il brand voglia promuoverlo su TikTok. Puoi misurare il contributo della promozione a pagamento rispetto a uno scenario in cui quella promozione è assente. Se il post organico resta disponibile per entrambi i gruppi, la domanda riguarda il budget pubblicitario aggiuntivo. Per stimare l’effetto dell’intera collaborazione servirebbe un disegno diverso, capace di gestire anche l’esposizione organica."
+      ],
+      [
+        "Concorda il confronto prima di avviare gli annunci",
+        "TikTok Ads Manager descrive uno studio in cui un gruppo può ricevere la pubblicità e un gruppo di controllo viene escluso. Il confronto serve a stimare le conversioni aggiuntive per la campagna inclusa nello studio. Usa l’assegnazione prevista dal test. Confrontare a posteriori chi ha visto il video con chi non l’ha visto può confondere l’effetto della promozione con differenze già presenti tra i due pubblici. Verifica prima dell’avvio requisiti e disponibilità dello studio sul tuo account."
+      ],
+      [
+        "Scegli un solo risultato principale",
+        "Se la decisione riguarda la vendita, stabilisci quale evento di acquisto userai, su quale canale e in quale finestra. Verifica che il sistema di misurazione riceva l’evento e che ordini duplicati o cancellati siano trattati in modo coerente. Annota promozioni, variazioni di stock e altre campagne che potrebbero rendere il confronto meno leggibile. Se il volume atteso è basso, verifica con chi gestisce il test se durata e budget sono sufficienti prima di impegnare il creator in un rinnovo."
+      ],
+      [
+        "Leggi il risultato insieme alla sua incertezza",
+        "Il report di attribuzione aiuta a capire quali ordini la piattaforma associa agli annunci. Lo studio di lift risponde a una domanda diversa, relativa agli ordini aggiuntivi stimati con il gruppo di controllo. Valuta l’intervallo di confidenza, se disponibile. Un risultato compatibile sia con un effetto positivo sia con zero lascia aperta la decisione. Se la stima è abbastanza precisa, usa il costo per conversione incrementale con il margine per ordine e specifica quali costi includi, per esempio media e rinnovo dei diritti."
+      ],
+      [
+        "Condividi con il creator una decisione circoscritta",
+        "Nel debrief indica quali contenuti e pubblici erano inclusi, cosa è stato misurato e che cosa cambierà. Se hai testato più video insieme, il risultato sostiene una decisione sul pacchetto pubblicitario. Per decidere quale video o quale apertura tenere, serve un confronto a livello di creatività. Questo evita di attribuire a un singolo creator un risultato stimato per l’intera campagna."
+      ]
+    ],
+    "takeaway": "Prima di rinnovare una campagna, scrivi quale decisione deve supportare il test. Se vuoi capire se conviene continuare a promuovere i video dei creator, misura il contributo della promozione nelle condizioni in cui intendi usarla.",
+    "date": "2026-12-07",
+    "image": "/assets/blog/conversion-lift-campagne-creator.webp",
+    "photo_source": "https://unsplash.com/photos/woman-working-at-desk-with-laptop-and-charts-YoKbTrNYzgw",
+    "sources": [
+      [
+        "TikTok Ads Manager – Conversion Lift Study",
+        "https://ads.tiktok.com/resources/help/article/about-conversion-lift-study"
+      ],
+      [
+        "Google Ads – Attribuzione, incrementalità e media mix modeling, settembre 2026",
+        "https://business.google.com/us/accelerate/podcasts/attribution-incrementality-mmm-the-modern-measurement-trifecta/"
+      ],
+      [
+        "Claroverso – KPI per le campagne di influencer marketing",
+        "/blog/kpi-influencer-marketing/"
+      ]
+    ]
+  },
+  {
     "slug": "retention-integrazioni-youtube",
     "title": "Sponsorizzazioni su YouTube: come leggere la retention del segmento",
     "category": "Strategia",
