@@ -1,5 +1,52 @@
 [
   {
+    "slug": "safe-zone-video-ugc-tiktok",
+    "title": "Safe zone su TikTok: dove mettere testi e prodotto nei video UGC",
+    "category": "Paid media",
+    "description": "Come proteggere sottotitoli, dettagli di prodotto e inviti all’azione dall’interfaccia degli annunci TikTok, dalle riprese all’anteprima.",
+    "intro": "Nel file consegnato dal creator si legge tutto. Quando il video entra nell’anteprima dell’annuncio, la descrizione copre metà del sottotitolo e i pulsanti finiscono davanti al prodotto. Per evitare un nuovo montaggio a ridosso del lancio, conviene controllare la safe zone già durante le riprese.",
+    "sections": [
+      [
+        "Parti dal posizionamento previsto",
+        "La safe zone è l’area del video in cui tenere gli elementi che devono rimanere visibili sotto l’interfaccia. Nelle specifiche per gli annunci in-feed in asta, aggiornate a giugno 2026, TikTok spiega che quest’area dipende dalle dimensioni del video, dalla lunghezza della descrizione e dai formati aggiuntivi. Prima di girare, chiedi a chi gestisce gli annunci quale formato userà e scarica il riferimento corrispondente dalla documentazione."
+      ],
+      [
+        "Lascia margine intorno al prodotto",
+        "Se il creator mostra come si aggancia un accessorio, tieni nell’area utile sia il punto di aggancio sia le dita che lo azionano. Controlla l’intero movimento, perché un dettaglio visibile all’inizio può spostarsi verso il bordo durante la prova. Per le inquadrature decisive, registra anche una versione leggermente più larga. In montaggio avrai spazio per ricomporre la scena senza doverla girare di nuovo."
+      ],
+      [
+        "Controlla i sottotitoli insieme alla descrizione",
+        "Prova le righe più lunghe con la descrizione effettiva dell’annuncio. Se finiscono sotto l’interfaccia, sposta il blocco verso l’interno oppure distribuisci il parlato su più schermate, mantenendo tempo sufficiente per leggerlo. Applica lo stesso controllo a prezzi, caratteristiche del prodotto e indicazioni pubblicitarie inserite nel video. Se queste informazioni compaiono solo per un istante, riguardale alla velocità normale su uno schermo piccolo."
+      ],
+      [
+        "Approva la versione dentro Ads Manager",
+        "Per un annuncio in-feed con un elemento interattivo, come la Download Card, TikTok fornisce riferimenti specifici e raccomanda di controllare l’anteprima. Riproduci il video completo con la configurazione prevista e fermati sui passaggi che mostrano la prova, i testi e l’invito all’azione. Se aggiungi una scheda o cambi la descrizione dopo l’approvazione, ripeti il controllo prima di avviare la campagna."
+      ],
+      [
+        "Conserva una versione con testi riposizionabili",
+        "Concorda all’inizio chi conserva il progetto con titoli e sottotitoli separati, oppure chiedi un export pulito e un file dei sottotitoli. Se il brand vuole adattare lo stesso video a un altro posizionamento, il montatore può riposizionare i testi senza coprire quelli già impressi nel video. Abbina al file approvato uno screenshot dell’anteprima, così il team sa con quale configurazione è stato verificato."
+      ]
+    ],
+    "takeaway": "Controlla che prodotto, sottotitoli e invito all’azione restino leggibili nel posizionamento che andrai ad acquistare. Una verifica prima delle riprese e una nell’anteprima dell’annuncio riducono le correzioni dell’ultimo minuto.",
+    "date": "2026-12-08",
+    "image": "/assets/blog/safe-zone-video-ugc-tiktok.webp",
+    "photo_source": "https://unsplash.com/photos/man-filming-himself-with-a-smartphone-on-a-tripod-5MRJkV_la-w",
+    "sources": [
+      [
+        "TikTok Ads Manager – Specifiche degli annunci in-feed in asta, giugno 2026",
+        "https://ads.tiktok.com/resources/help/article/tiktok-auction-in-feed-ads"
+      ],
+      [
+        "TikTok Ads Manager – Specifiche dell’elemento interattivo Download Card, giugno 2026",
+        "https://ads.tiktok.com/resources/help/article/tiktok-interactive-add-on-download-card-ad-specifications"
+      ],
+      [
+        "Claroverso – Come organizzare i test dei video UGC",
+        "/blog/ugc-creative-testing-tiktok-ads/"
+      ]
+    ]
+  },
+  {
     "slug": "conversion-lift-campagne-creator",
     "title": "Conversion Lift per campagne creator: quali vendite ha aggiunto la promozione?",
     "category": "Paid media",
