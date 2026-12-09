@@ -1,5 +1,60 @@
 [
   {
+    "slug": "product-gmv-max-leggere-report",
+    "title": "Product GMV Max su TikTok Shop: come leggere il report prima di aumentare il budget",
+    "category": "Social commerce",
+    "description": "Come interpretare ordini, costo per ordine e ROI di Product GMV Max quando il report include vendite organiche e a pagamento.",
+    "intro": "Un prodotto vende già grazie ai video degli affiliati. Il seller attiva Product GMV Max e vede gli ordini comparire nella dashboard della campagna. Prima di aumentare il budget, vale la pena capire quali vendite entrano nel report e quali domande restano aperte.",
+    "sections": [
+      [
+        "Parti dal prodotto e dal periodo",
+        "Nella guida aggiornata a settembre 2026, TikTok spiega che Product GMV Max ottimizza la distribuzione organica e quella a pagamento. Il report include gli ordini dei prodotti promossi durante la campagna, anche quelli organici e degli affiliati. Una persona può quindi acquistare un prodotto senza aver visto o cliccato un annuncio e l’ordine può comparire nella dashboard. Prima di esportare i dati, annota quali prodotti erano inclusi e quando la campagna era attiva."
+      ],
+      [
+        "Controlla come si forma il costo per ordine",
+        "TikTok calcola il costo per ordine dividendo la spesa pubblicitaria per gli ordini degli SKU della campagna. Il denominatore comprende ordini organici e a pagamento. Anche il ROI nella dashboard tiene conto di entrambi. Se il costo per ordine scende mentre un video affiliato cresce in organico, controlla cosa è cambiato prima di usare quel dato come stima del costo di acquisizione pubblicitaria."
+      ],
+      [
+        "Verifica che cosa è successo al prodotto",
+        "Affianca al report una cronologia di prezzo, promozioni, disponibilità e pubblicazione dei video. Se aumentano gli ordini nello stesso giorno in cui parte uno sconto, segna entrambe le variazioni. Un confronto con il periodo precedente aiuta a individuare cosa approfondire. Quando la decisione richiede una stima delle vendite aggiuntive, valuta un test con un confronto pianificato e condizioni comparabili."
+      ],
+      [
+        "Dai al creator un riscontro sul suo contenuto",
+        "Accanto al report di prodotto, consulta il report Ads x Affiliate in Seller Center se disponibile. TikTok lo descrive come un confronto tra metriche di vendita organiche e generate dagli annunci per le creatività affiliate. Usa il dato del singolo contenuto per discutere cosa riprendere nel prossimo video. Il totale del prodotto può comprendere ordini associati ad altri contenuti o percorsi di acquisto."
+      ],
+      [
+        "Decidi sulla base del margine",
+        "Prima di aumentare la spesa, affianca ai ricavi di dashboard gli ordini riconciliati con resi e cancellazioni. Calcola il margine includendo costo del prodotto, commissioni affiliate, logistica e spesa media, con voci coerenti tra un periodo e l’altro. Se il margine lascia spazio per un aumento, stabilisci cosa controllerai dopo la modifica e annota quando è entrata in vigore."
+      ]
+    ],
+    "takeaway": "Usa la dashboard per capire come si muove il prodotto durante la campagna. Per decidere il budget, leggi quei dati insieme al margine e a ciò che sai sulla quota di vendite aggiuntive.",
+    "date": "2026-12-09",
+    "image": "/assets/blog/product-gmv-max-leggere-report.webp",
+    "photo_source": "https://unsplash.com/photos/woman-holding-credit-card-and-smartphone-for-online-shopping-XfHkU8RHbkU",
+    "sources": [
+      [
+        "TikTok Ads Manager – Product GMV Max, settembre 2026",
+        "https://ads.tiktok.com/resources/help/article/about-product-gmv-max"
+      ],
+      [
+        "TikTok Ads Manager – Attribuzione per GMV Max, giugno 2026",
+        "https://ads.tiktok.com/help/article/about-attribution-for-gmv-max?lang=en"
+      ],
+      [
+        "TikTok Ads Manager – Report Product GMV Max",
+        "https://ads.tiktok.com/resources/help/article/how-to-see-reporting-for-your-product-gmv-max-campaign"
+      ],
+      [
+        "TikTok Ads Manager – Creatività affiliate per TikTok Shop Ads",
+        "https://ads.tiktok.com/resources/help/article/about-affiliate-creatives-for-tiktok-shop-ads?lang=en"
+      ],
+      [
+        "Claroverso – Conversion Lift per campagne creator",
+        "/blog/conversion-lift-campagne-creator/"
+      ]
+    ]
+  },
+  {
     "slug": "safe-zone-video-ugc-tiktok",
     "title": "Safe zone su TikTok: dove mettere testi e prodotto nei video UGC",
     "category": "Paid media",
