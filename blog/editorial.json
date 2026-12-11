@@ -1,5 +1,52 @@
 [
   {
+    "slug": "commissioni-affiliate-tiktok-shop",
+    "title": "Commissioni TikTok Shop: dagli ordini stimati agli importi liquidati",
+    "category": "Social commerce",
+    "description": "Come leggere le commissioni di affiliazione dopo una campagna TikTok Shop e riconciliare ordini, resi e pagamenti.",
+    "intro": "Terminata una live, il creator vede gli ordini e una stima delle commissioni. Il seller deve chiudere il report della campagna, mentre parte di quegli ordini è ancora in consegna. Per arrivare a una cifra condivisa conviene seguire gli stessi ordini fino alla liquidazione.",
+    "sections": [
+      [
+        "Registra una fotografia a fine campagna",
+        "Salva il periodo, il prodotto, i contenuti coinvolti e il numero di ordini attribuiti, con la data di estrazione. Il creator può conservare anche la commissione stimata visibile nel suo pannello. Questi dati servono per un primo confronto tra contenuti. Quando presenti i risultati al brand, indica quali ordini sono ancora in attesa di consegna o liquidazione."
+      ],
+      [
+        "Segui gli ordini che cambiano stato",
+        "La guida di TikTok Shop Academy Italia spiega che controversie, rimborsi e richieste di reso possono ritardare la commissione. Una cancellazione o un rimborso può cambiare l’importo dovuto. In caso di rimborso parziale, la guida indica che anche la commissione può essere parziale. Se il totale cambia, cerca prima gli ordini che hanno cambiato stato e verifica la differenza sul singolo ordine."
+      ],
+      [
+        "Distingui liquidazione e accredito",
+        "Quando il creator deve verificare un pagamento, controlla prima lo stato delle commissioni e poi lo storico dei prelievi nel Creator Center. La commissione stimata, il saldo disponibile e l’accredito sul conto descrivono momenti diversi. Se il saldo disponibile e lo storico non si riconciliano, annota data, importo e riferimento del movimento prima di contattare l’assistenza."
+      ],
+      [
+        "Riconcilia i dati con il seller",
+        "Concorda una data per il report provvisorio e una seconda lettura dopo che la maggior parte degli ordini ha cambiato stato. Se i totali divergono, confronta periodo, prodotto e stato dell’ordine. Il seller può verificare i movimenti nel proprio report contabile, mentre il creator controlla le commissioni e gli accrediti dal suo pannello. Condividi solo i riferimenti necessari alla verifica e tieni distinta l’eventuale fee fissa concordata per produzione o pubblicazione."
+      ],
+      [
+        "Usa i resi per migliorare il prossimo contenuto",
+        "Se un prodotto raccoglie ordini ma molte commissioni vengono rettificate, chiedi al seller quali motivi di reso ricorrono. Una variante scelta per errore può suggerire di mostrare la selezione a schermo. Se le aspettative riguardano dimensioni o materiali, prova a far vedere il prodotto in uso accanto a un riferimento riconoscibile. Una correzione concreta nel prossimo video vale più di una discussione sul totale stimato."
+      ]
+    ],
+    "takeaway": "Salva una lettura a fine campagna e una dopo la liquidazione. Confrontare gli stessi ordini nelle due date aiuta seller e creator a spiegare gli scostamenti e a scegliere cosa migliorare.",
+    "date": "2026-12-11",
+    "image": "/assets/blog/commissioni-affiliate-tiktok-shop.webp",
+    "photo_source": "https://unsplash.com/photos/a-closed-white-cardboard-box-on-a-white-surface-73rC6UnE4Ko",
+    "sources": [
+      [
+        "TikTok Shop Academy Italia – Regole per commissioni e pagamenti degli affiliati",
+        "https://seller-it.tiktok.com/university/essay?default_language=en-GB&knowledge_id=3406103769827084"
+      ],
+      [
+        "TikTok Shop Academy Italia – Domande frequenti per i creator",
+        "https://seller-it.tiktok.com/university/essay?knowledge_id=3536145037838101"
+      ],
+      [
+        "Claroverso – Programma di affiliazione TikTok Shop",
+        "/blog/tiktok-shop-affiliate-marketing/"
+      ]
+    ]
+  },
+  {
     "slug": "trial-reels-instagram-creator",
     "title": "Trial Reels su Instagram: come provare un format prima di una collaborazione",
     "category": "Strategia",

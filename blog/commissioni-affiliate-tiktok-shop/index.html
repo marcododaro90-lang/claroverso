@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="it"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0e0e0c;color:#f4f2ee;font-family:"Inter","Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.cv-disp{font-family:"Unbounded","Arial Black",sans-serif;font-weight:500;letter-spacing:-0.035em}
+.cv-eyebrow{font-family:"Inter",sans-serif;font-weight:600;font-size:12px;letter-spacing:0.08em;text-transform:uppercase}
+.cv-nav a.cv-link{font-size:14px;font-weight:500;padding:14px 4px;opacity:.85}
+.cv-nav a.cv-link:hover{opacity:1;color:var(--acc,#e6ff3f)}
+.cv-btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 28px;border:0;border-radius:999px;font-family:"Inter",sans-serif;font-weight:600;font-size:15px;cursor:pointer;transition:transform .15s ease}
+.cv-btn:hover{transform:translateY(-2px)}
+.cv-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 32px;padding:28px 0;border-top:1px solid #2c2c28;transition:padding .2s ease}
+.cv-row:hover{padding-left:16px}
+.cv-row:hover .cv-arrow{background:#e6ff3f;color:#0e0e0c;border-color:#e6ff3f}
+.cv-arrow{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border:1px solid #4a4a44;border-radius:999px;flex:none;transition:all .2s ease}
+@keyframes cv-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.cv-track{display:flex;width:max-content;animation:cv-marquee 28s linear infinite}
+@media (prefers-reduced-motion: reduce){.cv-track{animation:none}}
+details.cv-faq{border-top:1px solid #2c2c28;padding:0}
+details.cv-faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:26px 0;font-family:"Unbounded",sans-serif;font-weight:500;font-size:20px;letter-spacing:-0.02em;line-height:1.3}
+details.cv-faq summary::-webkit-details-marker{display:none}
+details.cv-faq summary .cv-plus{flex:none;width:40px;height:40px;border:1px solid #4a4a44;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;font-size:22px;line-height:1;transition:transform .2s ease}
+details.cv-faq[open] summary .cv-plus{transform:rotate(45deg);background:#e6ff3f;color:#0e0e0c;border-color:#e6ff3f}
+details.cv-faq p{margin:0;padding:0 64px 28px 0;font-size:17px;line-height:1.6;color:#b4b4ac;max-width:760px}
+#cosa-facciamo p,#cosa-facciamo .cv-eyebrow{color:#0e0e0c !important}
+#cosa-facciamo .cv-row{border-top-color:#0e0e0c}
+#cosa-facciamo .cv-arrow{border-color:#0e0e0c}
+#cosa-facciamo .cv-row:hover .cv-arrow{background:#0e0e0c;color:#e6ff3f;border-color:#0e0e0c}
+.cv-in{width:100%;box-sizing:border-box;min-height:52px;padding:14px 18px;border:1.5px solid #0e0e0c;border-radius:14px;background:#f4f2ee;color:#0e0e0c;font-family:"Inter",sans-serif;font-size:16px}
+.cv-in:focus{outline:3px solid #0e0e0c;outline-offset:2px}
+
+.cv-hero{position:relative;isolation:isolate;min-height:clamp(560px,48vw,720px);display:grid;place-items:center;padding:80px 32px;box-sizing:border-box;overflow:hidden;background:#0e0e0c}
+.cv-mosaic{position:absolute;inset:0;z-index:-2;display:block;opacity:.48;pointer-events:none}
+.cv-mosaic img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.cv-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at center,rgba(14,14,12,.70) 0%,rgba(14,14,12,.26) 70%);pointer-events:none}
+.cv-hero-copy{width:min(100%,980px);display:flex;flex-direction:column;align-items:center;gap:34px;text-align:center}
+.cv-hero-copy h1{text-shadow:0 2px 20px rgba(0,0,0,.35)}
+.cv-hero-actions{display:flex;flex-direction:column;align-items:center;gap:28px}
+.cv-hero-actions p{color:#f4f2ee!important;text-shadow:0 1px 8px #0e0e0c}
+.cv-hero-actions>div{justify-content:center}
+.cv-hero-actions .cv-btn{background:#e6ff3f;color:#0e0e0c;box-shadow:none}
+@media(max-width:760px){.cv-hero{min-height:650px;padding:64px 20px}.cv-hero-copy{gap:28px}.cv-hero-actions{gap:24px}.cv-mosaic{opacity:.42}}
+
+.cv-cookie-banner[hidden],.cv-cookie-settings[hidden]{display:none}
+.cv-cookie-banner{position:fixed;z-index:1000;left:24px;right:24px;bottom:24px;max-width:1120px;margin:0 auto;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 28px;background:#181816;color:#f4f2ee;border:1px solid #4a4a44;border-radius:22px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.cv-cookie-banner h2{font:500 16px/1.4 "Unbounded",sans-serif;margin:0 0 8px}
+.cv-cookie-banner p{font-size:14px;line-height:1.6;color:#d6d6ce;margin:0;max-width:680px}
+.cv-cookie-banner a,.cv-cookie-policy a{color:#e6ff3f;text-decoration:underline;text-underline-offset:3px}
+.cv-cookie-banner .cv-btn{background:#e6ff3f;color:#0e0e0c;flex-shrink:0;white-space:nowrap}
+.cv-cookie-settings{padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.cv-cookie-policy{max-width:1296px;margin:0 auto;padding:20px 32px 40px;box-sizing:border-box;border-top:1px solid #2c2c28;color:#d6d6ce;font-size:14px;line-height:1.7;scroll-margin-top:20px}
+.cv-cookie-policy summary{cursor:pointer;font-weight:600;color:#f4f2ee}
+.cv-cookie-policy h3{color:#f4f2ee;font-size:15px;margin:22px 0 6px}
+.cv-cookie-policy p{max-width:820px;margin:0 0 12px}
+.cv-cookie-policy[open]{padding-bottom:140px}
+@media(max-width:640px){.cv-cookie-banner{left:12px;right:12px;bottom:12px;padding:20px;align-items:stretch;flex-direction:column;gap:16px;border-radius:18px}.cv-cookie-banner .cv-btn{justify-content:center;min-height:44px}.cv-cookie-policy{padding:20px 20px 32px}.cv-cookie-policy[open]{padding-bottom:250px}}
+
+@media(max-width:760px){
+  header{flex-wrap:nowrap!important;gap:12px!important;padding:16px 20px!important}
+  .cv-nav{flex-wrap:nowrap!important;gap:0!important}
+  .cv-nav .cv-link{display:none}
+  header img{max-width:100%;height:23px!important}
+  .cv-nav .cv-btn{white-space:nowrap;padding:0 18px!important}
+}
+
+.cv-mobile-menu{display:none}
+@media(max-width:760px){
+ header{position:relative;z-index:5;gap:8px!important}
+ header>a{min-width:0}
+ header .cv-nav{display:none!important}
+ .cv-mobile-menu{display:block;flex:none}
+ .cv-mobile-menu summary{display:grid;place-items:center;list-style:none;min-width:44px;min-height:44px;cursor:pointer;color:#f4f2ee}
+ .cv-mobile-menu summary::-webkit-details-marker{display:none}
+ .cv-mobile-menu summary::after{content:"☰";font-size:23px}
+ .cv-mobile-menu[open] summary::after{content:"×"}
+ .cv-mobile-menu summary:focus-visible,.cv-mobile-links a:focus-visible{outline:2px solid #e6ff3f;outline-offset:3px}
+ .cv-mobile-links{position:absolute;top:100%;right:20px;left:20px;display:grid;padding:8px 16px;background:#181816;border:1px solid #67675d;border-radius:16px;box-shadow:0 12px 30px #0008}
+ .cv-mobile-links a{padding:13px 4px;line-height:1.4}
+ .cv-mobile-links a+a{border-top:1px solid #3a3a35}
+}
+</style>
+
+<link rel="stylesheet" href="/assets/blog.css?v=3">
+<title>Commissioni TikTok Shop: dagli ordini stimati agli importi liquidati | Claroverso</title>
+<meta name="description" content="Come leggere le commissioni di affiliazione dopo una campagna TikTok Shop e riconciliare ordini, resi e pagamenti.">
+<link rel="canonical" href="https://www.claroverso.com/blog/commissioni-affiliate-tiktok-shop/">
+<meta property="og:title" content="Commissioni TikTok Shop: dagli ordini stimati agli importi liquidati"><meta property="og:description" content="Come leggere le commissioni di affiliazione dopo una campagna TikTok Shop e riconciliare ordini, resi e pagamenti."><meta property="og:url" content="https://www.claroverso.com/blog/commissioni-affiliate-tiktok-shop/"><meta property="og:type" content="article"><meta property="og:locale" content="it_IT"><meta property="og:site_name" content="Claroverso"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://www.claroverso.com/assets/blog/commissioni-affiliate-tiktok-shop.webp"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.claroverso.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.claroverso.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Commissioni TikTok Shop: dagli ordini stimati agli importi liquidati", "item": "https://www.claroverso.com/blog/commissioni-affiliate-tiktok-shop/"}]}, {"@type": "BlogPosting", "headline": "Commissioni TikTok Shop: dagli ordini stimati agli importi liquidati", "description": "Come leggere le commissioni di affiliazione dopo una campagna TikTok Shop e riconciliare ordini, resi e pagamenti.", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "image": "https://www.claroverso.com/assets/blog/commissioni-affiliate-tiktok-shop.webp", "author": {"@type": "Organization", "name": "Claroverso", "@id": "https://www.claroverso.com/#organization", "url": "https://www.claroverso.com/"}, "publisher": {"@type": "Organization", "name": "Claroverso", "@id": "https://www.claroverso.com/#organization", "url": "https://www.claroverso.com/"}, "mainEntityOfPage": "https://www.claroverso.com/blog/commissioni-affiliate-tiktok-shop/", "url": "https://www.claroverso.com/blog/commissioni-affiliate-tiktok-shop/", "inLanguage": "it-IT", "articleSection": "Social commerce"}]}</script></head><body><div style="width:100%;overflow:hidden;background:#0e0e0c;color:#f4f2ee;--acc:#e6ff3f"><header style="max-width: 1360px; margin: 0 auto; padding: 20px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px">
+<a href="/" aria-label="Claroverso, home" style="display: inline-flex; align-items: center; min-height: 44px"><img src="/assets/3b6ce3ea6d04a5eda2a8bcfb08ca63aa.svg" alt="claroverso" style="height: 34px; width: auto; display: block"></a>
+<details class="cv-mobile-menu"><summary aria-label="Menu di navigazione"></summary><div class="cv-mobile-links"><a href="/servizi/">Servizi</a><a href="/data/">Data</a><a href="/blog/">Blog</a><a href="/#contatti">Sei un creator?</a><a href="mailto:info@claroverso.com">Parliamone</a></div></details>
+<nav class="cv-nav" aria-label="Principale" style="display: flex; flex-wrap: wrap; align-items: center; gap: 0 28px">
+<a class="cv-link" href="/servizi/">Servizi</a>
+
+
+<a class="cv-link" href="/data/">Data</a>
+<a class="cv-link" href="/blog/">Blog</a>
+<a class="cv-link" href="/#contatti">Sei un creator?</a>
+<a class="cv-btn" href="mailto:info@claroverso.com" style="background: #e6ff3f; color: #0e0e0c; min-height: 44px; padding: 0 22px; font-size: 14px">Parliamone</a>
+</nav>
+</header><main class="cv-article"><div class="cv-blog-breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a></div><span class="cv-blog-category">Social commerce</span> · <time datetime="2026-12-11" style="color:#b4b4ac;font-size:13px">11 dicembre 2026</time><h1 class="cv-disp">Commissioni TikTok Shop: dagli ordini stimati agli importi liquidati</h1><p class="cv-article-lead">Come leggere le commissioni di affiliazione dopo una campagna TikTok Shop e riconciliare ordini, resi e pagamenti.</p><figure class="cv-article-hero"><img src="/assets/blog/commissioni-affiliate-tiktok-shop.webp" alt="" width="640" height="400"><figcaption>Foto da <a href="https://unsplash.com/photos/a-closed-white-cardboard-box-on-a-white-surface-73rC6UnE4Ko">Unsplash</a></figcaption></figure><article class="cv-article-body"><p>Terminata una live, il creator vede gli ordini e una stima delle commissioni. Il seller deve chiudere il report della campagna, mentre parte di quegli ordini è ancora in consegna. Per arrivare a una cifra condivisa conviene seguire gli stessi ordini fino alla liquidazione.</p><h2>Registra una fotografia a fine campagna</h2><p>Salva il periodo, il prodotto, i contenuti coinvolti e il numero di ordini attribuiti, con la data di estrazione. Il creator può conservare anche la commissione stimata visibile nel suo pannello. Questi dati servono per un primo confronto tra contenuti. Quando presenti i risultati al brand, indica quali ordini sono ancora in attesa di consegna o liquidazione.</p><h2>Segui gli ordini che cambiano stato</h2><p>La guida di TikTok Shop Academy Italia spiega che controversie, rimborsi e richieste di reso possono ritardare la commissione. Una cancellazione o un rimborso può cambiare l’importo dovuto. In caso di rimborso parziale, la guida indica che anche la commissione può essere parziale. Se il totale cambia, cerca prima gli ordini che hanno cambiato stato e verifica la differenza sul singolo ordine.</p><h2>Distingui liquidazione e accredito</h2><p>Quando il creator deve verificare un pagamento, controlla prima lo stato delle commissioni e poi lo storico dei prelievi nel Creator Center. La commissione stimata, il saldo disponibile e l’accredito sul conto descrivono momenti diversi. Se il saldo disponibile e lo storico non si riconciliano, annota data, importo e riferimento del movimento prima di contattare l’assistenza.</p><h2>Riconcilia i dati con il seller</h2><p>Concorda una data per il report provvisorio e una seconda lettura dopo che la maggior parte degli ordini ha cambiato stato. Se i totali divergono, confronta periodo, prodotto e stato dell’ordine. Il seller può verificare i movimenti nel proprio report contabile, mentre il creator controlla le commissioni e gli accrediti dal suo pannello. Condividi solo i riferimenti necessari alla verifica e tieni distinta l’eventuale fee fissa concordata per produzione o pubblicazione.</p><h2>Usa i resi per migliorare il prossimo contenuto</h2><p>Se un prodotto raccoglie ordini ma molte commissioni vengono rettificate, chiedi al seller quali motivi di reso ricorrono. Una variante scelta per errore può suggerire di mostrare la selezione a schermo. Se le aspettative riguardano dimensioni o materiali, prova a far vedere il prodotto in uso accanto a un riferimento riconoscibile. Una correzione concreta nel prossimo video vale più di una discussione sul totale stimato.</p><p class="cv-article-insight">Salva una lettura a fine campagna e una dopo la liquidazione. Confrontare gli stessi ordini nelle due date aiuta seller e creator a spiegare gli scostamenti e a scegliere cosa migliorare.</p><h2>Fonti e risorse</h2><ul><li><a href="https://seller-it.tiktok.com/university/essay?default_language=en-GB&amp;knowledge_id=3406103769827084">TikTok Shop Academy Italia – Regole per commissioni e pagamenti degli affiliati</a></li><li><a href="https://seller-it.tiktok.com/university/essay?knowledge_id=3536145037838101">TikTok Shop Academy Italia – Domande frequenti per i creator</a></li><li><a href="/blog/tiktok-shop-affiliate-marketing/">Claroverso – Programma di affiliazione TikTok Shop</a></li></ul></article><div class="cv-article-cta"><p>Vuoi sviluppare una strategia con i creator?</p><a class="cv-btn" href="mailto:info@claroverso.com" style="background:#e6ff3f;color:#0e0e0c">Parliamone →</a></div><p style="margin-top:30px"><a href="/blog/" style="color:#e6ff3f">← Tutti gli articoli</a></p></main><footer style="background: #0e0e0c">
+<div style="max-width: 1360px; margin: 0 auto; padding: 36px 32px 28px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 20px 40px">
+<div style="display: flex; flex-direction: column; gap: 16px; flex: 1 1 260px"><img src="/assets/3b6ce3ea6d04a5eda2a8bcfb08ca63aa.svg" alt="claroverso" style="height: 34px; width: auto; align-self: flex-start"><p style="margin: 0; font-size: 15px; color: #b4b4ac">Creator e brand, in chiaro.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 0 24px">
+<a href="/servizi/" style="padding: 8px 0; font-size: 15px">Servizi</a><a href="/data/" style="padding: 8px 0; font-size: 15px">Data</a><a href="/#contatti" style="padding: 8px 0; font-size: 15px">Sei un creator?</a><a href="/blog/" style="padding: 8px 0; font-size: 15px">Blog</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 1.5; color: #b4b4ac"><a href="mailto:info@claroverso.com">info@claroverso.com</a><a href="/privacy-policy/">Privacy Policy</a><a href="/cookie-policy/">Cookie Policy</a><button type="button" class="cv-cookie-settings" id="cookie-settings" hidden>Preferenze cookie</button></div>
+</div>
+</footer></div><aside class="cv-cookie-banner" id="cookie-banner" aria-labelledby="cookie-banner-title" hidden>
+<div>
+<h2 id="cookie-banner-title">Cookie e privacy</h2>
+<p>Utilizziamo uno strumento tecnico per ricordare la presa visione di questo avviso. Non sono attivi cookie di profilazione o di analisi. Per maggiori informazioni, consulta la <a href="/cookie-policy/">Cookie Policy</a>.</p>
+</div>
+<button type="button" class="cv-btn" id="cookie-acknowledge">Ho capito</button>
+</aside>
+<script>
+(function () {
+  const banner = document.getElementById('cookie-banner');
+  const settings = document.getElementById('cookie-settings');
+  const acknowledge = document.getElementById('cookie-acknowledge');
+  const storageKey = 'claroverso-cookie-notice-v1';
+  const duration = 180 * 24 * 60 * 60 * 1000;
+  let expires = 0;
+  try { expires = Number(localStorage.getItem(storageKey)) || 0; } catch {}
+  banner.hidden = expires > Date.now();
+  settings.hidden = false;
+  acknowledge.addEventListener('click', () => {
+    try { localStorage.setItem(storageKey, String(Date.now() + duration)); } catch {}
+    banner.hidden = true;
+  });
+  settings.addEventListener('click', () => {
+    banner.hidden = false;
+    acknowledge.focus();
+  });
+}());
+</script>
+</body></html>
