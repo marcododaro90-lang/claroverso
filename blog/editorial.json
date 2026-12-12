@@ -1,5 +1,48 @@
 [
   {
+    "slug": "instagram-creator-marketplace-shortlist",
+    "title": "Instagram Creator Marketplace: dai suggerimenti alla shortlist",
+    "category": "Strategia",
+    "description": "Come interpretare i suggerimenti di Instagram Creator Marketplace e costruire una shortlist motivata per una campagna con creator.",
+    "intro": "Instagram Creator Marketplace suggerisce un profilo perché ha già citato il brand. Nella stessa ricerca compare un creator che ha manifestato interesse a collaborare. I due segnali aiutano a trovare contatti, ma aprono conversazioni diverse. Prima di mandare un brief, vale la pena capire perché ciascun profilo è entrato nella lista.",
+    "sections": [
+      [
+        "Annota perché Instagram ti ha suggerito il profilo",
+        "Nell’aggiornamento del 30 gennaio 2026 Meta ha descritto raccomandazioni che evidenziano creator che hanno già menzionato il brand o espresso interesse per una collaborazione. Ha annunciato anche un indicatore sulla performance pubblicitaria prevista per il brand. Nella shortlist annota il segnale che hai visto e la data. Ti aiuterà a ricordare quali profili hai scoperto grazie a una menzione, quali attraverso l’interesse dichiarato e quali per una previsione legata agli annunci."
+      ],
+      [
+        "Apri il contenuto dietro la menzione",
+        "Una citazione può essere una prova approfondita, una domanda al servizio clienti o un confronto con un concorrente. Verifica il contesto prima di scrivere. Se il creator ha mostrato una difficoltà nel configurare un accessorio, puoi chiedergli se gli interessa realizzare una guida pratica. La conversazione parte dal suo lavoro e gli lascia la possibilità di dire se il tema ha ancora senso per il pubblico."
+      ],
+      [
+        "Scrivi una proposta diversa per ogni profilo",
+        "Nel primo contatto cita un contenuto, spiega che cosa vorresti realizzare e indica periodo, formato e uso previsto. Se prevedi annunci in partnership, dichiaralo subito: il creator può valutare la pubblicazione organica e la promozione a pagamento prima di preparare il preventivo. Se sei il creator, mostra nel portfolio un esempio vicino al formato richiesto e chiedi su quali canali il brand vuole usarlo."
+      ],
+      [
+        "Fai una scelta che puoi spiegare al team",
+        "Accanto al nome, scrivi l’idea che quel creator potrebbe realizzare, un contenuto che la sostiene e un punto ancora da verificare. Per esempio, un profilo può essere adatto a una dimostrazione di prodotto per la qualità delle sue guide, mentre resta da chiarire la disponibilità a girare entro il lancio. L’indicatore pubblicitario di Meta può orientare una verifica. Per decidere il budget servono anche un brief concreto, le condizioni d’uso e i risultati osservati nella tua campagna."
+      ]
+    ],
+    "takeaway": "Una shortlist pronta per il contatto spiega che cosa hai visto, quale idea proporrai e che cosa devi ancora chiarire con il creator.",
+    "date": "2026-12-12",
+    "image": "/assets/blog/instagram-creator-marketplace-shortlist.webp",
+    "photo_source": "https://unsplash.com/photos/hands-writing-in-notebook-near-laptop-and-phone-C9HUHreoPc0",
+    "sources": [
+      [
+        "Meta – Aggiornamenti al Marketplace dei creator, 30 gennaio 2026",
+        "https://about.fb.com/br/news/2025/12/novas-ferramentas-com-ia-para-escalar-parcerias-entre-criadores-e-marcas/"
+      ],
+      [
+        "Meta – Come brand e creator collaborano su Instagram",
+        "https://about.fb.com/news/2024/02/creator-marketplace-for-brands-and-creators-to-collaborate-on-instagram/"
+      ],
+      [
+        "Claroverso – Come scrivere un brief di influencer marketing",
+        "/blog/brief-influencer-marketing/"
+      ]
+    ]
+  },
+  {
     "slug": "commissioni-affiliate-tiktok-shop",
     "title": "Commissioni TikTok Shop: dagli ordini stimati agli importi liquidati",
     "category": "Social commerce",
