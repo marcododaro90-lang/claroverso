@@ -1,5 +1,56 @@
 [
   {
+    "slug": "doppiaggio-youtube-video-sponsorizzati",
+    "title": "Doppiaggio dei video sponsorizzati su YouTube: cosa verificare prima di pubblicare",
+    "category": "Strategia",
+    "description": "Come preparare e approvare le tracce audio in altre lingue per una collaborazione YouTube, dai claim del brand alla destinazione dei link.",
+    "intro": "Un creator italiano pubblica la recensione sponsorizzata di un prodotto. Il video può diventare comprensibile anche a chi ascolta in un’altra lingua, ma il codice sconto potrebbe valere solo in Italia e la traduzione potrebbe cambiare il senso di un claim. Per brand e creator conviene trattare la traccia doppiata come una versione da approvare.",
+    "sections": [
+      [
+        "Scegli una lingua a partire dalla campagna",
+        "Prima di aggiungere tracce, confronta i mercati in cui il brand vende con quelli in cui il creator ha già pubblico. Per un primo test scegli una lingua per cui hai una persona in grado di rivedere il parlato e una pagina di destinazione coerente. Se il prodotto è disponibile, ma il prezzo o l’offerta cambiano per mercato, chiarisci nel brief quali riferimenti del video originale possono essere mantenuti."
+      ],
+      [
+        "Concorda la revisione prima di caricare il video",
+        "Nell’approfondimento del 15 maggio 2026 YouTube descrive come il doppiaggio automatico genera tracce tradotte a partire dall’audio originale. Imposta correttamente la lingua del video e verifica in Studio le opzioni di pubblicazione. Se vuoi approvare ogni traccia prima che sia ascoltabile, attiva la revisione manuale. Concorda chi ascolta il doppiaggio e chi dà il via libera per il segmento sponsorizzato."
+      ],
+      [
+        "Ascolta il segmento con il brief davanti",
+        "Controlla nome e pronuncia del prodotto, unità di misura, condizioni dell’offerta e riconoscibilità della sponsorizzazione. Riascolta anche le frasi che esprimono un limite, per esempio quando un accessorio è compatibile soltanto con alcuni modelli. Se l’audio cita un codice, cerca lo stesso codice a schermo e in descrizione. Una traccia può essere scorrevole e contenere comunque un errore decisivo per chi vuole acquistare."
+      ],
+      [
+        "Gestisci gli errori prima di estendere la distribuzione",
+        "YouTube Help indica che le tracce generate automaticamente non sono modificabili direttamente. Se una traccia contiene un errore sostanziale, puoi lasciarla non pubblicata o ritirarla se è già online. Se il canale ha accesso al caricamento di tracce multilingue, puoi preparare una versione rivista e caricarla seguendo le istruzioni di Studio. Controlla anche le scritte incorporate nel video, perché cambiare l’audio lascia visibili i testi originali."
+      ],
+      [
+        "Misura la risposta senza confondere lingua e mercato",
+        "Dopo il lancio, confronta l’uso delle tracce audio in YouTube Analytics se la funzione è disponibile. Per la parte commerciale, controlla anche i dati delle pagine locali e dei link dedicati. Una persona può ascoltare una lingua diversa da quella del Paese in cui acquista, quindi tratta la scelta della traccia e il mercato di vendita come segnali distinti. Nel debrief condividi quali versioni erano pubblicate e da quando."
+      ]
+    ],
+    "takeaway": "Prima di pubblicare una traccia, verifica insieme parlato, testo a schermo e destinazione del link. Se una delle tre parti cambia il significato della proposta, rivedi la versione prima di diffonderla.",
+    "date": "2026-12-13",
+    "image": "/assets/blog/doppiaggio-youtube-video-sponsorizzati.webp",
+    "photo_source": "https://unsplash.com/photos/a-man-speaks-into-a-microphone-on-a-podcast-5vaeJC1A0ZA",
+    "sources": [
+      [
+        "YouTube – Come funziona il doppiaggio automatico, maggio 2026",
+        "https://blog.youtube/creator-and-artist-stories/youtube-auto-dubbing-explained/"
+      ],
+      [
+        "YouTube Help – Usare il doppiaggio automatico",
+        "https://support.google.com/youtube/answer/15569972?hl=it"
+      ],
+      [
+        "YouTube Help – Aggiungere funzionalità multilingue ai video",
+        "https://support.google.com/youtube/answer/13338784?hl=it"
+      ],
+      [
+        "Claroverso – YouTube Creator Partnerships",
+        "/blog/youtube-creator-partnerships-brand-creator-2026/"
+      ]
+    ]
+  },
+  {
     "slug": "instagram-creator-marketplace-shortlist",
     "title": "Instagram Creator Marketplace: dai suggerimenti alla shortlist",
     "category": "Strategia",
