@@ -1,5 +1,56 @@
 [
   {
+    "slug": "tag-prodotti-youtube-shopping",
+    "title": "Tag prodotto su YouTube Shopping: come collegarli alla dimostrazione",
+    "category": "Social commerce",
+    "description": "Come scegliere prodotti, varianti e timestamp per rendere acquistabile un video YouTube senza interrompere la visione.",
+    "intro": "In una recensione il creator mostra due microfoni, ma il tag apre la scheda del modello sbagliato. Chi guarda deve indovinare quale comprare. Per evitare questo errore, brand e creator possono preparare i tag partendo dal montaggio definitivo e verificare ogni collegamento prima dell’uscita.",
+    "sections": [
+      [
+        "Associa ogni tag a un prodotto riconoscibile",
+        "Nel brief indica il modello esatto, la variante mostrata e l’offerta da verificare. Se nel video confronti il kit base con quello che include un ricevitore, controlla quale dei due compare nella scheda. Se il pubblico può comprare solo il kit base, evita che la dimostrazione faccia sembrare incluso un accessorio venduto a parte. Prima di promettere i tag, verifica in YouTube Studio che il canale possa usarli e che i prodotti siano disponibili per il progetto."
+      ],
+      [
+        "Scegli il momento in cui il tag serve",
+        "YouTube Help spiega che, nei video supportati, puoi aggiungere un timestamp al prodotto e regolarlo sulla timeline. Segna il punto in cui il pubblico sa già quale articolo sta guardando e vede perché potrebbe interessargli. Per un microfono, potrebbe essere il momento in cui parte la prova audio. Se compaiono più prodotti, riproduci il passaggio da uno all’altro e controlla che a schermo rimanga la scheda coerente con la dimostrazione."
+      ],
+      [
+        "Rivedi l’auto-tagging come una proposta",
+        "Per i creator del programma di affiliazione che hanno accesso alla funzione, YouTube può identificare prodotti e suggerire automaticamente i momenti in cui compaiono. Controlla in Studio che l’articolo rilevato sia quello effettivamente mostrato. Un supporto sullo sfondo può essere riconoscibile senza essere rilevante per la recensione. Mantieni i tag che aiutano a seguire la prova e correggi o rimuovi quelli fuori contesto."
+      ],
+      [
+        "Controlla il percorso di chi guarda",
+        "Nel settembre 2026 YouTube ha presentato offerte localizzate nei tag in base a dove guarda lo spettatore. Prima della pubblicazione, verifica quali opzioni mostra il tuo account e controlla il percorso per il mercato della campagna. Se citi a voce un prezzo o un codice promozionale, verifica che le relative condizioni siano chiare anche quando il tag mostra un’altra offerta. Concorda chi ricontrolla i collegamenti se cambia la disponibilità."
+      ],
+      [
+        "Usa il debrief per migliorare la prossima prova",
+        "Annota prodotto, timestamp e condizioni dell’offerta al momento dell’uscita. Poi confronta i dati di Shopping disponibili con ciò che accade nel video. Se il pubblico chiede nei commenti quale versione comprare, ricontrolla il passaggio e la scheda associata. Per il prossimo contenuto puoi mostrare prima la differenza tra le varianti e posizionare il tag quando il pubblico ha già gli elementi per scegliere."
+      ]
+    ],
+    "takeaway": "Prima di pubblicare, riproduci il video come uno spettatore e apri il tag nel punto in cui compare. Controlla che prodotto, variante e offerta corrispondano a ciò che hai appena mostrato.",
+    "date": "2026-12-15",
+    "image": "/assets/blog/tag-prodotti-youtube-shopping.webp",
+    "photo_source": "https://unsplash.com/photos/person-recording-video-with-smartphone-39CyMx7ZOZ0",
+    "sources": [
+      [
+        "YouTube Help – Taggare prodotti nei contenuti",
+        "https://support.google.com/youtube/answer/10191533?hl=it"
+      ],
+      [
+        "YouTube Help – Tag automatici per YouTube Shopping",
+        "https://support.google.com/youtube/answer/18561482?hl=en"
+      ],
+      [
+        "YouTube – Novità di Made on YouTube, settembre 2026",
+        "https://blog.youtube/news-and-events/innovation-youtube-era-made-on-viewers-creators/"
+      ],
+      [
+        "Claroverso – YouTube Creator Partnerships",
+        "/blog/youtube-creator-partnerships-brand-creator-2026/"
+      ]
+    ]
+  },
+  {
     "slug": "moderatore-live-tiktok-shop",
     "title": "Moderatore LIVE su TikTok Shop: cosa fare prima, durante e dopo la diretta",
     "category": "Social commerce",
