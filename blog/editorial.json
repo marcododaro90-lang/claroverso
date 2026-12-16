@@ -1,5 +1,52 @@
 [
   {
+    "slug": "instagram-collab-brand-creator",
+    "title": "Post Collab su Instagram: chi pubblica e come si misura la collaborazione",
+    "category": "Strategia",
+    "description": "Come preparare un post o Reel in co-autoria tra brand e creator, dal profilo di partenza alla lettura dei risultati.",
+    "intro": "Un brand e un creator preparano insieme un Reel. Alla vigilia del lancio, entrambi pensano che sarà l’altro a pubblicarlo. Con Instagram Collabs il contenuto può comparire sui profili dei co-autori dopo l’accettazione dell’invito. Decidere chi lo pubblica per primo aiuta a coordinare l’uscita e a gestire eventuali correzioni.",
+    "sections": [
+      [
+        "Scegli il profilo che pubblica il contenuto",
+        "Parti da ciò che il pubblico si aspetta. Se il Reel riprende una rubrica del creator, può avere senso pubblicarlo dal suo profilo. Se presenta un’iniziativa che il brand seguirà nel tempo, valuta la pubblicazione dal profilo del brand. Nel brief indica chi carica il file finale, chi approva la descrizione e chi risponde alle domande sul prodotto dopo l’uscita."
+      ],
+      [
+        "Concorda invito e accettazione",
+        "Meta descrive Collabs come una funzione di co-autoria per post del feed, caroselli e Reel. Prima del lancio, identifica l’account da invitare e concorda quando il collaboratore controllerà la richiesta. Dopo l’accettazione, verifica che il contenuto compaia sui due profili e che descrizione e riferimenti alla campagna siano corretti. Se l’invito rimane in sospeso, controlla il profilo selezionato prima di pubblicare una seconda copia."
+      ],
+      [
+        "Tratta la pubblicità come una decisione separata",
+        "La co-autoria è una scelta di pubblicazione. Nel brief prevedi anche come rendere riconoscibile la sponsorizzazione, se pertinente. Se il brand vuole promuovere il Reel a pagamento, concorda permessi, durata e compenso prima di acquistare spazio pubblicitario. Nell’aggiornamento del 30 gennaio 2026 Meta descrive strumenti per trovare e valutare creator per gli annunci in partnership. Per il singolo contenuto, verifica le opzioni effettivamente disponibili in Ads Manager."
+      ],
+      [
+        "Prepara un report per lo stesso contenuto",
+        "Concorda chi raccoglie gli Insights e a quale distanza dall’uscita. Nel report identifica il Reel con il suo URL. Se brand e creator vedono lo stesso totale di visualizzazioni o interazioni, riportalo una volta. Per valutare il traffico verso il sito, usa un collegamento dedicato nel punto previsto dal brief e indica da dove arriva il dato. Se parte anche una promozione, aggiungi le metriche pubblicitarie con la relativa finestra di rendicontazione."
+      ],
+      [
+        "Decidi chi interviene dopo il lancio",
+        "Prima di pubblicare, stabilisci chi può intervenire se un dato di prodotto cambia o se la descrizione contiene un errore. Per esempio, se l’offerta termina prima del previsto, il seller avvisa chi gestisce il post e il team verifica anche eventuali annunci ancora in corso. Nel debrief annota correzioni e orari, così puoi leggere i risultati sapendo quale versione ha visto il pubblico."
+      ]
+    ],
+    "takeaway": "Nel calendario di lancio bastano tre responsabilità esplicite: chi pubblica, chi accetta l’invito e chi raccoglie i risultati. Concordale prima di consegnare il file finale.",
+    "date": "2026-12-16",
+    "image": "/assets/blog/instagram-collab-brand-creator.webp",
+    "photo_source": "https://unsplash.com/photos/two-people-working-on-laptops-with-notebook-and-coffee-jsSPIE1a8YM",
+    "sources": [
+      [
+        "Meta – Co-autoria con Instagram Collabs",
+        "https://about.fb.com/news/2023/08/music-and-collabs-on-instagram/"
+      ],
+      [
+        "Meta – Aggiornamenti agli annunci in partnership e al Marketplace, gennaio 2026",
+        "https://about.fb.com/ltam/news/2025/12/nuevas-herramientas-impulsadas-por-ia-para-escalar-las-colaboraciones-entre-creadores-y-marcas/"
+      ],
+      [
+        "Claroverso – Trasparenza nelle collaborazioni con influencer",
+        "/blog/pubblicita-influencer-trasparenza-iap-agcom/"
+      ]
+    ]
+  },
+  {
     "slug": "tag-prodotti-youtube-shopping",
     "title": "Tag prodotto su YouTube Shopping: come collegarli alla dimostrazione",
     "category": "Social commerce",
