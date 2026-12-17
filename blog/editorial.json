@@ -1,5 +1,52 @@
 [
   {
+    "slug": "tiktok-creator-search-insights",
+    "title": "TikTok Creator Search Insights: dalle ricerche al brief per i creator",
+    "category": "Strategia",
+    "description": "Come trasformare un argomento cercato su TikTok in una dimostrazione utile, scegliere il creator e valutare la risposta del pubblico.",
+    "intro": "Un brand di accessori per la casa vuole commissionare un video su una lampada da scrivania. Invece di chiedere al creator di elencarne le funzioni, può partire da una domanda che le persone cercano davvero. Creator Search Insights aiuta a trovare questi argomenti. Il lavoro del brand e del creator è capire quale domanda merita una prova concreta.",
+    "sections": [
+      [
+        "Usa la ricerca per scegliere la domanda",
+        "TikTok descrive Creator Search Insights come uno strumento che fa emergere gli argomenti cercati sulla piattaforma. Se il pannello è disponibile, cercalo nell’app e confronta i temi pertinenti. Tra «lampada da scrivania» e «come illuminare una scrivania piccola», la seconda ricerca suggerisce una situazione da mostrare. I termini qui sono esempi di brief. Per scegliere quelli della tua campagna, verifica quali compaiono effettivamente nei risultati e nei suggerimenti del tuo account."
+      ],
+      [
+        "Guarda quali risposte ci sono già",
+        "Apri i risultati e cerca i dubbi lasciati aperti dai video esistenti. Se mostrano soprattutto l’estetica della lampada, leggi i commenti per capire se ricorrono domande su ingombro, alimentazione o riflessi sullo schermo. TikTok Next 2026 descrive la ricerca e i commenti come parti del percorso di scoperta. Usa questi segnali per selezionare un dubbio che il creator possa chiarire con il prodotto a disposizione."
+      ],
+      [
+        "Scrivi un brief che specifichi la prova",
+        "Indica la domanda, il contesto e ciò che deve vedersi. Per una scrivania piccola, chiedi una ripresa dall’alto che mostri quanto spazio occupa la base e un’inquadratura laterale che faccia vedere come si orienta il braccio. Lascia al creator la scelta di come introdurre la scena. Se il prodotto richiede una superficie compatibile o un accessorio aggiuntivo, inserisci l’informazione nel brief e verifica che sia comprensibile nel montaggio."
+      ],
+      [
+        "Fai coincidere la promessa con l’apertura",
+        "Usa una frase che dica subito quale problema affronta il video. Se prometti di mostrare come evitare i riflessi sullo schermo, fai vedere il riflesso e poi il cambio di posizione della luce. Mantieni coerenti parlato, testo e descrizione. Prima della consegna, fai guardare il montaggio a chi non ha letto il brief e chiedigli quale domanda risolve e cosa ha imparato dalla prova."
+      ],
+      [
+        "Valuta la ricerca insieme ai segnali della campagna",
+        "Salva l’argomento scelto e la data di pubblicazione. Nel debrief consulta i dati di ricerca disponibili per quel contenuto e affiancali alle domande nei commenti. Se l’obiettivo è portare visite, considera anche il traffico misurato dal collegamento dedicato. Una domanda ricorrente sulla compatibilità può suggerire un secondo video anche quando il primo ha già risposto bene al dubbio iniziale."
+      ]
+    ],
+    "takeaway": "Prima di commissionare il video, scrivi la domanda che vuoi risolvere e la scena che mostrerà la risposta. Usa i segnali di ricerca per scegliere la domanda e la prova del creator per renderla utile.",
+    "date": "2026-12-17",
+    "image": "/assets/blog/tiktok-creator-search-insights.webp",
+    "photo_source": "https://unsplash.com/photos/person-using-smartphone-at-desk-5JAhYOnhsvU",
+    "sources": [
+      [
+        "TikTok Newsroom – Creator Search Insights",
+        "https://newsroom.tiktok.com/creator-search-insights?lang=en"
+      ],
+      [
+        "TikTok Newsroom – TikTok Next 2026",
+        "https://newsroom.tiktok.com/introducing-tiktok-next-2026-our-trend-forecast-for-marketers-for-the-year-ahead?lang=en"
+      ],
+      [
+        "Claroverso – Come scrivere un brief di influencer marketing",
+        "/blog/brief-influencer-marketing/"
+      ]
+    ]
+  },
+  {
     "slug": "instagram-collab-brand-creator",
     "title": "Post Collab su Instagram: chi pubblica e come si misura la collaborazione",
     "category": "Strategia",
