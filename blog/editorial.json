@@ -1,5 +1,52 @@
 [
   {
+    "slug": "tiktok-search-ads-termini-ricerca",
+    "title": "TikTok Search Ads: come usare i termini di ricerca per migliorare i video dei creator",
+    "category": "Paid media",
+    "description": "Come leggere il report delle ricerche, escludere quelle fuori target e trasformare i dubbi pertinenti in nuove creatività.",
+    "intro": "Un annuncio per un microfono wireless riceve clic da chi cerca un modello compatibile con uno smartphone. Il video parla soprattutto di qualità audio e la pagina non chiarisce quali connettori sono inclusi. Il report dei termini di ricerca può aiutare il brand a capire che cosa manca nella dimostrazione prima di chiedere al creator di girare un’altra apertura.",
+    "sections": [
+      [
+        "Parti dalla ricerca effettiva",
+        "La parola chiave che imposti in campagna esprime il pubblico che vuoi intercettare. Il termine di ricerca è ciò che la persona ha digitato. In TikTok Ads Manager consulta la sezione Search Terms per confrontare quello che avevi previsto con le ricerche effettivamente riportate. Nel caso del microfono, separa chi cerca un dispositivo da acquistare da chi cerca assistenza per un modello che possiede già."
+      ],
+      [
+        "Escludi le ricerche che il prodotto non può soddisfare",
+        "Se vendi solo il modello USB-C, una ricerca esplicitamente dedicata a un modello con un altro connettore può essere fuori target. Prima di escluderla, controlla che la parola scelta non ricorra anche in ricerche pertinenti che vuoi mantenere. La guida di TikTok aggiornata a febbraio 2026 distingue corrispondenza generica, a frase ed esatta per le parole chiave negative. Precisa anche che singolari, plurali, errori di battitura e sinonimi non vengono bloccati automaticamente. Rivedi il report dopo la modifica per individuare eventuali varianti rimaste."
+      ],
+      [
+        "Trasforma i dubbi pertinenti in una prova",
+        "Una domanda sulla compatibilità può suggerire una nuova scena. Chiedi al creator di mostrare da vicino il connettore, collegarlo allo smartphone e far ascoltare una breve registrazione. Verifica che la pagina di destinazione riporti la stessa compatibilità e chiarisca se serve un adattatore. Se cambia la variante acquistabile, allinea video, testo e scheda prima di lanciare la nuova creatività."
+      ],
+      [
+        "Rispetta il livello di dettaglio del report",
+        "TikTok indica che il report non mostra termini e parole chiave per singola creatività. Se più video erano nello stesso gruppo di annunci, usa le ricerche per formulare un’ipotesi sul gruppo. Se vuoi capire quale apertura funziona meglio, progetta un confronto dedicato e tieni stabili, per quanto possibile, offerta e destinazione. Con pochi dati, segnala che l’ipotesi resta da verificare."
+      ],
+      [
+        "Condividi con il creator una correzione concreta",
+        "Nel debrief porta un termine, il passaggio del video da rivedere e la nuova scena richiesta. Un’indicazione come «mostra il connettore prima della prova audio» è più semplice da applicare di «migliora l’annuncio». Annota la data della modifica e confronta i risultati su finestre coerenti, tenendo conto dei tempi di rendicontazione delle conversioni."
+      ]
+    ],
+    "takeaway": "Ogni termine di ricerca porta a una decisione diversa. Se è fuori target, valuta un’esclusione. Se rivela un dubbio pertinente, traduci quel dubbio in una scena che il creator possa mostrare.",
+    "date": "2026-12-18",
+    "image": "/assets/blog/tiktok-search-ads-termini-ricerca.webp",
+    "photo_source": "https://unsplash.com/photos/person-typing-on-laptop-with-coffee-iGnq9QMQaqA",
+    "sources": [
+      [
+        "TikTok Ads Manager – Report delle campagne Search Ads",
+        "https://ads.tiktok.com/resources/help/article/reporting-on-search-ads-campaigns?lang=en"
+      ],
+      [
+        "TikTok Ads Manager – Corrispondenza delle parole chiave negative, febbraio 2026",
+        "https://ads.tiktok.com/resources/help/article/search-ads-negative-keywords?lang=en"
+      ],
+      [
+        "Claroverso – Creator Search Insights e brief",
+        "/blog/tiktok-creator-search-insights/"
+      ]
+    ]
+  },
+  {
     "slug": "tiktok-creator-search-insights",
     "title": "TikTok Creator Search Insights: dalle ricerche al brief per i creator",
     "category": "Strategia",
