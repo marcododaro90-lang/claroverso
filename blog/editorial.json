@@ -1,5 +1,48 @@
 [
   {
+    "slug": "test-titoli-miniature-youtube",
+    "title": "Test A/B di titoli e miniature YouTube per i video sponsorizzati",
+    "category": "Strategia",
+    "description": "Come preparare varianti di titoli e miniature in YouTube Studio e leggere il risultato con il brand.",
+    "intro": "Per una recensione sponsorizzata di un microfono, il brand vuole il nome del modello nel titolo. Il creator preferisce mettere in evidenza la prova in un ambiente rumoroso. Se entrambe le proposte rispecchiano il video, un test A/B può aiutare a scegliere come presentarlo al pubblico.",
+    "sections": [
+      [
+        "Decidi che cosa il test deve chiarire",
+        "YouTube Studio permette ai canali idonei di confrontare fino a tre titoli, miniature o combinazioni dei due. Per capire se conta di più il nome del modello o il problema che risolve, mantieni la stessa miniatura e cambia solo il titolo. Se invece vuoi scegliere tra due proposte creative complete, prova due combinazioni. In quel caso il risultato riguarda ciascuna coppia e lascia aperto il contributo dei singoli elementi."
+      ],
+      [
+        "Concorda le varianti con il brand prima del lancio",
+        "Chiarisci quali diciture devono comparire e chi approva titoli e immagini. Nel caso del microfono, puoi usare un fotogramma della prova in strada oppure un primo piano del prodotto. Se una variante promette un confronto, assicurati che il video faccia ascoltare la differenza in condizioni comprensibili. Tieni coerente la riconoscibilità della sponsorizzazione per tutte le varianti e verifica che la prova non suggerisca risultati che il video non dimostra."
+      ],
+      [
+        "Lascia che YouTube Studio completi il confronto",
+        "Per i video supportati, avvia il test da YouTube Studio su computer. La guida di YouTube indica che modificare manualmente il titolo o la miniatura durante il confronto interrompe il test. Se il brand ha una data oltre la quale una promozione scade, evita di inserire nei titoli un’offerta che potrebbe diventare indisponibile a test in corso. Tieni traccia delle varianti effettivamente approvate e pubblicate."
+      ],
+      [
+        "Leggi il tempo di visione insieme all’obiettivo della campagna",
+        "YouTube valuta le varianti sulla base del tempo di visione. Se il test resta inconcludente, conserva la versione che descrive meglio il contenuto e annota che il confronto non ha stabilito un vincitore. Se il brand vuole sapere quante persone sono arrivate alla sezione sponsorizzata o hanno aperto il link, consulta separatamente la retention e i dati di traffico disponibili. Un esito favorevole nel test editoriale non misura da solo le visite o le vendite del brand."
+      ]
+    ],
+    "takeaway": "Prima di girare, concorda due modi credibili di raccontare la stessa prova. Nel debrief spiega che cosa hai confrontato e usa il risultato per progettare il prossimo titolo o la prossima miniatura.",
+    "date": "2026-12-19",
+    "image": "/assets/blog/test-titoli-miniature-youtube.webp",
+    "photo_source": "https://unsplash.com/photos/young-man-operating-a-video-camera-with-a-monitor-bNUYGLYTKo0",
+    "sources": [
+      [
+        "YouTube Help – Test A/B di titoli e miniature",
+        "https://support.google.com/youtube/answer/16391400?hl=it"
+      ],
+      [
+        "YouTube – Novità di Studio e test dei titoli",
+        "https://blog.youtube/news-and-events/youtube-studio-made-on-youtube-2025/"
+      ],
+      [
+        "Claroverso – Come leggere la retention di un segmento sponsorizzato",
+        "/blog/retention-integrazioni-youtube/"
+      ]
+    ]
+  },
+  {
     "slug": "tiktok-search-ads-termini-ricerca",
     "title": "TikTok Search Ads: come usare i termini di ricerca per migliorare i video dei creator",
     "category": "Paid media",
