@@ -1,5 +1,48 @@
 [
   {
+    "slug": "commissioni-shop-ads-tiktok",
+    "title": "Commissioni Shop Ads su TikTok: cosa concordare prima di promuovere un video affiliato",
+    "category": "Social commerce",
+    "description": "Come verificare quale commissione si applica agli ordini generati dagli annunci e concordare durata, compenso e report con il creator.",
+    "intro": "Un creator pubblica un video affiliato e il venditore decide di promuoverlo. Il creator si aspetta di mantenere la percentuale vista nella proposta iniziale, mentre il venditore ha previsto una commissione diversa per gli ordini generati dagli annunci. Prima di attivare la promozione, conviene verificare sullo stesso prodotto quale aliquota si applica e con quale autorizzazione.",
+    "sections": [
+      [
+        "Verifica le aliquote nel Seller Center",
+        "La guida TikTok aggiornata a marzo 2026 descrive una funzione, riservata ai venditori invitati, che permette di impostare una commissione Shop Ads per gli ordini idonei generati con il supporto degli annunci. In assenza di una commissione Shop Ads, la guida indica che si applica quella standard alle vendite idonee. Se hai configurato sia una collaborazione aperta sia una mirata per lo stesso prodotto, verifica l’aliquota della collaborazione mirata con il creator, perché quella dedicata agli annunci ha precedenza su quella della collaborazione aperta."
+      ],
+      [
+        "Concorda quale video verrà promosso",
+        "Condividi il link al post e il prodotto associato. TikTok indica che il metodo con cui il venditore usa il contenuto può incidere sulle commissioni per gli annunci. Per esempio, ricaricare il file può produrre un esito diverso dall’uso del post affiliato tramite l’autorizzazione prevista dalla piattaforma. Se il creator consegna anche un file per il brand, chiarite prima quale versione apparirà nell’annuncio e come sarà remunerato il suo utilizzo."
+      ],
+      [
+        "Metti per iscritto durata e compensi",
+        "Il venditore può condividere con il creator una scheda con prodotto, post, aliquota standard, eventuale aliquota per gli annunci e periodo previsto. Aggiungi l’eventuale compenso fisso per produzione o utilizzo del video. Se la promozione deve continuare oltre la collaborazione, verifica prima permessi e condizioni. TikTok avverte che gli annunci basati su post affiliati possono essere sospesi quando l’autorizzazione viene disattivata o la collaborazione termina."
+      ],
+      [
+        "Fai un primo controllo sul report",
+        "Dopo il lancio, confronta i dati del seller e del creator usando lo stesso periodo e lo stesso prodotto. Se una vendita compare nel report della campagna, verifica anche se è idonea alla commissione e a quale aliquota è stata associata. Per valutare la sostenibilità, il venditore può leggere insieme spesa media, commissioni e margine degli ordini. Se emerge una differenza rispetto a quanto concordato, controlla prima il tipo di collaborazione e il metodo con cui è stato selezionato il video."
+      ]
+    ],
+    "takeaway": "Prima di premere Pubblica, allinea con il creator il post che userai, l’aliquota visibile per quel prodotto e la data di fine. Usa le stesse informazioni per il primo controllo del report.",
+    "date": "2026-12-20",
+    "image": "/assets/blog/commissioni-shop-ads-tiktok.webp",
+    "photo_source": "https://unsplash.com/photos/person-in-loading-dock-with-boxes-sYa3Xs5WeRg",
+    "sources": [
+      [
+        "TikTok for Business – Aliquote distinte per TikTok Shop Ads, marzo 2026",
+        "https://ads.tiktok.com/resources/help/article/about-setting-different-affiliate-commission-rates-for-tiktok-shop-ads"
+      ],
+      [
+        "TikTok for Business – Commissione per la creatività degli affiliati, marzo 2026",
+        "https://ads.tiktok.com/resources/help/article/faqs-affiliate-creatives-authorization?lang=it"
+      ],
+      [
+        "Claroverso – Come riconciliare le commissioni di affiliazione",
+        "/blog/commissioni-affiliate-tiktok-shop/"
+      ]
+    ]
+  },
+  {
     "slug": "test-titoli-miniature-youtube",
     "title": "Test A/B di titoli e miniature YouTube per i video sponsorizzati",
     "category": "Strategia",
