@@ -1,5 +1,48 @@
 [
   {
+    "slug": "serie-tiktok-brand-creator",
+    "title": "Serie TikTok con i creator: come progettare un pilota per il brand",
+    "category": "Strategia",
+    "description": "Come definire un format a episodi con un creator, girare il pilota e decidere se produrre la serie.",
+    "intro": "Un brand commissiona tre video allo stesso creator e li pubblica a distanza di una settimana. Perché il pubblico dovrebbe aspettare il secondo? La risposta sta nel format. Ogni episodio deve dare qualcosa a chi lo incontra per la prima volta e offrire un motivo per cercare il successivo.",
+    "sections": [
+      [
+        "Scegli dove entra il brand",
+        "Nel settembre 2026 TikTok e Amplify hanno presentato The Next Episode in Australia e Nuova Zelanda, distinguendo l’integrazione in una serie del creator dalla produzione di una serie guidata dal brand con il creator. La distinzione aiuta a impostare il brief. Se entri in una rubrica già riconoscibile, conserva la struttura che il pubblico segue. Se parti da zero, definisci con il creator la domanda che terrà insieme gli episodi."
+      ],
+      [
+        "Scrivi la struttura prima dei copioni",
+        "Prendi un prodotto che si presta a più prove. Per un marchio di illuminazione, ogni episodio potrebbe partire da una scrivania diversa e mostrare come risolvere un problema concreto, come un riflesso sullo schermo o la mancanza di spazio. Fissa apertura, tipo di prova e momento in cui entra il prodotto. Cambia il caso d’uso. Se qualcuno vede il terzo episodio per primo, deve capire subito cosa sta guardando."
+      ],
+      [
+        "Approva un pilota che puoi correggere",
+        "Gira il primo episodio e prepara due idee per quelli successivi. Prima di confermare la produzione, rivedi con il brand dove la dimostrazione accelera o si ferma, quanto spazio occupa il messaggio commerciale e quali riprese si possono ripetere a costi sostenibili. Concorda chi può riusare i filmati, dove e per quanto tempo, così le decisioni sul montaggio e sulla distribuzione entrano nello stesso piano."
+      ],
+      [
+        "Decidi che cosa ti farà proseguire",
+        "Prima dell’uscita, scegli i segnali che userai per decidere. Per una serie dimostrativa, osserva se le persone restano fino alla prova, quali dettagli chiedono nei commenti e se emergono casi d’uso per una puntata successiva. Se promuovi il pilota, annota quando parte la spesa e tieni distinti i dati pubblicitari disponibili. Usa il primo episodio per decidere una modifica concreta, come anticipare la prova o cambiare il tipo di problemi affrontati."
+      ]
+    ],
+    "takeaway": "Prima di prenotare tutte le riprese, fai un pilota con una struttura ripetibile e concorda come valutarlo. Il debrief deve dire cosa mantenere e che cosa cambiare nel secondo episodio.",
+    "date": "2026-12-21",
+    "image": "/assets/blog/serie-tiktok-brand-creator.webp",
+    "photo_source": "https://unsplash.com/photos/professional-video-camera-on-a-tripod-in-a-studio-rSZEhnhoK00",
+    "sources": [
+      [
+        "TikTok Newsroom – The Next Episode con Amplify, settembre 2026",
+        "https://newsroom.tiktok.com/tiktok-and-amplify-launch-new-creator-led-content-series-for-brands?lang=en-AU"
+      ],
+      [
+        "Claroverso – Come scrivere un brief di influencer marketing",
+        "/blog/brief-influencer-marketing/"
+      ],
+      [
+        "Claroverso – Diritti di utilizzo dei contenuti dei creator",
+        "/blog/diritti-utilizzo-contenuti-creator/"
+      ]
+    ]
+  },
+  {
     "slug": "commissioni-shop-ads-tiktok",
     "title": "Commissioni Shop Ads su TikTok: cosa concordare prima di promuovere un video affiliato",
     "category": "Social commerce",
