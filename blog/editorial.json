@@ -1,5 +1,48 @@
 [
   {
+    "slug": "edits-instagram-consegna-reel-brand",
+    "title": "Edits per Instagram: come consegnare un Reel al brand senza rifare il montaggio",
+    "category": "UGC",
+    "description": "Come organizzare il progetto in Edits, approvare il montaggio e consegnare le versioni del Reel previste dal brief.",
+    "intro": "Il brand approva il Reel e, il giorno dopo, chiede una versione per il proprio account con un invito all’azione diverso. Se il creator ha consegnato solo il video con testi e musica già impressi, una modifica semplice può costare un nuovo montaggio. Conviene decidere prima quali elementi dovranno restare modificabili.",
+    "sections": [
+      [
+        "Scrivi l’elenco delle versioni prima di girare",
+        "Nel brief indica chi pubblicherà il Reel, quali testi devono apparire e dove cambia l’invito all’azione. Per esempio, nella versione del creator il pubblico può essere invitato ad aprire il link in bio, mentre nella versione del brand l’azione prevista può essere visitare la scheda prodotto. Se serve anche un montaggio per annunci, concorda il formato e le condizioni di utilizzo prima di aggiungerlo alla consegna."
+      ],
+      [
+        "Conserva una base da cui ricavare le varianti",
+        "Meta descrive Edits come un’app per montare video sul telefono, con una timeline che consente interventi sui singoli clip ed esportazioni senza filigrana aggiunta. Mantieni nel progetto una sequenza approvata con le riprese e il parlato. Tieni separati, dove possibile, i testi, la musica e il cartello finale. Se il brand ha bisogno di rimontare fuori dall’app, concorda un export con solo voce e riprese, più un file con i testi, se previsto dal brief."
+      ],
+      [
+        "Fai approvare il passaggio che cambia",
+        "Manda il file da rivedere con un nome che identifichi canale e versione. Chiedi al referente del brand di indicare il punto preciso in cui serve una correzione. Quando arriva l’approvazione, controlla il file esportato per intero da smartphone. Un sottotitolo può essere corretto nel progetto e risultare illeggibile nel video consegnato perché troppo breve o vicino al bordo."
+      ],
+      [
+        "Chiudi la consegna con una nota per chi pubblica",
+        "Per ogni file indica il canale previsto, il testo di accompagnamento e il collegamento da usare. Se il brand vuole trasferire il video su un’altra piattaforma, verifica che l’audio e gli altri materiali siano utilizzabili anche in quella destinazione. Ad esempio, se la musica della prima versione va sostituita, il montatore può ripartire dall’export con il solo parlato senza dover coprire la traccia già integrata."
+      ]
+    ],
+    "takeaway": "Concorda una base approvata e le sole varianti che servono al piano di pubblicazione. Al momento della consegna, chi apre un file deve poter capire subito dove va usato e quale azione chiede al pubblico.",
+    "date": "2026-12-22",
+    "image": "/assets/blog/edits-instagram-consegna-reel-brand.webp",
+    "photo_source": "https://unsplash.com/photos/video-camera-recording-on-tripod-RBguXEzjPTQ",
+    "sources": [
+      [
+        "Meta – Un anno di Edits, aprile 2026",
+        "https://about.fb.com/news/2026/04/one-year-of-edits-built-for-and-with-creators/"
+      ],
+      [
+        "Meta – Funzionalità di montaggio ed esportazione di Edits",
+        "https://about.fb.com/news/2025/04/introducing-edits-streamlined-video-creation-app/"
+      ],
+      [
+        "Claroverso – Diritti di utilizzo dei contenuti dei creator",
+        "/blog/diritti-utilizzo-contenuti-creator/"
+      ]
+    ]
+  },
+  {
     "slug": "serie-tiktok-brand-creator",
     "title": "Serie TikTok con i creator: come progettare un pilota per il brand",
     "category": "Strategia",
