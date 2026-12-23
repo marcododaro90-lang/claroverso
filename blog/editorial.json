@@ -1,5 +1,48 @@
 [
   {
+    "slug": "youtube-abbonamenti-canale-vantaggi",
+    "title": "Abbonamenti YouTube: come scegliere vantaggi che puoi mantenere ogni mese",
+    "category": "Strategia",
+    "description": "Come progettare il primo livello di abbonamento su YouTube, organizzare i contenuti per i membri e leggere i dati dopo il lancio.",
+    "intro": "Un creator tech promette una live alla settimana agli abbonati. Nel primo mese riesce a farla, poi arrivano due sponsorizzazioni e il calendario salta. Prima di aprire gli abbonamenti, vale la pena chiedersi quale vantaggio riusciresti a offrire anche nel mese in cui hai meno tempo.",
+    "sections": [
+      [
+        "Scegli un vantaggio che nasce dal lavoro che fai già",
+        "Se provi prodotti sul tuo canale, puoi dedicare una diretta mensile alle domande che restano fuori dalle recensioni. Usa i test che hai già fatto e raccogli le domande in anticipo con un post per i membri. YouTube consente di offrire contenuti riservati come video, post e live. Per il lancio, un solo livello rende più semplice capire se la proposta interessa e quanto costa mantenerla."
+      ],
+      [
+        "Stabilisci cosa resta sul canale pubblico",
+        "La recensione completa può restare pubblica, mentre nella diretta riservata puoi confrontare i prodotti già provati alla luce delle domande degli abbonati. Se nella recensione compare uno sponsor, chiarisci nel brief dove verrà pubblicata l’integrazione. Un’apparizione nella live o in un video riservato è un’uscita separata da concordare con il brand."
+      ],
+      [
+        "Fai due conti prima di aggiungere un livello",
+        "Tieni traccia delle ore per preparare, moderare e pubblicare i contenuti riservati. Confronta il costo di quel lavoro con le entrate che trovi in YouTube Studio. Se pensi di aprire un secondo livello, ricorda che i membri del livello superiore ricevono anche i vantaggi di quelli inferiori. Calcola quindi il lavoro aggiuntivo partendo dagli impegni già presi."
+      ],
+      [
+        "Leggi insieme nuove adesioni e disdette",
+        "In YouTube Studio, il totale dei membri include anche chi ha disdetto e può ancora usare i vantaggi fino alla fine del ciclo di fatturazione. Gli abbonati attivi escludono chi ha già annullato. Affianca questi dati alle nuove adesioni, alle disdette e ai motivi raccolti da YouTube, quando disponibili. Se poche persone partecipano alla live, prova a cambiare l’orario o a raccogliere le domande prima di aggiungere un altro appuntamento."
+      ]
+    ],
+    "takeaway": "Parti da una promessa che puoi mantenere anche nei mesi più pieni. Dopo i primi cicli di fatturazione, valuta insieme le ore di lavoro, le adesioni e le disdette prima di ampliare l’offerta.",
+    "date": "2026-12-23",
+    "image": "/assets/blog/youtube-abbonamenti-canale-vantaggi.webp",
+    "photo_source": "https://unsplash.com/photos/person-at-desk-with-laptop-workspace-Ap5k03eD5kU",
+    "sources": [
+      [
+        "YouTube Help – Livelli e vantaggi degli abbonamenti al canale",
+        "https://support.google.com/youtube/answer/7544492?hl=it"
+      ],
+      [
+        "YouTube Help – Dati e gestione degli abbonamenti al canale",
+        "https://support.google.com/youtube/answer/7491256?hl=it"
+      ],
+      [
+        "Claroverso – Come scrivere un brief di influencer marketing",
+        "/blog/brief-influencer-marketing/"
+      ]
+    ]
+  },
+  {
     "slug": "edits-instagram-consegna-reel-brand",
     "title": "Edits per Instagram: come consegnare un Reel al brand senza rifare il montaggio",
     "category": "UGC",
