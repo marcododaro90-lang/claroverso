@@ -1,5 +1,48 @@
 [
   {
+    "slug": "shorts-youtube-video-correlato",
+    "title": "Video correlato negli YouTube Shorts: come portare il pubblico alla prova completa",
+    "category": "Strategia",
+    "description": "Come progettare uno Short che rimanda a un video del creator e valutare il traffico verso la prova completa.",
+    "intro": "Un creator beauty sta girando una prova di un prodotto per un brand. Nel video lungo mostra il risultato appena applicato e dopo diverse ore. Lo Short può partire da uno di quei momenti, dare una risposta utile e invitare chi vuole capire come è stata fatta la prova a guardare il video completo.",
+    "sections": [
+      [
+        "Scegli la domanda prima di tagliare il video",
+        "Parti da ciò che una persona può capire in pochi secondi. Se lo Short mostra il risultato alla luce naturale, il video lungo può spiegare come è stato applicato il prodotto e mostrare cosa succede nel corso della giornata. Fai vedere il risultato anche nello Short. Usa il passaggio al video completo per offrire un confronto più dettagliato."
+      ],
+      [
+        "Imposta il video correlato in YouTube Studio",
+        "Dopo il caricamento, apri lo Short da Contenuti in YouTube Studio e seleziona il video correlato. La funzione richiede l’accesso alle funzionalità avanzate. Puoi scegliere un video, uno Short o una live del tuo canale, pubblici o non in elenco. Su mobile, verifica che il link compaia sotto il nome del canale e apra la destinazione prevista."
+      ],
+      [
+        "Concorda le due pubblicazioni nello stesso brief",
+        "Se il brand vuole uno Short sul canale del creator collegato a una prova completa, pianifica entrambi i contenuti sullo stesso canale per usare la funzione. Fissa chi approva ciascun video e quando sarà disponibile la destinazione. Nella battuta finale dello Short, anticipa cosa si vedrà dopo il clic. Per esempio, invita a guardare il confronto tra il risultato appena applicato e quello a fine giornata."
+      ],
+      [
+        "Valuta il percorso guardando anche il video di arrivo",
+        "Annota quando sono usciti lo Short e il video lungo e quali altre attività di promozione erano in corso. In YouTube Studio controlla le sorgenti di traffico del video di arrivo e osserva se la prova promessa è facile da trovare. La sorgente Shorts descrive il traffico dall’esperienza verticale di YouTube e, da sola, non identifica lo Short che lo ha generato. Per leggere il risultato, tieni conto di eventuali altri Shorts collegati e delle diverse date di uscita."
+      ]
+    ],
+    "takeaway": "Prima di pubblicare, controlla che lo Short risponda a una domanda e che il video collegato mantenga la promessa dell’invito. Registra le date e le altre promozioni per interpretare il traffico in arrivo.",
+    "date": "2026-12-24",
+    "image": "/assets/blog/shorts-youtube-video-correlato.webp",
+    "photo_source": "https://unsplash.com/photos/woman-filming-with-smartphone-on-tripod-E8HtjR36J7M",
+    "sources": [
+      [
+        "YouTube Help – Aggiungere un video correlato a uno Short",
+        "https://support.google.com/youtube/answer/14075157?hl=it"
+      ],
+      [
+        "YouTube Help – Sorgenti di traffico e rendimento dei contenuti",
+        "https://support.google.com/youtubecreatorstudio/answer/12220281?hl=it"
+      ],
+      [
+        "Claroverso – Come scrivere un brief di influencer marketing",
+        "/blog/brief-influencer-marketing/"
+      ]
+    ]
+  },
+  {
     "slug": "youtube-abbonamenti-canale-vantaggi",
     "title": "Abbonamenti YouTube: come scegliere vantaggi che puoi mantenere ogni mese",
     "category": "Strategia",
