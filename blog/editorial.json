@@ -1,5 +1,48 @@
 [
   {
+    "slug": "tiktok-shop-stock-campagne-creator",
+    "title": "TikTok Shop: come gestire lo stock quando pubblichi con più creator",
+    "category": "TikTok Shop",
+    "description": "Come coordinare varianti, stock e uscite dei creator per ridurre il rischio che i video promuovano articoli esauriti.",
+    "intro": "Tre creator hanno ricevuto lo stesso zaino in verde e devono pubblicare nel fine settimana. Il venerdì il brand vede ancora parecchie unità in magazzino, ma la variante verde è quasi esaurita. Per evitare un video che mostra un articolo difficile da acquistare, il calendario delle uscite deve tenere conto delle scorte per variante.",
+    "sections": [
+      [
+        "Controlla la disponibilità della variante mostrata",
+        "Prima delle riprese, annota nel brief il prodotto, la variante mostrata e la scheda da collegare. Ricontrolla i pezzi effettivamente vendibili prima di dare l’ok alla pubblicazione. La guida di TikTok Shop Academy per i venditori statunitensi distingue le unità disponibili da quelle già riservate o impegnate per ordini. Se vendi anche sul tuo e-commerce, verifica che i due canali tengano conto delle vendite già concluse e del ritardo di sincronizzazione."
+      ],
+      [
+        "Fissa chi dà il via a ogni uscita",
+        "Il brand può assegnare al referente del negozio il controllo delle scorte nella giornata di pubblicazione. Il creator verifica che il prodotto associato al video corrisponda a quello mostrato. Se il riassortimento è incerto, scagliona le uscite e conferma la seconda solo dopo aver verificato gli ordini arrivati con la prima. Nel brief stabilisci come spostare l’uscita e come gestire un eventuale rimontaggio."
+      ],
+      [
+        "Concorda una soglia per cambiare il piano",
+        "Imposta la soglia partendo dagli ordini recenti della variante e dal tempo necessario per rifornirla. La guida statunitense di TikTok Shop Academy documenta avvisi basati sulle unità o sui giorni di scorta. Verifica quali avvisi sono disponibili nel tuo Seller Center. Se lo zaino verde scende sotto la soglia, il team può rinviare la pubblicazione. Se sceglie la variante nera, aggiorna il video e il riferimento alla variante prima di pubblicare."
+      ],
+      [
+        "Inserisci la disponibilità nel report",
+        "Registra quando il prodotto è diventato indisponibile e quando è tornato acquistabile, insieme alle date di pubblicazione e di eventuale promozione. Se gli ordini calano mentre le visualizzazioni proseguono, i dati di disponibilità aiutano a capire in quali momenti il pubblico poteva davvero acquistare. Se più creator hanno pubblicato nello stesso periodo, il registro aiuta anche a capire quali uscite hanno avuto una finestra di vendita più breve."
+      ]
+    ],
+    "takeaway": "Aggiungi al calendario una verifica di stock per variante e una persona incaricata di confermare ogni uscita. Nel report, tieni traccia delle ore o dei giorni in cui il prodotto è rimasto acquistabile.",
+    "date": "2026-12-25",
+    "image": "/assets/blog/tiktok-shop-stock-campagne-creator.webp",
+    "photo_source": "https://unsplash.com/photos/cardboard-boxes-and-packaging-supplies-in-a-warehouse-RVP3wAw9gJY",
+    "sources": [
+      [
+        "TikTok Shop Academy USA – Gestione delle scorte e avvisi per SKU",
+        "https://seller-us.tiktok.com/university/essay?knowledge_id=4186564050126593"
+      ],
+      [
+        "TikTok Shop Academy USA – Preparazione dell’inventario e delle spedizioni",
+        "https://seller-us.tiktok.com/university/essay?knowledge_id=4027460732700429"
+      ],
+      [
+        "Claroverso – Come scrivere un brief di influencer marketing",
+        "/blog/brief-influencer-marketing/"
+      ]
+    ]
+  },
+  {
     "slug": "shorts-youtube-video-correlato",
     "title": "Video correlato negli YouTube Shorts: come portare il pubblico alla prova completa",
     "category": "Strategia",
