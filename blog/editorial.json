@@ -1,5 +1,52 @@
 [
   {
+    "slug": "tiktok-display-card-annunci-creator",
+    "title": "Display Card su TikTok: come collegare il video del creator alla landing page",
+    "category": "Paid media",
+    "description": "Come coordinare video, scheda interattiva e pagina di destinazione in una campagna TikTok con creator.",
+    "intro": "Un creator mostra come preparare il caffè con una nuova macchina. Alla fine invita a consultare i modelli, ma il clic porta alla homepage del brand. Chi vuole confrontarli deve ricominciare a cercare. La Display Card può rendere più chiaro il passaggio dal video alla pagina, a patto che i tre elementi promettano la stessa cosa.",
+    "sections": [
+      [
+        "Decidi dove deve arrivare chi guarda",
+        "Prima delle riprese, apri da smartphone la pagina prevista per la campagna. Se l’invito è confrontare i modelli, verifica che il confronto sia facile da trovare. Nel brief indica la destinazione precisa e che cosa dovrebbe fare la persona una volta arrivata. Il creator può così chiudere il video con un invito coerente con quello che il sito offre."
+      ],
+      [
+        "Riserva alla scheda un’informazione utile",
+        "TikTok descrive la Display Card come un elemento interattivo degli annunci video in-feed. La scheda può mostrare un’immagine personalizzata e offrire un accesso cliccabile alla destinazione. Nel caso della macchina da caffè, una foto dei due modelli con l’invito «Confronta i modelli» riprende la dimostrazione e chiarisce cosa succede dopo il clic. Chiedi al creator di consegnare anche una foto adatta al ritaglio della scheda, se serve."
+      ],
+      [
+        "Controlla l’annuncio completo prima del lancio",
+        "Nell’anteprima verifica la leggibilità della scheda e dei sottotitoli nello stesso fotogramma. TikTok indica che il momento in cui appare la scheda è determinato dalla piattaforma. Se il parlato dice «tocca la scheda adesso», il riferimento potrebbe arrivare quando l’elemento è ancora assente. Prova il collegamento e controlla che la pagina mobile mostri il prodotto o l’offerta annunciati."
+      ],
+      [
+        "Valuta che cosa succede dopo il clic",
+        "Per capire se la scheda aiuta, valuta un confronto tra due annunci con lo stesso video e la stessa destinazione, variando la presenza della scheda quando la configurazione lo consente. TikTok Ads Manager documenta i test A/B con gruppi di pubblico distinti. Concorda prima quale risultato ti interessa, per esempio le visite alla pagina di confronto o i contatti completati. Se crescono i clic ma le azioni utili restano ferme, rivedi dove atterrano le persone e cosa vedono appena arrivano."
+      ]
+    ],
+    "takeaway": "Prima di approvare l’annuncio, guarda il video, leggi la scheda e apri la landing da telefono. La promessa fatta dal creator deve essere riconoscibile anche dopo il clic.",
+    "date": "2026-12-26",
+    "image": "/assets/blog/tiktok-display-card-annunci-creator.webp",
+    "photo_source": "https://unsplash.com/photos/woman-working-on-a-smartphone-at-her-desk-0abpND4DvOE",
+    "sources": [
+      [
+        "TikTok Ads Manager – Come funziona la Display Card",
+        "https://ads.tiktok.com/resources/help/article/interactive-add-on-auction-ads-reach-frequency-display-card"
+      ],
+      [
+        "TikTok Ads Manager – Specifiche della Display Card",
+        "https://ads.tiktok.com/resources/help/article/tiktok-interactive-add-on-display-card-auction-reach-frequency?lang=it"
+      ],
+      [
+        "TikTok Ads Manager – Test A/B, aggiornato a gennaio 2026",
+        "https://ads.tiktok.com/resources/help/article/split-testing"
+      ],
+      [
+        "Claroverso – Come scrivere un brief di influencer marketing",
+        "/blog/brief-influencer-marketing/"
+      ]
+    ]
+  },
+  {
     "slug": "tiktok-shop-stock-campagne-creator",
     "title": "TikTok Shop: come gestire lo stock quando pubblichi con più creator",
     "category": "TikTok Shop",
