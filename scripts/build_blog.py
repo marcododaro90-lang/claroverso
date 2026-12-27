@@ -12,9 +12,9 @@ SITE = "https://www.claroverso.com"
 posts = json.loads((ROOT / "blog/editorial.json").read_text())
 posts.sort(key=lambda post: post["date"], reverse=True)
 homepage = HOME.read_text()
-homepage = re.sub(r'href="/assets/blog\.css(?:\?[^"]*)?"', 'href="/assets/blog.css?v=3"', homepage)
-if '<link rel="stylesheet" href="/assets/blog.css?v=3">' not in homepage:
-    homepage = homepage.replace("</head>", '<link rel="stylesheet" href="/assets/blog.css?v=3">\n</head>')
+homepage = re.sub(r'href="/assets/blog\.css(?:\?[^"]*)?"', 'href="/assets/blog.css?v=4"', homepage)
+if '<link rel="stylesheet" href="/assets/blog.css?v=4">' not in homepage:
+    homepage = homepage.replace("</head>", '<link rel="stylesheet" href="/assets/blog.css?v=4">\n</head>')
 if '<a class="cv-link" href="/blog/">Blog</a>' not in homepage:
     homepage = homepage.replace('<a class="cv-link" href="/creator/">Sei un creator?</a>', '<a class="cv-link" href="/creator/">Sei un creator?</a>\n<a class="cv-link" href="/blog/">Blog</a>')
 if '<a href="/blog/" style="padding: 8px 0; font-size: 15px">Blog</a>' not in homepage:
@@ -75,12 +75,37 @@ def page(title, desc, path, content, image=None, article=None):
 
 archive = '<main class="cv-blog-section"><div class="cv-blog-breadcrumb"><a href="/">Home</a> / Blog</div><div class="cv-blog-heading"><div><h1 class="cv-disp">Blog.</h1><p>Strategie, guide operative e approfondimenti sul mondo dell’influencer marketing e del creator marketing.</p></div></div><div class="cv-blog-grid">'+"\n".join(card(p, i==0) for i,p in enumerate(posts))+'</div></main>'
 (ROOT / "blog/index.html").write_text(page("Blog di influencer marketing","Guide e approfondimenti su influencer marketing, UGC, creator economy e social commerce.","/blog/",archive,posts[0]["image"] if posts else None))
+# Audience controls the order of the two conversion paths. New posts declare
+# "audience": "creator", "brand", or "both"; legacy posts use this fallback.
+CREATOR_FIRST = ["youtube-abbonamenti-canale-vantaggi","edits-instagram-consegna-reel-brand","commissioni-affiliate-tiktok-shop","trial-reels-instagram-creator","diritti-utilizzo-contenuti-creator","test-titoli-miniature-youtube","tag-prodotti-youtube-shopping","musica-tiktok-video-sponsorizzati","pubblicita-influencer-trasparenza-iap-agcom"]
+BRAND_FIRST = ["tiktok-moduli-istantanei-lead-creator","tiktok-display-card-annunci-creator","tiktok-shop-stock-campagne-creator","serie-tiktok-brand-creator","instagram-creator-marketplace-shortlist","product-gmv-max-leggere-report","conversion-lift-campagne-creator","campioni-tiktok-shop-creator","ugc-creative-testing-tiktok-ads","come-scegliere-influencer-brand","micro-influencer-nano-macro","kpi-influencer-marketing","budget-campagna-influencer-marketing","misurare-qualita-audience-influencer","tiktok-search-ads-termini-ricerca","tiktok-shop-affiliate-marketing"]
+
+def article_cta(post):
+    audience = post.get("audience")
+    if audience not in ("creator", "brand", "both"):
+        audience = "creator" if post["slug"] in CREATOR_FIRST else "brand" if post["slug"] in BRAND_FIRST else "both"
+    brand = '<a class="cv-btn" href="/brand/#contatti">Parliamo della tua campagna</a>'
+    creator = '<a class="cv-btn" href="/creator/">Scopri Creator Business Partner</a>'
+    if audience == "creator":
+        title = "Vuoi far crescere il tuo business da creator?"
+        copy = "Sviluppiamo nuove opportunità di monetizzazione e miglioriamo quelle che hai già attivato."
+        actions = creator + brand
+    elif audience == "brand":
+        title = "Vuoi sviluppare la tua strategia di creator marketing?"
+        copy = "Collaboriamo con i brand per creare campagne efficaci. Se invece sei un creator, scopri come possiamo supportare la crescita del tuo progetto."
+        actions = brand + creator
+    else:
+        title = "Dai più valore al tuo progetto."
+        copy = "Che tu sia un brand o un creator, scopri come Claroverso può aiutarti a raggiungere i tuoi obiettivi."
+        actions = creator + brand
+    return '<aside class="cv-article-cta cv-acquisition" aria-label="Lavora con Claroverso"><div class="cv-acquisition-copy"><h2>' + e(title) + '</h2><p>' + e(copy) + '</p></div><div class="cv-acquisition-actions">' + actions + '</div></aside>'
+
 for post in posts:
     sections = "".join(f"<h2>{e(title)}</h2><p>{e(body)}</p>" for title,body in post["sections"])
     sources = ""
     if post.get("sources"):
         sources = "<h2>Fonti e risorse</h2><ul>"+"".join(f'<li><a href="{e(link)}">{e(label)}</a></li>' for label,link in post["sources"])+"</ul>"
-    content = f"""<main class="cv-article"><div class="cv-blog-breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a></div><span class="cv-blog-category">{e(post['category'])}</span> · <time datetime="{e(post['date'])}" style="color:#b4b4ac;font-size:13px">{date_it(post['date'])}</time><h1 class="cv-disp">{e(post['title'])}</h1><p class="cv-article-lead">{e(post['description'])}</p><figure class="cv-article-hero"><img src="{e(post['image'])}" alt="" width="640" height="400"><figcaption>Foto da <a href="{e(post['photo_source'])}">Unsplash</a></figcaption></figure><article class="cv-article-body"><p>{e(post['intro'])}</p>{sections}<p class="cv-article-insight">{e(post['takeaway'])}</p>{sources}</article><div class="cv-article-cta"><p>Vuoi sviluppare una strategia con i creator?</p><a class="cv-btn" href="mailto:info@claroverso.com" style="background:#e6ff3f;color:#0e0e0c">Parliamone →</a></div><p style="margin-top:30px"><a href="/blog/" style="color:#e6ff3f">← Tutti gli articoli</a></p></main>"""
+    content = f"""<main class="cv-article"><div class="cv-blog-breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a></div><span class="cv-blog-category">{e(post['category'])}</span> · <time datetime="{e(post['date'])}" style="color:#b4b4ac;font-size:13px">{date_it(post['date'])}</time><h1 class="cv-disp">{e(post['title'])}</h1><p class="cv-article-lead">{e(post['description'])}</p><figure class="cv-article-hero"><img src="{e(post['image'])}" alt="" width="640" height="400"><figcaption>Foto da <a href="{e(post['photo_source'])}">Unsplash</a></figcaption></figure><article class="cv-article-body"><p>{e(post['intro'])}</p>{sections}<p class="cv-article-insight">{e(post['takeaway'])}</p>{sources}</article>{article_cta(post)}<p style="margin-top:30px"><a href="/blog/" style="color:#e6ff3f">← Tutti gli articoli</a></p></main>"""
     folder = ROOT / "blog" / post["slug"]
     folder.mkdir(exist_ok=True)
     (folder / "index.html").write_text(page(post["title"],post["description"],url(post),content,post["image"],post))

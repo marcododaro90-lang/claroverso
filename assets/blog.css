@@ -50,3 +50,14 @@
 }
 
 @media(max-width:760px){#blog .cv-blog-carousel-controls .cv-blog-pause{width:auto;min-width:44px;padding:0 14px;font-size:13px}}
+
+/* Article acquisition: the primary CTA matches the readership. */
+.cv-acquisition{display:block}
+.cv-acquisition-copy h2{font-family:"Unbounded","Arial Black",sans-serif;font-size:clamp(19px,2.4vw,25px);font-weight:500;line-height:1.35;margin:0 0 12px;color:#f4f2ee;letter-spacing:-.03em}
+.cv-acquisition-copy p{color:#d6d6ce;line-height:1.6}
+.cv-acquisition-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.cv-acquisition-actions .cv-btn{justify-content:center;text-align:center;padding:12px 22px;min-height:48px;box-sizing:border-box;line-height:1.4;white-space:normal}
+.cv-acquisition-actions .cv-btn:first-child{background:#e6ff3f;color:#0e0e0c}
+.cv-acquisition-actions .cv-btn:nth-child(2){border:1px solid #e6ff3f;color:#e6ff3f;background:transparent}
+.cv-acquisition-actions .cv-btn:nth-child(2):hover{background:#e6ff3f;color:#0e0e0c}
+@media(max-width:600px){.cv-acquisition-actions{flex-direction:column;align-items:stretch}.cv-acquisition-actions .cv-btn{width:100%}}
