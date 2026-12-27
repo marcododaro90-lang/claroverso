@@ -73,7 +73,7 @@ def page(title, desc, path, content, image=None, article=None):
     metadata += '<script type="application/ld+json">' + json.dumps({"@context":"https://schema.org","@graph":schemas}, ensure_ascii=False).replace("</", "<\\/") + '</script>'
     return '<!doctype html>\n<html lang="it"><head>'+head+metadata+'</head><body><div style="width:100%;overflow:hidden;background:#0e0e0c;color:#f4f2ee;--acc:#e6ff3f">'+global_links(header)+content+global_links(footer)+'</div>'+banner+'</body></html>\n'
 
-archive = '<main class="cv-blog-section"><div class="cv-blog-breadcrumb"><a href="/">Home</a> / Blog</div><div class="cv-blog-heading"><div><h1 class="cv-disp">Blog.</h1><p>Strategie, guide operative e approfondimenti sul mondo dell’influencer marketing.</p></div></div><div class="cv-blog-grid">'+"\n".join(card(p, i==0) for i,p in enumerate(posts))+'</div></main>'
+archive = '<main class="cv-blog-section"><div class="cv-blog-breadcrumb"><a href="/">Home</a> / Blog</div><div class="cv-blog-heading"><div><h1 class="cv-disp">Blog.</h1><p>Strategie, guide operative e approfondimenti sul mondo dell’influencer marketing e del creator marketing.</p></div></div><div class="cv-blog-grid">'+"\n".join(card(p, i==0) for i,p in enumerate(posts))+'</div></main>'
 (ROOT / "blog/index.html").write_text(page("Blog di influencer marketing","Guide e approfondimenti su influencer marketing, UGC, creator economy e social commerce.","/blog/",archive,posts[0]["image"] if posts else None))
 for post in posts:
     sections = "".join(f"<h2>{e(title)}</h2><p>{e(body)}</p>" for title,body in post["sections"])
