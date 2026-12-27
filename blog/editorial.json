@@ -1,5 +1,48 @@
 [
   {
+    "slug": "tiktok-moduli-istantanei-lead-creator",
+    "title": "Moduli istantanei su TikTok: dal video del creator al contatto qualificato",
+    "category": "Paid media",
+    "description": "Come progettare un annuncio con creator, scegliere le domande del modulo TikTok e misurare la qualità dei contatti raccolti.",
+    "intro": "Un creator racconta cosa succede durante una lezione di prova. Il video porta molte iscrizioni, ma chi richiama scopre che diversi contatti pensavano di aver già prenotato. Per migliorare la campagna, parti dalla promessa del video e segui la richiesta fino al primo contatto.",
+    "sections": [
+      [
+        "Spiega cosa succede dopo l’invio",
+        "Se il modulo serve a chiedere un richiamo, fallo dire al creator. Nel caso della lezione di prova, mostra in cosa consiste e chiarisci che giorno e orario verranno concordati con il team. Riprendi lo stesso messaggio nel modulo e nella schermata di conferma. La persona deve capire se ha inviato una richiesta o se ha già un appuntamento."
+      ],
+      [
+        "Fai solo le domande che cambiano il seguito",
+        "Chiedi al team che contatta i lead quali informazioni gli servono davvero. Per una scuola con più sedi, la città può cambiare chi gestirà la richiesta. L’orario preferito può aiutare a richiamare al momento giusto. Se una risposta serve soltanto a soddisfare una curiosità del brand, valuta di toglierla. Per il creator significa anche poter spiegare il passaggio in una frase."
+      ],
+      [
+        "Decidi se aggiungere una verifica prima dell’invio",
+        "TikTok Ads Manager distingue il modulo orientato al volume, senza una schermata di revisione aggiuntiva, dalla modalità Higher Intent, che aggiunge una schermata di controllo e un CAPTCHA. La guida segnala che questa modalità non è disponibile per il formato Form Card. Se la provi, mantieni per quanto possibile la stessa proposta e le stesse domande. Il controllo aggiuntivo verifica l’interazione, mentre l’interesse per la lezione si chiarisce nel seguito."
+      ],
+      [
+        "Leggi il costo insieme al risultato del richiamo",
+        "Prima di lanciare, concorda cosa conta come contatto qualificato. Per la scuola potrebbe essere una persona raggiunta, interessata a una sede servita e disponibile a fissare la prova. Nel report, confronta il costo per modulo inviato con il costo per contatto qualificato, usando la stessa finestra di verifica. Registra anche quanto tempo è passato prima del richiamo. Se due gruppi sono stati ricontattati a velocità diverse, quel dato può aiutare a spiegare parte dello scarto."
+      ]
+    ],
+    "takeaway": "Prima di spendere, invia una richiesta di prova e seguila dal video al richiamo. Se il team sa cosa promettere, quali domande fare e come registrare l’esito, puoi valutare la campagna oltre il numero di moduli.",
+    "date": "2026-12-27",
+    "image": "/assets/blog/tiktok-moduli-istantanei-lead-creator.webp",
+    "photo_source": "https://unsplash.com/photos/person-typing-on-laptop-at-workspace-O6AimYZgrw0",
+    "sources": [
+      [
+        "TikTok Ads Manager – Come creare un modulo istantaneo",
+        "https://ads.tiktok.com/resources/help/article/build-instant-form?lang=en"
+      ],
+      [
+        "TikTok For Business – Soluzioni di lead generation",
+        "https://ads.tiktok.com/resources/help/article/find-your-next-lead-on-tiktok-with-our-lead-generation-solutions?lang=en"
+      ],
+      [
+        "Claroverso – Come scrivere un brief di influencer marketing",
+        "/blog/brief-influencer-marketing/"
+      ]
+    ]
+  },
+  {
     "slug": "tiktok-display-card-annunci-creator",
     "title": "Display Card su TikTok: come collegare il video del creator alla landing page",
     "category": "Paid media",
