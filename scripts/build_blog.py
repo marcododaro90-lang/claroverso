@@ -1,4 +1,4 @@
-"""Render Claroverso's static editorial pages and the homepage preview."""
+"""Render Claroverso's static editorial pages and the brand page preview."""
 from datetime import date
 from html import escape
 from pathlib import Path
@@ -6,7 +6,8 @@ import json
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
-HOME = ROOT / "index.html"
+# The gateway at /index.html must remain untouched. Editorial preview and shared template live on the brand page.
+HOME = ROOT / "brand" / "index.html"
 SITE = "https://www.claroverso.com"
 posts = json.loads((ROOT / "blog/editorial.json").read_text())
 posts.sort(key=lambda post: post["date"], reverse=True)
@@ -15,9 +16,9 @@ homepage = re.sub(r'href="/assets/blog\.css(?:\?[^"]*)?"', 'href="/assets/blog.c
 if '<link rel="stylesheet" href="/assets/blog.css?v=3">' not in homepage:
     homepage = homepage.replace("</head>", '<link rel="stylesheet" href="/assets/blog.css?v=3">\n</head>')
 if '<a class="cv-link" href="/blog/">Blog</a>' not in homepage:
-    homepage = homepage.replace('<a class="cv-link" href="#contatti">Sei un creator?</a>', '<a class="cv-link" href="#contatti">Sei un creator?</a>\n<a class="cv-link" href="/blog/">Blog</a>')
+    homepage = homepage.replace('<a class="cv-link" href="/creator/">Sei un creator?</a>', '<a class="cv-link" href="/creator/">Sei un creator?</a>\n<a class="cv-link" href="/blog/">Blog</a>')
 if '<a href="/blog/" style="padding: 8px 0; font-size: 15px">Blog</a>' not in homepage:
-    homepage = homepage.replace('<a href="#contatti" style="padding: 8px 0; font-size: 15px">Sei un creator?</a>', '<a href="#contatti" style="padding: 8px 0; font-size: 15px">Sei un creator?</a><a href="/blog/" style="padding: 8px 0; font-size: 15px">Blog</a>')
+    homepage = homepage.replace('<a href="/creator/" style="padding: 8px 0; font-size: 15px">Sei un creator?</a>', '<a href="/creator/" style="padding: 8px 0; font-size: 15px">Sei un creator?</a><a href="/blog/" style="padding: 8px 0; font-size: 15px">Blog</a>')
 
 def e(value):
     return escape(str(value), quote=True)
@@ -49,7 +50,7 @@ footer = re.search(r"<footer\b.*?</footer>", homepage, re.S).group()
 banner = homepage[homepage.index('<aside class="cv-cookie-banner"'):homepage.index('</body>')]
 
 def global_links(markup):
-    return markup.replace('src="./assets/', 'src="/assets/').replace('href="#top"', 'href="/"').replace('href="#cosa-facciamo"', 'href="/#cosa-facciamo"').replace('href="#come-funziona"', 'href="/#come-funziona"').replace('href="#contatti"', 'href="/#contatti"')
+    return markup.replace('src="./assets/', 'src="/assets/').replace('href="#top"', 'href="/"').replace('href="#cosa-facciamo"', 'href="/brand/#cosa-facciamo"').replace('href="#come-funziona"', 'href="/brand/#come-funziona"').replace('href="#contatti"', 'href="/brand/#contatti"')
 
 def page(title, desc, path, content, image=None, article=None):
     metadata = f'<title>{e(title)} | Claroverso</title>\n<meta name="description" content="{e(desc)}">\n<link rel="canonical" href="{SITE}{path}">\n<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{SITE}{path}"><meta property="og:type" content="{"article" if article else "website"}">'
@@ -106,7 +107,7 @@ data.mkdir(exist_ok=True)
     "/data/", (ROOT / "scripts/data.html.inc").read_text(encoding="utf-8"), "/assets/blog/ugc-creative-testing.webp"
 ), encoding="utf-8")
 
-urls = [("/", None), ("/data/", None), ("/servizi/", None), ("/privacy-policy/", None), ("/cookie-policy/", None), ("/blog/", max((p.get("updated", p["date"]) for p in posts), default=None))] + [(url(p), p.get("updated", p["date"])) for p in posts]
+urls = [("/", None), ("/brand/", None), ("/creator/", None), ("/data/", None), ("/servizi/", None), ("/privacy-policy/", None), ("/cookie-policy/", None), ("/blog/", max((p.get("updated", p["date"]) for p in posts), default=None))] + [(url(p), p.get("updated", p["date"])) for p in posts]
 (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"\n".join(f"<url><loc>{SITE}{path}</loc>" + (f"<lastmod>{updated}</lastmod>" if updated else "") + "</url>" for path, updated in urls)+"\n</urlset>\n")
 (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
 print(f"Generated {len(posts)} articles, archive and homepage preview.")
