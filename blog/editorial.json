@@ -1,5 +1,49 @@
 [
   {
+    "slug": "media-kit-creator-cosa-inserire",
+    "title": "Media kit per creator: cosa inserire prima di contattare un brand",
+    "audience": "creator",
+    "category": "Strategia",
+    "description": "Come preparare un media kit con dati verificabili, esempi pertinenti e una proposta di collaborazione chiara, anche se hai una community di nicchia.",
+    "intro": "Hai trovato un brand adatto alla tua community e stai per mandare la prima mail. Prima di allegare il media kit, rileggilo come farebbe chi riceve la proposta. Si capisce in poco tempo chi ti segue, perché il prodotto avrebbe senso nei tuoi contenuti e che cosa potresti realizzare?",
+    "sections": [
+      [
+        "Presenta la nicchia attraverso ciò che fai",
+        "Apri con una frase che dica a chi parli e quale problema affronti. Se realizzi guide sul caffè a casa, puoi spiegare che aiuti chi ha appena comprato una macchina a scegliere la macinatura e correggere gli errori più comuni. Abbina un contenuto che faccia vedere il tuo modo di spiegare. Per un creator piccolo, questa combinazione può essere più informativa, per il brand, di un elenco di interessi generici."
+      ],
+      [
+        "Dai un periodo e un contesto ai numeri",
+        "Usa i dati delle piattaforme e indica il periodo di osservazione. Se riporti la mediana delle visualizzazioni dei video simili a quello proposto, indica quanti video hai considerato e confrontali alla stessa distanza dalla pubblicazione. Tieni distinti i contenuti promossi a pagamento quando puoi identificarli. YouTube mette a disposizione dei creator del Programma partner un kit scaricabile da YouTube Studio con dati sul pubblico, metriche ed esempi. Puoi usarlo come base e selezionare le informazioni rilevanti per il destinatario."
+      ],
+      [
+        "Mostra un esempio e proponi un formato",
+        "Scegli un contenuto comparabile con quello che vuoi vendere e spiega in due righe il tuo contributo. Anche un video editoriale può servire, se indichi che è un esempio di format. Per un brand di macinacaffè, puoi proporre una dimostrazione in cui confronti due regolazioni sullo stesso caffè. Chi riceve il kit può così immaginare come entrerà il prodotto nel racconto e quali riprese dovrà approvare."
+      ],
+      [
+        "Passa dal media kit al preventivo",
+        "Chiudi il kit con un recapito e una proposta concreta per la prima conversazione. Prima di fissare il compenso, chiedi al brand su quali canali vuole pubblicare, per quanto tempo e se prevede un uso pubblicitario o un’esclusiva. Queste risposte cambiano il preventivo. Se vuoi costruire un processo per selezionare i brand, presentare le proposte e seguirne gli esiti, è un ambito di lavoro del servizio Creator Business Partner."
+      ]
+    ],
+    "takeaway": "Prima di inviare il kit, controlla che contenga una descrizione del pubblico, dati con il loro periodo, un esempio pertinente e un’idea di collaborazione. Aggiorna esempi e numeri quando prepari una nuova proposta.",
+    "date": "2026-12-28",
+    "image": "/assets/blog/media-kit-creator-cosa-inserire.webp",
+    "photo_source": "https://unsplash.com/photos/person-writing-in-notebook-with-keyboard-SG3XZWm2ni8",
+    "sources": [
+      [
+        "YouTube Help – Come utilizzare il kit media",
+        "https://support.google.com/youtube/answer/11322980?hl=it"
+      ],
+      [
+        "YouTube Creators – Presentare una proposta ai brand, giugno 2026",
+        "https://www.youtube.com/watch?v=XR14Sk9h8zY"
+      ],
+      [
+        "Claroverso – Diritti di utilizzo dei contenuti dei creator",
+        "/blog/diritti-utilizzo-contenuti-creator/"
+      ]
+    ]
+  },
+  {
     "slug": "tiktok-moduli-istantanei-lead-creator",
     "title": "Moduli istantanei su TikTok: dal video del creator al contatto qualificato",
     "category": "Paid media",
