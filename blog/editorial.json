@@ -1,5 +1,49 @@
 [
   {
+    "slug": "tiktok-pixel-events-api-deduplicazione",
+    "title": "TikTok Pixel ed Events API: come evitare acquisti duplicati nei report",
+    "audience": "brand",
+    "category": "Paid media",
+    "description": "Come verificare che TikTok Pixel ed Events API riconoscano lo stesso acquisto prima di valutare una campagna con creator.",
+    "intro": "Un brand sponsorizza il video di un creator e vede crescere gli acquisti nel report. Il negozio, però, non registra lo stesso aumento. Una differenza tra piattaforme può dipendere dalle regole di attribuzione. Prima di cambiare budget, controlla anche che Pixel ed Events API non stiano contando due copie dello stesso acquisto.",
+    "sections": [
+      [
+        "Segui un ordine di prova dal pagamento alla conferma",
+        "Completa un acquisto nell’ambiente di test del negozio, se disponibile. Annota l’identificativo dell’ordine e il passaggio in cui ogni integrazione invia l’evento Purchase. Il Pixel lo invia dal browser, mentre Events API può inviarlo dal server. Se entrambi segnalano lo stesso acquisto, la piattaforma deve poter associare le due copie alla stessa azione."
+      ],
+      [
+        "Confronta il nome e l’identificativo dell’evento",
+        "TikTok documenta l’uso dello stesso nome evento e dello stesso parametro event_id per riconoscere i duplicati tra Pixel ed Events API. Chiedi a chi gestisce il tracciamento di verificare che l’identificativo resti uguale per le copie dello stesso acquisto e cambi per un nuovo acquisto. Prova anche a ricaricare la conferma e a ripetere l’invio lato server, per controllare che le ripetizioni mantengano lo stesso identificativo."
+      ],
+      [
+        "Controlla i due canali in Gestione eventi",
+        "TikTok mette a disposizione filtri per i test di Pixel ed Events API e una sezione diagnostica. Usali per verificare quali segnali arrivano e con quali parametri. Se il browser segnala un acquisto prima che il pagamento sia confermato, correggi il passaggio che attiva l’evento. La sola corrispondenza degli identificativi non risolve un evento inviato nel momento sbagliato."
+      ],
+      [
+        "Prima di riallocare il budget, annota quando hai corretto il tracciamento",
+        "Nel report indica la data della correzione e confronta periodi con la stessa configurazione. Il registro del negozio e il report pubblicitario possono continuare a differire perché il primo registra ordini e il secondo attribuisce conversioni agli annunci. Per chi gestisce il paid media di una campagna con creator, questo controllo aiuta a distinguere una modifica del tracciamento da un cambiamento nelle vendite."
+      ]
+    ],
+    "takeaway": "Prima di giudicare i video, segui un acquisto di prova e controlla che browser e server gli assegnino lo stesso identificativo. Segna la data di eventuali correzioni nel report della campagna.",
+    "date": "2026-12-29",
+    "image": "/assets/blog/tiktok-pixel-events-api-deduplicazione.webp",
+    "photo_source": "https://unsplash.com/photos/person-working-on-a-laptop-at-a-desk-pPpUCaudT5Q",
+    "sources": [
+      [
+        "TikTok Ads Manager – Deduplicazione degli eventi",
+        "https://ads.tiktok.com/resources/help/article/event-deduplication?lang=it"
+      ],
+      [
+        "TikTok Ads Manager – Test e diagnostica in Gestione eventi",
+        "https://ads.tiktok.com/resources/help/article/about-tiktok-events-manager"
+      ],
+      [
+        "Claroverso – Come usare gli UTM nelle campagne con creator",
+        "/blog/utm-campagne-creator/"
+      ]
+    ]
+  },
+  {
     "slug": "media-kit-creator-cosa-inserire",
     "title": "Media kit per creator: cosa inserire prima di contattare un brand",
     "audience": "creator",
