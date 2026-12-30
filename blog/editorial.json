@@ -1,5 +1,49 @@
 [
   {
+    "slug": "primo-prodotto-digitale-creator-validare-domanda",
+    "title": "Primo prodotto digitale per creator: come testare la domanda prima di lanciarlo",
+    "audience": "creator",
+    "category": "Strategia",
+    "description": "Come trasformare un problema ricorrente della tua community in un prototipo digitale e decidere se vale la pena venderlo.",
+    "intro": "Pubblichi tutorial di fotografia con lo smartphone e nei commenti torna sempre la stessa domanda: come fotografare un prodotto vicino a una finestra? Potresti farne un corso. Prima di registrare tutte le lezioni, prova a capire se la community userebbe una guida breve e se sarebbe disposta a pagarla.",
+    "sections": [
+      [
+        "Parti da un compito che il pubblico vuole portare a termine",
+        "Rileggi le domande che arrivano dopo i tutorial. Chiedi ad alcune persone quando hanno incontrato il problema e che cosa hanno già provato. Se faticano a ottenere una foto utilizzabile per il proprio negozio, scegli un risultato concreto per la prima versione. Per esempio, una scheda con tre posizioni da provare vicino alla finestra, un esempio per posizione e una checklist prima dello scatto."
+      ],
+      [
+        "Fai provare una parte del prodotto",
+        "Prepara una pagina della scheda e falla usare a persone della tua nicchia. Chiedi loro di scattare una foto con le istruzioni e dirti dove si sono fermate. Un complimento sul PDF dice poco su come verrà usato. Sapere che una persona ha capito dove mettere il prodotto ma non come gestire l’ombra ti dà una modifica precisa da fare."
+      ],
+      [
+        "Rendi visibili prezzo e contenuto nella lista d’attesa",
+        "Crea una pagina con l’anteprima, il formato del file, ciò che sarà incluso e il prezzo previsto. Indica che stai raccogliendo interesse e che l’iscrizione non è un acquisto. Shopify propone le liste d’attesa tra i test preliminari della domanda. Conta le adesioni dopo che le persone hanno visto la proposta economica e tienile distinte dagli ordini effettivi. Stima quante vendite servirebbero per coprire il lavoro residuo, i costi della piattaforma e l’assistenza prevista."
+      ],
+      [
+        "Prima del lancio, prova anche la consegna",
+        "Se il test giustifica il lavoro residuo, prepara il percorso d’acquisto e provalo da telefono. La documentazione Shopify spiega come associare file o link scaricabili a un prodotto digitale. Qualunque piattaforma tu scelga, verifica che chi acquista trovi il file, possa aprirlo e sappia a chi scrivere in caso di problemi. Se la community usa la guida ma il progetto fatica a reggere tempi e costi, puoi partire da un formato più semplice. Sviluppare e valutare prodotti per una community è uno degli ambiti di lavoro di Creator Business Partner."
+      ]
+    ],
+    "takeaway": "Prima di costruire il prodotto completo, verifica tre cose: che qualcuno usi il prototipo, che la proposta susciti interesse a un prezzo dichiarato e che il lavoro residuo sia sostenibile per te.",
+    "date": "2026-12-30",
+    "image": "/assets/blog/primo-prodotto-digitale-creator-validare-domanda.webp",
+    "photo_source": "https://unsplash.com/photos/tablet-workspace-with-desk-lamp-bQS00t0Qrv4",
+    "sources": [
+      [
+        "Shopify – Testare la domanda prima del lancio, dicembre 2026",
+        "https://www.shopify.com/blog/what-to-sell-how-to-determine-product-market-fit"
+      ],
+      [
+        "Shopify Help – Vendita e consegna di prodotti digitali",
+        "https://help.shopify.com/it/manual/products/digital-service-product/selling-services-or-digital-products"
+      ],
+      [
+        "Claroverso – Come scegliere vantaggi sostenibili per gli abbonamenti YouTube",
+        "/blog/youtube-abbonamenti-canale-vantaggi/"
+      ]
+    ]
+  },
+  {
     "slug": "tiktok-pixel-events-api-deduplicazione",
     "title": "TikTok Pixel ed Events API: come evitare acquisti duplicati nei report",
     "audience": "brand",
