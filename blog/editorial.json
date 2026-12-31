@@ -1,5 +1,49 @@
 [
   {
+    "slug": "tiktok-ads-tempo-conversione",
+    "title": "Tempo alla conversione su TikTok Ads: quando valutare una campagna con creator",
+    "audience": "brand",
+    "category": "Paid media",
+    "description": "Come leggere Time to Conversions, confrontare campagne con la stessa finestra di attribuzione e scegliere quando chiudere il report.",
+    "intro": "Due creator pubblicano a distanza di una settimana e il brand promuove entrambi i video. Nel report di fine mese il primo sembra aver generato più ordini, ma il secondo annuncio ha avuto meno tempo per raccoglierli. Prima di spostare il budget, controlla quanto tempo passa di solito tra l’interazione con l’annuncio e l’acquisto.",
+    "sections": [
+      [
+        "Parti dall’evento su cui devi decidere",
+        "In TikTok Ads Manager apri Analytics, poi Conversion Insights e Time to Conversions. La guida di TikTok permette di filtrare per evento, periodo e campagna. Se il brand deve valutare le vendite, seleziona l’evento di acquisto e annota quando è partita la promozione di ciascun video. La data di pubblicazione organica può essere diversa."
+      ],
+      [
+        "Guarda come si distribuiscono gli acquisti nel tempo",
+        "TikTok mostra il tempo medio tra l’ultima interazione con l’annuncio e la conversione, oltre agli eventi attribuiti per giorno. Leggi anche la distribuzione giornaliera. Se gli acquisti attribuiti continuano ad arrivare nei giorni successivi, il report del mattino dopo fotografa solo una parte del periodo osservabile. Usa campagne precedenti comparabili per decidere quando aggiornare il report, tenendo conto della durata della finestra di attribuzione."
+      ],
+      [
+        "Confronta periodi con le stesse regole",
+        "Verifica che i due risultati usino lo stesso evento, le stesse finestre di attribuzione e fasi di campagna comparabili. In Conversion Insights puoi esplorare come cambia il conteggio al variare della finestra. Annota se stai leggendo conversioni dopo il clic o dopo la visualizzazione. Se le campagne hanno età diverse, confronta periodi con lo stesso tempo trascorso e torna sui dati quando entrambe hanno avuto tempo di maturare."
+      ],
+      [
+        "Distingui la lettura preliminare dalla decisione di budget",
+        "Nella prima lettura puoi verificare se gli annunci stanno spendendo e se il tracciamento funziona. Per decidere quale contenuto sostenere, concorda con chi gestisce il paid media una data di rilettura e una regola comune. Il tempo alla conversione descrive gli acquisti attribuiti dalla piattaforma. Se vuoi stimare quanti ordini in più ha prodotto la campagna, serve una misura di incrementalità."
+      ]
+    ],
+    "takeaway": "Nel prossimo report annota l’evento, le finestre di attribuzione e la data di rilettura. Prima di riallocare il budget, verifica che entrambi i video abbiano avuto lo stesso tempo per raccogliere conversioni.",
+    "date": "2026-12-31",
+    "image": "/assets/blog/tiktok-ads-tempo-conversione.webp",
+    "photo_source": "https://unsplash.com/photos/laptop-and-smartphone-analytics-workspace-vlILZQL3sV0",
+    "sources": [
+      [
+        "TikTok Ads Manager – Guida a Conversion Insights, novembre 2026",
+        "https://ads.tiktok.com/resources/help/article/about-attribution-analytics"
+      ],
+      [
+        "TikTok Ads Manager – Come leggere Time to Conversions, novembre 2026",
+        "https://ads.tiktok.com/resources/help/article/attribution-analytics-how-to-view-time-to-conversions"
+      ],
+      [
+        "Claroverso – Come misurare il Conversion Lift nelle campagne con creator",
+        "/blog/conversion-lift-campagne-creator/"
+      ]
+    ]
+  },
+  {
     "slug": "primo-prodotto-digitale-creator-validare-domanda",
     "title": "Primo prodotto digitale per creator: come testare la domanda prima di lanciarlo",
     "audience": "creator",
