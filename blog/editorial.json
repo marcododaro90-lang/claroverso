@@ -1,5 +1,49 @@
 [
   {
+    "slug": "primo-evento-community-creator-budget",
+    "title": "Primo evento per la community: come calcolare il prezzo e il numero minimo di biglietti",
+    "audience": "creator",
+    "category": "Strategia",
+    "description": "Come definire il formato del primo evento da creator, calcolare il punto di pareggio e decidere quando confermare la sala.",
+    "intro": "La tua community ti chiede da mesi un incontro dal vivo. Hai trovato una sala per un laboratorio, ma il preventivo scade prima che tu sappia quante persone compreranno un biglietto. Prima di versare la caparra, metti sullo stesso foglio il programma, i costi e il numero minimo di iscrizioni pagate.",
+    "sections": [
+      [
+        "Scegli un formato che funziona anche con un gruppo piccolo",
+        "Dai al pubblico un motivo per esserci di persona. Se insegni fotografia con lo smartphone, puoi proporre un esercizio a coppie e una revisione delle foto in sala. Il Social Study di Eventbrite per il 2026 indica i format partecipativi, come i workshop, tra le opportunità per gli organizzatori. Per il tuo evento, fai dipendere la capienza dal tempo che puoi dedicare a ogni partecipante e verifica in quali città la community potrebbe raggiungerti."
+      ],
+      [
+        "Calcola quanti biglietti servono per coprire i costi",
+        "Separa le spese che sostieni anche a sala vuota, come affitto e tecnico, da quelle che crescono a ogni biglietto, come il materiale. Dividi i costi fissi per quanto resta del ricavo per biglietto dopo i costi variabili e arrotonda per eccesso. In un esempio illustrativo, con 560 euro di costi fissi, 30 euro di ricavo per biglietto al netto delle commissioni e 6 euro di materiali a persona, servono 24 biglietti. Se la sala ne può ospitare soltanto 20, rivedi formato, costi o prezzo prima di aprire le vendite."
+      ],
+      [
+        "Fissa una data per decidere se confermare",
+        "Chiedi al fornitore fino a quando puoi tenere la sala in opzione e quali spese scattano se rinunci. Usa una lista d’interesse per verificare città, data e prezzo, poi distingui le adesioni dai biglietti effettivamente venduti. Se apri le vendite prima della conferma definitiva, spiega quando comunicherai la decisione e come saranno gestiti gli eventuali rimborsi. Definisci la soglia prima di vedere i risultati, così puoi applicarla anche se manca poco alla data."
+      ],
+      [
+        "Concorda responsabilità e compensi prima di impegnare il budget",
+        "Assegna chi gestisce sala, biglietteria, assistenza e consuntivo. Se lavori con un partner per organizzare l’evento, chiarisci chi anticipa i costi e come si calcola il compenso, soprattutto se è legato agli incassi. L’organizzazione di eventi ed esperienze per la community rientra nel lavoro di Creator Business Partner. Dopo l’evento, registra i costi effettivi e chiedi ai partecipanti quale parte del programma rifarebbero."
+      ]
+    ],
+    "takeaway": "Prima di confermare la sala, confronta capienza e punto di pareggio. Stabilisci entro quando ti servono le vendite e quanto puoi impegnare prima di raggiungere quella soglia.",
+    "date": "2027-01-01",
+    "image": "/assets/blog/primo-evento-community-creator-budget.webp",
+    "photo_source": "https://unsplash.com/photos/diverse-team-collaborating-in-modern-office-__TSjoAY5cE",
+    "sources": [
+      [
+        "Eventbrite – Social Study 2026 e format partecipativi",
+        "https://www.eventbrite.com/blog/press/newsroom/eventbrites-inaugural-social-study-report-reveals-the-reset-to-real/"
+      ],
+      [
+        "Eventbrite – Guida alla definizione del prezzo dei biglietti",
+        "https://www.eventbrite.com/blog/wp-content/uploads/2024/06/directors-guide-pricing.pdf"
+      ],
+      [
+        "Claroverso – Come testare la domanda per un prodotto della community",
+        "/blog/primo-prodotto-digitale-creator-validare-domanda/"
+      ]
+    ]
+  },
+  {
     "slug": "tiktok-ads-tempo-conversione",
     "title": "Tempo alla conversione su TikTok Ads: quando valutare una campagna con creator",
     "audience": "brand",
