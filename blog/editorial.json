@@ -1,5 +1,53 @@
 [
   {
+    "slug": "esperimenti-video-youtube-ads-creator",
+    "title": "YouTube Ads con creator: come impostare un test A/B tra due video",
+    "audience": "brand",
+    "category": "Paid media",
+    "description": "Come definire un confronto tra due montaggi, impostare un esperimento video su Google Ads e usare il risultato nel brief successivo.",
+    "intro": "Un brand ha due montaggi dello stesso annuncio. Nel primo il creator mostra subito il risultato, nel secondo introduce il problema prima di far vedere il prodotto. Se i montaggi escono in settimane diverse, anche le condizioni di distribuzione possono cambiare. Un esperimento video aiuta a confrontarli nello stesso periodo.",
+    "sections": [
+      [
+        "Decidi quale scelta vuoi fare dopo il test",
+        "Scrivi una domanda concreta nel brief. Per esempio, per una macchina da caffè vuoi capire se mostrare la tazza nei primi secondi porta a più visualizzazioni secondo la metrica scelta per la campagna. Chiedi al creator due aperture e una parte centrale comune. Mantieni lo stesso formato, la stessa offerta e lo stesso invito all’azione, così il risultato può orientare una scelta di montaggio precisa."
+      ],
+      [
+        "Scegli il tipo di esperimento in Google Ads",
+        "La guida di Google Ads distingue il test A/B di asset video dagli esperimenti personalizzati. Il primo confronta due gruppi cambiando gli asset video ed è disponibile per le campagne Video View e Video Reach con copertura efficiente. Per gli altri tipi di campagna video Google rimanda alla modalità personalizzata. Se intendi usare il video già pubblicato sul canale del creator, la guida di YouTube sul brand partner access spiega come il brand possa chiedere accesso al video per promuoverlo. Concorda l’uso pubblicitario per entrambe le versioni prima di avviare il test."
+      ],
+      [
+        "Fissa la metrica e le condizioni del confronto",
+        "Scegli una metrica legata all’obiettivo della campagna, per esempio il costo per visualizzazione quando vuoi confrontare l’efficienza con cui i due video generano visualizzazioni. Mantieni coerenti pubblico e periodo e controlla che entrambe le versioni siano effettivamente in erogazione. Stabilisci quando rivedere il risultato e valuta se i dati bastano per decidere. Una differenza osservata nelle prime ore può ridursi durante il test."
+      ],
+      [
+        "Riporta al creator una decisione che possa usare",
+        "Nel debrief indica quali aperture hai confrontato, in quale campagna e con quale metrica. Se una variante risulta più efficiente, porta nel prossimo brief la scelta concreta da riprovare, come anticipare la dimostrazione. Se il confronto è inconcludente, conserva entrambe le ipotesi e valuta un nuovo test con una differenza più netta. È un modo per collegare la produzione con i creator alla gestione del paid media."
+      ]
+    ],
+    "takeaway": "Prima di girare, scegli una decisione da prendere e una sola differenza creativa da provare. Nel debrief descrivi il risultato nel contesto della campagna in cui l’hai osservato.",
+    "date": "2027-01-02",
+    "image": "/assets/blog/esperimenti-video-youtube-ads-creator.webp",
+    "photo_source": "https://unsplash.com/photos/filmmakers-setup-with-cameras-lenses-and-monitors-na8R4tWL73I",
+    "sources": [
+      [
+        "Google Ads Help – Creare un esperimento video",
+        "https://support.google.com/google-ads/answer/10436762?hl=it"
+      ],
+      [
+        "YouTube Help – Condividere l’accesso al video con il brand",
+        "https://support.google.com/youtube/answer/15672082?hl=it"
+      ],
+      [
+        "YouTube – Novità sulle partnership con creator, settembre 2026",
+        "https://blog.youtube/news-and-events/innovation-youtube-era-made-on-viewers-creators/"
+      ],
+      [
+        "Claroverso – Diritti di utilizzo dei contenuti dei creator",
+        "/blog/diritti-utilizzo-contenuti-creator/"
+      ]
+    ]
+  },
+  {
     "slug": "primo-evento-community-creator-budget",
     "title": "Primo evento per la community: come calcolare il prezzo e il numero minimo di biglietti",
     "audience": "creator",
